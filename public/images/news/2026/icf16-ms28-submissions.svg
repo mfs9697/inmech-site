@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="248" viewBox="0 0 480 248">
+  <rect x="0.5" y="0.5" width="479" height="247" rx="17" fill="#eef4fb" stroke="#d9e2ec"/>
+  <path d="M24 50H456M24 126H456" fill="none" stroke="#d9e2ec"/>
+  <path d="M24 202H456" fill="none" stroke="#52616f"/>
+
+  <g fill="#1d4f91">
+    <rect x="40" y="141.2" width="56" height="60.8"/>
+    <rect x="126" y="95.6" width="56" height="106.4"/>
+    <rect x="212" y="80.4" width="56" height="121.6"/>
+    <rect x="298" y="57.6" width="56" height="144.4"/>
+    <rect x="384" y="50" width="56" height="152"/>
+  </g>
+
+  <g fill="#14213d" font-family="system-ui, sans-serif" font-size="24" font-weight="700" text-anchor="middle">
+    <text x="68" y="130">8</text>
+    <text x="154" y="84">14</text>
+    <text x="240" y="69">16</text>
+    <text x="326" y="46">19</text>
+    <text x="412" y="39">20</text>
+  </g>
+
+  <g fill="#52616f" font-family="system-ui, sans-serif" font-size="22" text-anchor="middle">
+    <text x="68" y="230">26.11</text>
+    <text x="154" y="230">27.11</text>
+    <text x="240" y="230">28.11</text>
+    <text x="326" y="230">29.11</text>
+    <text x="412" y="230">30.11</text>
+  </g>
+</svg>

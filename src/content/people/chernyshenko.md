@@ -1,8 +1,8 @@
 ---
 name: "Чернишенко Іван Семенович"
 nameEn: "Ivan S. Chernyshenko"
-position: "Головний науковий співробітник"
-positionEn: "Principal Researcher"
+position: "Колишній головний науковий співробітник"
+positionEn: "Former Principal Researcher"
 department: "Відділ динаміки та стійкості суцільних середовищ"
 departmentEn: "Department of Dynamics and Stability of Continua"
 departmentUrl: "/departments/01-dynamics-stability/"
@@ -12,6 +12,7 @@ academicTitle: "Професор, член-кореспондент НАН Ук�
 academicTitleEn: "Professor, Corresponding Member of the NAS of Ukraine"
 email: "desc@inmech.kyiv.ua"
 photo: "/people/chernyshenko.png"
+historical: true
 featured: false
 order: 4
 

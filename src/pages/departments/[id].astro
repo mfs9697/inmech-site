@@ -1,18 +1,15 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { site } from '../../data/site';
 
-export async function getStaticPaths() {
-  const departments = await getCollection('departments');
+import { getDepartmentPaths } from '../../utils/get-department-paths';
 
-  return departments.map((entry) => ({
-    params: { id: entry.id },
-    props: { entry }
-  }));
+export async function getStaticPaths() {
+  return getDepartmentPaths();
 }
 
-const { entry } = Astro.props;
+const { entry, staff } = Astro.props;
 const { Content } = await render(entry);
 
 const isSharedUseCenter = entry.id === 'lms-scadas-mobile-center';
@@ -20,7 +17,6 @@ const number = isSharedUseCenter ? '01Ц' : String(entry.data.number).padStart(2
 const eyebrow = isSharedUseCenter ? `Структурний підрозділ відділу 01 · ${number}` : `Науковий відділ ${number}`;
 const staffTitle = isSharedUseCenter ? 'Співробітники ЦКК' : 'Співробітники відділу';
 
-const staff = entry.data.staff ?? [];
 const contactEmail = entry.data.contactEmail;
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');

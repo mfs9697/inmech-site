@@ -1,8 +1,8 @@
 ---
 name: "Васильєва Наталія Володимирівна"
 nameEn: "Nataliia V. Vasylieva"
-position: "старший науковий співробітник"
-positionEn: "Senior Research Scientist"
+position: "Старший науковий співробітник"
+positionEn: "Senior Researcher"
 department: "Відділ механіки руйнування матеріалів"
 departmentEn: "Department of Fracture Mechanics of Materials"
 departmentUrl: "/departments/09-fracture-mechanics/"

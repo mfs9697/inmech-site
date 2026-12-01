@@ -2,7 +2,7 @@
 name: "Скосаренко Юрій Валентинович"
 nameEn: "Yurii V. Skosarenko"
 position: "Провідний науковий співробітник"
-positionEn: "Leading Research Fellow"
+positionEn: "Leading Researcher"
 department: "Відділ будівельної механіки тонкостінних конструкцій"
 departmentEn: "Department of Structural Mechanics of Thin-Walled Structures"
 departmentUrl: "/departments/05-thin-walled-structures/"
@@ -32,8 +32,8 @@ researchAreas:
   - "механіка деформівного твердого тіла"
 researchAreasEn:
   - "Mechanics of Deformable Solids."
-professionalActivity: "Динаміка та стійкість оболонок з різними конструктивними особливостями у вигляді ребер жорсткості, пластин, приєднаних мас, шаруватості, пружної основи тощо. Варіаційні методи, метод колокацій, метод розкладення розв’язку за формами власних коливань, кінцево-різницевий метод."
-professionalActivityEn: "Dynamics and stability of shells with various structural features such as stiffening ribs, plates, attached masses, layering, elastic foundation, etc. Variational methods, collocation method, mode superposition method, and finite difference method."
+professionalActivity: "Динаміка та стійкість оболонок з різними конструктивними особливостями у вигляді ребер жорсткості, пластин, приєднаних мас, шаруватості, пружної основи тощо. Варіаційні методи, метод колокацій, метод розкладення розв’язку за формами власних коливань, кінцево-різницевий метод. Обіймає посаду вченого секретаря Інституту."
+professionalActivityEn: "Dynamics and stability of shells with various structural features such as stiffening ribs, plates, attached masses, layering, elastic foundation, etc. Variational methods, collocation method, mode superposition method, and finite difference method. He serves as the Institute’s Scientific Secretary."
 publications:
   - title: "Статті"
     titleEn: "Articles"

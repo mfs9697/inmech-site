@@ -1,8 +1,8 @@
 ---
 name: "Махненко Олег Володимирович"
 nameEn: "Oleh V. Makhnenko"
-position: "Провідний науковий співробітник відділу обчислювальних методів (за сумісництвом)"
-positionEn: "Leading Researcher of the Department of Computational Methods (part-time)"
+position: "Провідний науковий співробітник"
+positionEn: "Leading Researcher"
 department: "Відділ обчислювальних методів"
 departmentEn: "Department of Computational Methods"
 departmentUrl: "/departments/04-computational-methods/"

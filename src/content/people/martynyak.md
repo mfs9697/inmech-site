@@ -1,8 +1,8 @@
 ---
 name: "Мартиняк Ростислав Михайлович"
 nameEn: "Rostyslav M. Martyniak"
-position: "провідний науковий співробітник"
-positionEn: "Leading Research Scientist"
+position: "Провідний науковий співробітник"
+positionEn: "Leading Researcher"
 department: "Відділ механіки руйнування матеріалів"
 departmentEn: "Department of Fracture Mechanics of Materials"
 departmentUrl: "/departments/09-fracture-mechanics/"

@@ -30,6 +30,7 @@ const labels = {
   news: ['Новини', 'News'],
   departments: ['Наукові відділи', 'Research departments'],
   people: ['Співробітники', 'People'],
+  historicalPeople: ['Історичні профілі', 'Historical profiles'],
   vacancies: ['Конкурси', 'Vacancies'],
   election: ['Вибори директора', 'Director election'],
   documents: ['Документи', 'Documents'],
@@ -83,12 +84,21 @@ export async function buildSearchIndex(language: SearchLanguage): Promise<Search
       [d.head, d.headEn, d.shortTitle, d.shortTitleEn, d.group, d.groupEn,
        ...d.staff.map((person) => [person.name, person.nameEn].filter(Boolean).join(' ')),
        en ? d.sectionsEn.map((section) => [section.title, ...section.paragraphs].join(' ')).join(' ') : entry.body]);
+
+    // A staff entry without a personal profile links to the department that publishes the position.
+    if (d.number > 0) {
+      for (const person of d.staff.filter(person => !person.url)) {
+        const description = [en ? person.positionEn : person.position, en ? d.titleEn : d.title].join(' · ');
+        add(en ? person.nameEn : person.name, local('/departments/' + entry.id + '/', en),
+          'people', description, [person.name, person.nameEn]);
+      }
+    }
   }
 
   for (const entry of await getCollection('people')) {
     const d = entry.data;
     add(en ? (d.nameEn ?? d.name) : d.name,
-      local('/people/' + entry.id + '/', en), 'people',
+      local('/people/' + entry.id + '/', en), d.historical ? 'historicalPeople' : 'people',
       [en ? (d.positionEn ?? d.position) : d.position, en ? (d.departmentEn ?? d.department) : d.department,
        en ? (d.degreeEn ?? d.degree) : d.degree].filter(Boolean).join(' · '),
       [d.name, d.nameEn, d.academicTitle, d.academicTitleEn,

@@ -64,7 +64,7 @@ const pageDescription = position ? `${displayName} — ${position}` : `${display
         </div>
 
         <div class="profile-intro-card">
-          <p class="eyebrow">Staff profile</p>
+          <p class="eyebrow">{person.historical ? 'Historical profile' : 'Staff profile'}</p>
           <h1>{displayName}</h1>
           {originalName && <p class="profile-name-en">{originalName}</p>}
           <div class="profile-role-stack">
@@ -74,7 +74,7 @@ const pageDescription = position ? `${displayName} — ${position}` : `${display
             {academicTitle && <p><strong>Academic title:</strong> {academicTitle}</p>}
           </div>
           <div class="profile-actions">
-            {person.email && <a class="profile-button primary" href={`mailto:${person.email}`}>Write an email</a>}
+            {!person.historical && person.email && <a class="profile-button primary" href={`mailto:${person.email}`}>Write an email</a>}
             {departmentUrl && <a class="profile-button secondary" href={withBase(departmentUrl)}>Department page</a>}
             {historicalPageUrl && (
               <a class="profile-button secondary" href={withBase(historicalPageUrl)}>{historicalPageLabel}</a>
@@ -85,7 +85,7 @@ const pageDescription = position ? `${displayName} — ${position}` : `${display
 
       <section class="profile-layout">
         <aside class="profile-sidebar">
-          {person.email && (
+          {!person.historical && person.email && (
             <section class="profile-panel compact">
               <h2>Contacts</h2>
               <dl class="profile-contact-list">

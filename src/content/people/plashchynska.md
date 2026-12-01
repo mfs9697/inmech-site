@@ -1,8 +1,8 @@
 ---
 name: "Плащинська Алла Вікторівна"
 nameEn: "Alla V. Plashchynska"
-position: "Старший науковий співробітник"
-positionEn: "Senior Researcher"
+position: "Заступник завідувача відділу"
+positionEn: "Deputy Head of Department"
 department: "Відділ механіки повзучості"
 departmentEn: "Department of Mechanics of Creep"
 departmentUrl: "/departments/08-creep/"

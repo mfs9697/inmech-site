@@ -1,8 +1,8 @@
 ---
 name: "Назаренко Володимир Михайлович"
 nameEn: "Volodymyr M. Nazarenko"
-position: "Завідувач відділу обчислювальної механіки та техніки, в.о. директора Інституту"
-positionEn: "Head of the Department of Computational Mechanics and Engineering, Acting Director of the Institute"
+position: "Завідувач відділу обчислювальної механіки та техніки"
+positionEn: "Head of the Department of Computational Mechanics and Engineering"
 department: "Відділ обчислювальної механіки та техніки"
 departmentEn: "Department of Computational Mechanics and Engineering"
 departmentUrl: "/departments/03-computational-mechanics-engineering/"
@@ -38,8 +38,8 @@ researchAreasEn:
   - "Stability theory of deformable bodies."
   - "Non-classical problems of material fracture under compression along cracks."
 
-professionalActivity: "Наукова діяльність пов’язана з механікою деформівного твердого тіла, механікою руйнування, теорією стійкості деформівних тіл і некласичними задачами руйнування композитних матеріалів."
-professionalActivityEn: "Scientific activity is related to the mechanics of deformable solids, fracture mechanics, stability theory of deformable bodies, and non-classical problems of fracture of composite materials."
+professionalActivity: "Наукова діяльність пов’язана з механікою деформівного твердого тіла, механікою руйнування, теорією стійкості деформівних тіл і некласичними задачами руйнування композитних матеріалів. Обіймає посаду директора Інституту механіки ім. С. П. Тимошенка НАН України."
+professionalActivityEn: "Scientific activity is related to the mechanics of deformable solids, fracture mechanics, stability theory of deformable bodies, and non-classical problems of fracture of composite materials. He serves as Director of the S. P. Timoshenko Institute of Mechanics of the NAS of Ukraine."
 
 publications:
   - title: "Основні публікації"

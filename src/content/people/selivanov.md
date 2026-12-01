@@ -39,8 +39,8 @@ researchAreasEn:
   - "Cohesive crack models in elastic and viscoelastic bodies."
   - "Finite element simulation of fracture mechanics problems for elastic and viscoelastic bodies."
 
-professionalActivity: "Професійна діяльність пов’язана з Київським національним університетом імені Тараса Шевченка та Інститутом механіки ім. С.П. Тимошенка НАН України."
-professionalActivityEn: "Professional activity is connected with Taras Shevchenko National University of Kyiv and the S.P. Timoshenko Institute of Mechanics of the NAS of Ukraine."
+professionalActivity: "Професійна діяльність пов’язана з Київським національним університетом імені Тараса Шевченка та Інститутом механіки ім. С.П. Тимошенка НАН України. Обіймає посаду заступника директора Інституту з наукової роботи."
+professionalActivityEn: "Professional activity is connected with Taras Shevchenko National University of Kyiv and the S.P. Timoshenko Institute of Mechanics of the NAS of Ukraine. He serves as the Institute’s Deputy Director for Scientific Work."
 
 publications:
   - title: "Статті у реферованих виданнях"

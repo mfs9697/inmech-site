@@ -46,8 +46,8 @@ researchAreasEn:
   - "Systems analysis of complex systems."
   - "History of science and science studies."
 
-professionalActivity: "Обов’язки завідувача відділу наразі виконує член-кореспондент НАН України Євген Сторожук. Наукова діяльність пов’язана з механікою деформівного твердого тіла, некласичними задачами механіки руйнування, стійкістю деформованих тіл, механікою композитних матеріалів, системним аналізом складних систем, історією науки і наукознавством. Є автором і співавтором 265 наукових праць, зокрема 21 монографії та 2 навчальних посібників."
-professionalActivityEn: "Yevhen A. Storozhuk, Corresponding Member of the NAS of Ukraine, currently performs the duties of department head. Scientific activity is related to the mechanics of deformable solids, non-classical problems of fracture mechanics, stability of deformed bodies, mechanics of composite materials, systems analysis of complex systems, and the history and methodology of science. He is the author and co-author of 265 scientific works, including 21 monographs and 2 textbooks."
+professionalActivity: "Наукова діяльність пов’язана з механікою деформівного твердого тіла, некласичними задачами механіки руйнування, стійкістю деформованих тіл, механікою композитних матеріалів, системним аналізом складних систем, історією науки і наукознавством. Є автором і співавтором 265 наукових праць, зокрема 21 монографії та 2 навчальних посібників."
+professionalActivityEn: "Scientific activity is related to the mechanics of deformable solids, non-classical problems of fracture mechanics, stability of deformed bodies, mechanics of composite materials, systems analysis of complex systems, and the history and methodology of science. He is the author and co-author of 265 scientific works, including 21 monographs and 2 textbooks."
 
 publications:
   - title: "Основні наукові публікації (монографії)"

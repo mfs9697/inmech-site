@@ -6,14 +6,14 @@ shortTitle: "Динаміка та стійкість"
 shortTitleEn: "Dynamics and Stability"
 group: "Механіка композитних та неоднорідних середовищ"
 groupEn: "Mechanics of Composite and Heterogeneous Media"
-head: "чл.-кор. НАН України Є.А. Сторожук (в.о. завідувача)"
-headEn: "Corresponding Member of the NAS of Ukraine Yevhen A. Storozhuk (Acting Head)"
+head: "акад. НАН України В.Л. Богданов"
+headEn: "Academician of the NAS of Ukraine V.L. Bogdanov"
 summary: "Тривимірна теорія стійкості деформівних тіл, поширення та дифракція хвиль у деформованих тілах, некласичні проблеми механіки руйнування, механіка композитних матеріалів і тонкостінних елементів конструкцій."
 summaryEn: "Three-dimensional stability theory, wave propagation and diffraction, non-classical problems of fracture mechanics, composite materials and thin-walled structural elements."
 sectionsEn:
   - title: "History and leadership"
     paragraphs:
-      - "The Department of Dynamics and Stability of Continua was established in 1967. Its founder and head from 1967 to 2023 was Oleksandr M. Guz, Academician of the NAS of Ukraine, Doctor of Technical Sciences, Professor. Since 2023, Viacheslav L. Bogdanov, Academician of the NAS of Ukraine and Doctor of Physical and Mathematical Sciences, has held the position of department head. Yevhen A. Storozhuk, Corresponding Member of the NAS of Ukraine, currently performs the duties of department head."
+      - "The Department of Dynamics and Stability of Continua was established in 1967. Its founder and head from 1967 to 2023 was Oleksandr M. Guz, Academician of the NAS of Ukraine, Doctor of Technical Sciences, Professor. Since 2023, Viacheslav L. Bogdanov, Academician of the NAS of Ukraine and Doctor of Physical and Mathematical Sciences, has held the position of department head."
     items: []
   - title: "Main research areas"
     paragraphs: []
@@ -52,8 +52,8 @@ staff:
     url: "/people/guz/"
   - name: "Сторожук Євген Анатолійович"
     nameEn: "Yevhen A. Storozhuk"
-    position: "Заступник завідувача відділу, виконує обов’язки завідувача відділу"
-    positionEn: "Deputy Head of Department, Acting Head of Department"
+    position: "Заступник завідувача відділу"
+    positionEn: "Deputy Head of Department"
     url: "/people/storozhuk/"
   - name: "Бабич Степан Юрійович"
     nameEn: "Stepan Yu. Babych"
@@ -97,7 +97,7 @@ staff:
     url: "/people/lysenko/"
 ---
 
-Відділ динаміки та стійкості суцільних середовищ організовано у 1967 році. Організатором і завідувачем відділу у 1967–2023 роках був академік НАН України, доктор технічних наук, професор Олександр Миколайович Гузь. З 2023 року завідувачем відділу є академік НАН України, доктор фізико-математичних наук Вячеслав Леонідович Богданов. Наразі обов’язки завідувача відділу виконує член-кореспондент НАН України Євген Анатолійович Сторожук.
+Відділ динаміки та стійкості суцільних середовищ організовано у 1967 році. Організатором і завідувачем відділу у 1967–2023 роках був академік НАН України, доктор технічних наук, професор Олександр Миколайович Гузь. З 2023 року завідувачем відділу є академік НАН України, доктор фізико-математичних наук Вячеслав Леонідович Богданов.
 
 ### Основні наукові напрями відділу
 

@@ -13,7 +13,7 @@ academicTitleEn: "Associate Professor"
 email: "katerina1971s@gmail.com"
 photo: "/people/savelieva.png"
 featured: false
-order: 3
+order: 4
 
 profiles: []
 

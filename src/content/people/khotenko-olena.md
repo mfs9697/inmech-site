@@ -11,7 +11,7 @@ degreeEn: "Candidate of Physical and Mathematical Sciences"
 email: "h.khotenko@gmail.com"
 photo: "/people/khotenko.png"
 featured: false
-order: 4
+order: 5
 
 profiles:
   - label: "Google Scholar"

@@ -11,7 +11,7 @@ degreeEn: "Candidate of Physical and Mathematical Sciences"
 email: "olga.dashko@gmail.com"
 photo: "/people/dashko.png"
 featured: false
-order: 2
+order: 3
 
 profiles:
   - label: "Google Scholar"

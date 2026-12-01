@@ -1,8 +1,8 @@
 ---
 name: "Сторожук Євген Анатолійович"
 nameEn: "Yevhen A. Storozhuk"
-position: "Заступник завідувача відділу"
-positionEn: "Deputy Head of Department"
+position: "Заступник завідувача відділу, виконує обов’язки завідувача відділу"
+positionEn: "Deputy Head of Department, Acting Head of Department"
 department: "Відділ динаміки та стійкості суцільних середовищ"
 departmentEn: "Department of Dynamics and Stability of Continua"
 departmentUrl: "/departments/01-dynamics-stability/"
@@ -41,8 +41,8 @@ researchAreasEn:
   - "Nonlinear deformation and stability of shells of non-canonical shape."
   - "Problems for shells with holes and structural elements made of composite materials."
 
-professionalActivity: "Професійна діяльність пов’язана з Інститутом механіки ім. С.П. Тимошенка НАН України."
-professionalActivityEn: "Professional activity is associated with the S.P. Timoshenko Institute of Mechanics of the NAS of Ukraine."
+professionalActivity: "Професійна діяльність пов’язана з Інститутом механіки ім. С.П. Тимошенка НАН України. Обіймає посаду заступника директора Інституту з науково-організаційної роботи."
+professionalActivityEn: "Professional activity is associated with the S.P. Timoshenko Institute of Mechanics of the NAS of Ukraine. He is the Institute’s Deputy Director for Scientific and Organizational Work."
 
 publications:
   - title: "Основні публікації"

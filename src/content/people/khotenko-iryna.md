@@ -13,7 +13,7 @@ academicTitleEn: "Senior Researcher"
 email: "i.khotenko@gmail.com"
 photo: "/people/hotenkoi.png"
 featured: false
-order: 5
+order: 6
 
 profiles:
   - label: "Google Scholar"

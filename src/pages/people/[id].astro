@@ -74,7 +74,7 @@ const pageDescription = person.position
         </div>
 
         <div class="profile-intro-card">
-          <p class="eyebrow">Сторінка співробітника</p>
+          <p class="eyebrow">{person.historical ? 'Історичний профіль' : 'Сторінка співробітника'}</p>
           <h1>{person.name}</h1>
           {person.nameEn && <p class="profile-name-en">{person.nameEn}</p>}
 
@@ -86,7 +86,7 @@ const pageDescription = person.position
           </div>
 
           <div class="profile-actions">
-            {person.email && <a class="profile-button primary" href={`mailto:${person.email}`}>Написати листа</a>}
+            {!person.historical && person.email && <a class="profile-button primary" href={`mailto:${person.email}`}>Написати листа</a>}
             {person.departmentUrl && <a class="profile-button secondary" href={withBase(person.departmentUrl)}>Сторінка відділу</a>}
             {person.historicalPageUrl && (
               <a class="profile-button secondary" href={withBase(person.historicalPageUrl)}>
@@ -99,7 +99,7 @@ const pageDescription = person.position
 
       <section class="profile-layout">
         <aside class="profile-sidebar">
-          {person.email && (
+          {!person.historical && person.email && (
             <section class="profile-panel compact">
               <h2>Контакти</h2>
               <dl class="profile-contact-list">

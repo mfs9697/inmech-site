@@ -1,8 +1,8 @@
 ---
 name: "Зеленський Валерій Степанович"
 nameEn: "Valerii S. Zelenskyi"
-position: "Заступник завідувача відділу, старший науковий співробітник"
-positionEn: "Deputy Head of Department, Senior Researcher"
+position: "Заступник завідувача відділу"
+positionEn: "Deputy Head of Department"
 department: "Відділ обчислювальної механіки та техніки"
 departmentEn: "Department of Computational Mechanics and Engineering"
 departmentUrl: "/departments/03-computational-mechanics-engineering/"

@@ -1,8 +1,8 @@
 ---
 name: "Борейко Наталія Петрівна"
 nameEn: "Nataliia P. Boreiko"
-position: "Старший науковий співробітник"
-positionEn: "Senior Researcher"
+position: "Заступник завідувача відділу"
+positionEn: "Deputy Head of Department"
 department: "Відділ обчислювальних методів"
 departmentEn: "Department of Computational Methods"
 departmentUrl: "/departments/04-computational-methods/"

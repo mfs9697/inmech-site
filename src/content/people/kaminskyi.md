@@ -1,8 +1,8 @@
 ---
 name: "Камінський Анатолій Олексійович"
 nameEn: "Anatolii O. Kaminskyi"
-position: "провідний науковий співробітник"
-positionEn: "Leading Research Scientist"
+position: "Головний науковий співробітник"
+positionEn: "Principal Researcher"
 department: "Відділ механіки руйнування матеріалів"
 departmentEn: "Department of Fracture Mechanics of Materials"
 departmentUrl: "/departments/09-fracture-mechanics/"

@@ -1,8 +1,8 @@
 ---
 name: "Хорошун Анатолій Сергійович"
 nameEn: "Anatolii S. Khoroshun"
-position: "Провідний науковий співробітник"
-positionEn: "Leading Researcher"
+position: "Заступник завідувача відділу"
+positionEn: "Deputy Head of Department"
 department: "Відділ стійкості процесів"
 departmentEn: "Department of Stability of Processes"
 departmentUrl: "/departments/10-stability-processes/"

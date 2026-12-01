@@ -53,6 +53,22 @@ staff:
   - name: "Кіпніс Олександр Леонідович"
     nameEn: "Oleksandr L. Kipnis"
     url: "/people/kipnis/"
+  - name: "Бойчук Віталіна Юріївна"
+    nameEn: "Vitalina Yuriivna Boichuk"
+    position: "Провідний інженер"
+    positionEn: "Leading Engineer"
+  - name: "Величко Лариса Григорівна"
+    nameEn: "Larysa Hryhorivna Velychko"
+    position: "Провідний інженер"
+    positionEn: "Leading Engineer"
+  - name: "Мартинова Людмила Іванівна"
+    nameEn: "Liudmyla Ivanivna Martynova"
+    position: "Провідний інженер"
+    positionEn: "Leading Engineer"
+  - name: "Цірук Сергій Андрійович"
+    nameEn: "Serhii Andriiovych Tsiruk"
+    position: "Провідний інженер"
+    positionEn: "Leading Engineer"
 ---
 
 Відділ обчислювальної механіки та техніки виконує дослідження, пов’язані з чисельним моделюванням крайових ефектів, тривимірної стійкості композитних матеріалів і складових елементів конструкцій, а також із побудовою моделей, розрахункових схем і програмного забезпечення для задач обчислювальної механіки.

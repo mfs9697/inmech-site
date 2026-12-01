@@ -1,8 +1,8 @@
 ---
 name: "Склепус Сергій Миколайович"
 nameEn: "Serhii M. Sklepus"
-position: "Заступник завідувача відділу термопластичності"
-positionEn: "Deputy Head of the Department of Thermoplasticity"
+position: "Завідувач відділу термопластичності"
+positionEn: "Head of the Department of Thermoplasticity"
 department: "Відділ термопластичності"
 departmentEn: "Department of Thermoplasticity"
 departmentUrl: "/departments/06-thermoplasticity/"
@@ -11,7 +11,7 @@ degreeEn: "Doctor of Technical Sciences"
 academicTitle: "Старший науковий співробітник"
 academicTitleEn: "Senior Researcher"
 featured: false
-order: 2
+order: 1
 profiles:
   - label: "Scopus"
     url: "https://www.scopus.com/authid/detail.uri?authorId=6506777526"

@@ -6,14 +6,14 @@ shortTitle: "Термопружність"
 shortTitleEn: "Thermoelasticity"
 group: "Механіка зв'язних полів у матеріалах та елементах конструкцій"
 groupEn: "Mechanics of Coupled Fields in Materials and Structural Elements"
-head: "проф. В.Г. Карнаухов"
-headEn: "Prof. V.H. Karnaukhov"
+head: "чл.-кор. НАН України Я.О. Жук"
+headEn: "Corresponding Member of the NAS of Ukraine Y.O. Zhuk"
 summary: "Термомеханіка непружних матеріалів і тіл, гармонічні коливання та дисипативний розігрів просторових і тонкостінних тіл, зв'язані задачі термоелектромеханіки та чисельне моделювання динамічних термомеханічних процесів."
 summaryEn: "Thermomechanics of inelastic materials and bodies, coupled thermoelectromechanical problems, dissipative heating and dynamic thermomechanical processes."
 sectionsEn:
   - title: "History and leadership"
     paragraphs:
-      - "The Department of Thermoelasticity was established in 1946. Its founder and head from 1946 to 1973 was A.D. Kovalenko, Academician of the NAS of Ukraine. Since 1988, the department has been headed by Vasyl H. Karnaukhov, Doctor of Physical and Mathematical Sciences, Professor."
+      - "The Department of Thermoelasticity was established in 1946. Its founder and head from 1946 to 1973 was A.D. Kovalenko, Academician of the NAS of Ukraine. Professor Vasyl H. Karnaukhov, Doctor of Physical and Mathematical Sciences, led the department for many years, starting in 1988."
     items: []
   - title: "Research profile"
     paragraphs:
@@ -31,11 +31,11 @@ sectionsEn:
 order: 7
 contactEmail: "karn@inmech.kyiv.ua"
 staff:
-  - name: "Карнаухов Василь Гаврилович"
-    nameEn: "Vasyl H. Karnaukhov"
+  - name: "Жук Ярослав Олександрович"
+    nameEn: "Yaroslav O. Zhuk"
     position: "завідувач відділу"
     positionEn: "Head of Department"
-    url: "/people/karnaukhov/"
+    url: "/people/zhuk-yaroslav/"
   - name: "Лелюх Юрій Іванович"
     nameEn: "Yurii I. Leliukh"
     position: "заступник завідувача відділу"
@@ -46,6 +46,11 @@ staff:
     position: "головний науковий співробітник"
     positionEn: "Principal Researcher"
     url: "/people/senchenkov/"
+  - name: "Карнаухов Василь Гаврилович"
+    nameEn: "Vasyl H. Karnaukhov"
+    position: "головний науковий співробітник"
+    positionEn: "Principal Researcher"
+    url: "/people/karnaukhov/"
   - name: "Зінчук Любов Павлівна"
     nameEn: "Liubov P. Zinchuk"
     position: "старший науковий співробітник"
@@ -63,7 +68,7 @@ staff:
     url: "/people/yakovenko/"
 ---
 
-Відділ термопружності було створено у 1946 році. Організатором та завідувачем відділу у 1946–1973 роках був академік НАН України А.Д. Коваленко. З 1988 року відділ очолює доктор фізико-математичних наук, професор В.Г. Карнаухов.
+Відділ термопружності було створено у 1946 році. Організатором та завідувачем відділу у 1946–1973 роках був академік НАН України А.Д. Коваленко. Починаючи з 1988 року відділ упродовж багатьох років очолював доктор фізико-математичних наук, професор В.Г. Карнаухов.
 
 ### Основні наукові напрями відділу
 

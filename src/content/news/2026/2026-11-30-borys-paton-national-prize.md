@@ -15,7 +15,7 @@ year: 2026
 featured: true
 ---
 
-*Почесний знак лауреата Національної премії України імені Бориса Патона. Фото з [офіційного інтернет-представництва Президента України](https://www.president.gov.ua/photos/prezident-vidznachiv-naukovciv-nacionalnoyu-premiyeyu-ukrayi-8369), опубліковане НАН України. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).*
+*Почесний знак лауреата Національної премії України імені Бориса Патона. Фото з [офіційного інтернет-представництва Президента України](https://www.president.gov.ua/photos/prezident-vidznachiv-naukovciv-nacionalnoyu-premiyeyu-ukrayi-8369), опубліковане НАН України. CC BY-NC-ND 4.0.*
 
 Указом Президента України від 23 листопада 2026 року № 1136/2026 Національну премію України імені Бориса Патона 2026 року присуджено авторському колективу за роботу **«Прогнозування властивостей елементів конструкцій і систем різноцільового призначення за дії фізичних полів»**. Серед лауреатів — троє наших колег з Інституту механіки ім. С. П. Тимошенка НАН України.
 
@@ -38,7 +38,7 @@ featured: true
 
 <!-- en:start -->
 
-*Badge of honour of the Borys Paton National Prize of Ukraine. Photograph from the [official website of the President of Ukraine](https://www.president.gov.ua/photos/prezident-vidznachiv-naukovciv-nacionalnoyu-premiyeyu-ukrayi-8369), published by the NAS of Ukraine. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).*
+*Badge of honour of the Borys Paton National Prize of Ukraine. Photograph from the [official website of the President of Ukraine](https://www.president.gov.ua/photos/prezident-vidznachiv-naukovciv-nacionalnoyu-premiyeyu-ukrayi-8369), published by the NAS of Ukraine. CC BY-NC-ND 4.0.*
 
 Under Presidential Decree No. 1136/2026 of 23 November 2026, the 2026 Borys Paton National Prize of Ukraine was awarded to the team behind the work **“Forecasting the properties of elements of structures and systems for multi-purpose use under the influence of physical fields.”** Among the laureates are three of our colleagues at the S. P. Timoshenko Institute of Mechanics of the National Academy of Sciences of Ukraine.
 

@@ -1,8 +1,8 @@
 ---
 name: "Юрчук Василь Миколайович"
 nameEn: "Vasyl M. Yurchuk"
-position: "Заступник завідувача відділу, старший науковий співробітник"
-positionEn: "Deputy Head of Department, Senior Researcher"
+position: "Завідувач відділу реології"
+positionEn: "Head of the Department of Rheology"
 department: "Відділ реології"
 departmentEn: "Department of Rheology"
 departmentUrl: "/departments/02-rheology/"
@@ -11,7 +11,7 @@ degreeEn: "Doctor of Physical and Mathematical Sciences"
 email: "vasil_2008@ukr.net"
 photo: "/people/yurchuk.png"
 featured: false
-order: 6
+order: 1
 
 profiles:
   - label: "Scopus"

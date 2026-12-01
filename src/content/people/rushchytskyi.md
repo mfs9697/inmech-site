@@ -1,8 +1,8 @@
 ---
 name: "Рущицький Ярема Ярославович"
 nameEn: "Jeremiah Rushchitsky"
-position: "Завідувач відділу реології"
-positionEn: "Head of the Department of Rheology"
+position: "Головний науковий співробітник"
+positionEn: "Principal Researcher"
 department: "Відділ реології"
 departmentEn: "Department of Rheology"
 departmentUrl: "/departments/02-rheology/"
@@ -13,7 +13,7 @@ academicTitleEn: "Corresponding Member of the NAS of Ukraine, Professor, Honorar
 email: "rushch@inmech.kyiv.ua"
 photo: "/people/rushchitsky.png"
 featured: false
-order: 1
+order: 2
 
 profiles:
   - label: "Google Scholar"

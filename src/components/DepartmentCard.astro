@@ -1,12 +1,14 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { statisticLabel } from '../utils/department-statistics.mjs';
 
 interface Props {
   entry: CollectionEntry<'departments'>;
   lang?: 'uk' | 'en';
+  staffCount?: number;
 }
 
-const { entry, lang = 'uk' } = Astro.props;
+const { entry, lang = 'uk', staffCount } = Astro.props;
 const isEnglish = lang === 'en';
 const isSharedUseCenter = entry.id === 'lms-scadas-mobile-center';
 const number = isSharedUseCenter ? (isEnglish ? '01C' : '01Ц') : String(entry.data.number).padStart(2, '0');
@@ -28,5 +30,20 @@ const departmentUrl = isEnglish ? `${base}/en/departments/${entry.id}/` : `${bas
     </h3>
     <p>{summary}</p>
     {head && <p class="department-head">{headLabel}: {head}</p>}
+    {staffCount !== undefined && <p class="department-staff-count" data-department-staff={entry.data.number}>
+      <strong>{staffCount}</strong> {statisticLabel('staff', staffCount, lang)}
+    </p>}
   </div>
 </article>
+
+<style>
+  .department-card .department-staff-count {
+    display: inline-block;
+    margin-top: 8px;
+    border-radius: 8px;
+    padding: 2px 8px;
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    font-size: 0.875rem;
+  }
+</style>

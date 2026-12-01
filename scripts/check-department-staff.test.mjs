@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { buildDepartmentStaff } from '../src/utils/department-staff.mjs';
+import { buildDepartmentStatistics, statisticLabel } from '../src/utils/department-statistics.mjs';
 
 const head = 'Завідувач відділу';
 const deputy = 'Заступник завідувача відділу';
@@ -81,3 +82,70 @@ for (const [description, edit, error] of regressionCases) {
     assert.throws(() => resolve(input), error);
   });
 }
+
+function statisticsFixture() {
+  const { people, mechanics, structures, creep } = fixture();
+  Object.assign(mechanics.data, { order: 1, group: 'Обчислювальна механіка', groupEn: 'Computational Mechanics' });
+  Object.assign(structures.data, { order: 2, group: 'Оболонки', groupEn: 'Shells' });
+  Object.assign(creep.data, { order: 3, group: 'Повзучість', groupEn: 'Creep' });
+  const centre = { id: 'centre', data: {
+    number: 0, order: 1.5, group: mechanics.data.group, groupEn: mechanics.data.groupEn,
+    staff: [{ name: 'Кравець Андрій Петрович', nameEn: 'Andrii P. Kravets' }]
+  }};
+  people.push(
+    { id: 'former', data: { name: 'Грищенко Павло Юрійович', historical: true } },
+    { id: 'unlisted', data: { name: 'Олійник Оксана Петрівна', departmentUrl: '/departments/mechanics/' } }
+  );
+  return { departments: [creep, centre, mechanics, structures], people, mechanics, creep };
+}
+
+test('counts current department lists, retains the centre card and skips historical and unlisted profiles', () => {
+  const { departments, people } = statisticsFixture();
+  const result = buildDepartmentStatistics(departments, people);
+  assert.equal(result.departmentCount, 3);
+  assert.equal(result.staffCount, 4);
+  assert.equal(result.assignmentCount, 5);
+  assert.equal(result.engineerCount, 0);
+  assert.deepEqual(result.groups.map(group => [group.title, group.titleEn, group.departmentCount, group.staffCount]), [
+    ['Обчислювальна механіка', 'Computational Mechanics', 1, 2],
+    ['Оболонки', 'Shells', 1, 2],
+    ['Повзучість', 'Creep', 1, 1]
+  ]);
+  assert.deepEqual(result.groups[0].entries.map(({ entry, staffCount }) => [entry.id, staffCount]), [
+    ['mechanics', 2], ['centre', undefined]
+  ]);
+});
+
+test('counts one staff member per research area even with two appointments in that area', () => {
+  const { departments, people, creep } = statisticsFixture();
+  Object.assign(creep.data, { group: 'Оболонки', groupEn: 'Shells' });
+  const result = buildDepartmentStatistics(departments, people);
+  assert.equal(result.staffCount, 4);
+  assert.equal(result.assignmentCount, 5);
+  assert.deepEqual(result.groups.map(group => group.staffCount), [2, 2]);
+});
+
+test('adding and removing a leading engineer without a profile changes all relevant totals', () => {
+  const { departments, people, mechanics } = statisticsFixture();
+  const before = buildDepartmentStatistics(departments, people);
+  mechanics.data.staff.push({
+    name: 'Снігур Катерина Іванівна', nameEn: 'Kateryna I. Snihur',
+    position: 'Провідний інженер', positionEn: 'Leading Engineer'
+  });
+  const changed = buildDepartmentStatistics(departments, people);
+  assert.equal(changed.staffCount, before.staffCount + 1);
+  assert.equal(changed.assignmentCount, before.assignmentCount + 1);
+  assert.equal(changed.engineerCount, before.engineerCount + 1);
+  assert.equal(changed.groups[0].staffCount, before.groups[0].staffCount + 1);
+  assert.equal(changed.groups[0].entries[0].staffCount, before.groups[0].entries[0].staffCount + 1);
+  mechanics.data.staff.pop();
+  assert.deepEqual(buildDepartmentStatistics(departments, people), before);
+});
+
+test('localises staff labels without changing the counts', () => {
+  assert.equal(statisticLabel('staff', 101, 'uk'), 'співробітник');
+  assert.equal(statisticLabel('staff', 102, 'uk'), 'співробітники');
+  assert.equal(statisticLabel('staff', 105, 'uk'), 'співробітників');
+  assert.equal(statisticLabel('staff', 1, 'en'), 'staff member');
+  assert.equal(statisticLabel('staff', 101, 'en'), 'staff members');
+});

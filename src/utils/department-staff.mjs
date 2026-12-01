@@ -17,7 +17,7 @@ const approvedMultipleDepartments = new Map([
   ['молтасов андрій валерійович', new Map([[5, 'Старший науковий співробітник'], [8, ACTING]])]
 ]);
 
-function nameKey(name) {
+export function nameKey(name) {
   return name.normalize('NFC').replace(/[’ʼ]/gu, "'").trim().replace(/\s+/gu, ' ').toLowerCase();
 }
 

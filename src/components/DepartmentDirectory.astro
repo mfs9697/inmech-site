@@ -1,0 +1,74 @@
+---
+import { getCollection } from 'astro:content';
+import DepartmentCard from './DepartmentCard.astro';
+import DepartmentStatistics from './DepartmentStatistics.astro';
+import { buildDepartmentStatistics, statisticLabel } from '../utils/department-statistics.mjs';
+
+const { lang = 'uk' } = Astro.props as { lang?: 'uk' | 'en' };
+const english = lang === 'en';
+const [departments, people] = await Promise.all([getCollection('departments'), getCollection('people')]);
+const statistics = buildDepartmentStatistics(departments, people);
+---
+<section class="page-hero">
+  <div class="container">
+    <div class="panel">
+      <p class="eyebrow">{english ? 'Structure of the Institute' : 'Структура Інституту'}</p>
+      <h1>{english ? 'Research departments' : 'Наукові відділи'}</h1>
+      <p class="lead">
+        {english
+          ? 'The research departments of the Institute are grouped according to the main areas of scientific activity. Each department has a separate page with its history, research areas, staff and contact information.'
+          : 'Наукові відділи Інституту згруповано за основними напрямами досліджень. Кожен відділ має окрему сторінку з історією, науковими напрямами, складом співробітників і контактною інформацією.'}
+      </p>
+    </div>
+    <DepartmentStatistics statistics={statistics} lang={lang} />
+  </div>
+</section>
+
+<section class="section">
+  <div class="container department-groups">
+    {statistics.groups.map(({ title, titleEn, entries, staffCount, departmentCount }, index) => {
+      const id = `department-group-${index + 1}`;
+      return (
+        <section class="department-group" aria-labelledby={id}>
+          <header class="department-group-heading">
+            <h2 id={id}>{english ? titleEn : title}</h2>
+            {departmentCount > 0 && (
+              <p class="department-group-count" data-group-staff={staffCount}>
+                {departmentCount} {statisticLabel('department', departmentCount, lang)} · {staffCount} {statisticLabel('staff', staffCount, lang)}
+              </p>
+            )}
+          </header>
+          <div class="department-grid">
+            {entries.map(({ entry, staffCount }) => <DepartmentCard entry={entry} lang={lang} staffCount={staffCount} />)}
+          </div>
+        </section>
+      );
+    })}
+  </div>
+</section>
+
+<style>
+  .department-groups {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .department-group-heading {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 5px 16px;
+    margin-bottom: 14px;
+  }
+
+  .department-group-heading h2 {
+    margin: 0;
+  }
+
+  .department-group-count {
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--accent-dark);
+  }
+</style>

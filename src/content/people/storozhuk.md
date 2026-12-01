@@ -1,8 +1,8 @@
 ---
 name: "Сторожук Євген Анатолійович"
 nameEn: "Yevhen A. Storozhuk"
-position: "Заступник завідувача відділу, виконує обов’язки завідувача відділу"
-positionEn: "Deputy Head of Department, Acting Head of Department"
+position: "Заступник завідувача відділу"
+positionEn: "Deputy Head of Department"
 department: "Відділ динаміки та стійкості суцільних середовищ"
 departmentEn: "Department of Dynamics and Stability of Continua"
 departmentUrl: "/departments/01-dynamics-stability/"

@@ -28,6 +28,14 @@ deployment state.
 - Do not modify `package-lock.json` unless dependencies genuinely change.
 - Do not run `npm audit fix --force`.
 
+## AI-Assisted Content Publication
+
+- For content tasks prepared in subject-specific ChatGPT conversations and handed off
+  to the website project, follow [the publication workflow](docs/workflows/AI-assisted-publication-workflow.md)
+  and [the handoff template](docs/workflows/publication-task-template.md).
+- These documents complement the existing repository rules; they do not grant
+  additional permissions or authorize merges or deployments.
+
 ## Security
 
 - Do not expose credentials, SSH keys, GitHub secrets, deployment secrets, server

@@ -21,7 +21,7 @@ featured: true
 
 - **[Євген Анатолійович Сторожук](/people/storozhuk/)** — заступник директора Інституту з науково-організаційної роботи, доктор фізико-математичних наук, професор, член-кореспондент НАН України.
 - **[Володимир Ананійович Максимюк](/people/maksymyuk/)** — провідний науковий співробітник відділу динаміки та стійкості суцільних середовищ, доктор фізико-математичних наук.
-- **[Ярослав Олександрович Жук](/people/zhuk-yaroslav/)** — завідувач відділу термопластичності Інституту та кафедри теоретичної та прикладної механіки Київського національного університету імені Тараса Шевченка, доктор фізико-математичних наук, професор, член-кореспондент НАН України.
+- **[Ярослав Олександрович Жук](/people/zhuk-yaroslav/)** — завідувач відділу термопружності Інституту та кафедри теоретичної та прикладної механіки Київського національного університету імені Тараса Шевченка, доктор фізико-математичних наук, професор, член-кореспондент НАН України.
 
 ## Авторський колектив
 
@@ -44,7 +44,7 @@ Under Presidential Decree No. 1136/2026 of 23 November 2026, the 2026 Borys Pato
 
 - **[Yevhen A. Storozhuk](/en/people/storozhuk/)** is Deputy Director for Scientific and Organizational Work at the Institute, a Doctor of Physical and Mathematical Sciences, a professor, and a corresponding member of the NAS of Ukraine.
 - **[Volodymyr A. Maksymyuk](/en/people/maksymyuk/)** is a leading researcher in the Department of Dynamics and Stability of Continua and a Doctor of Physical and Mathematical Sciences.
-- **[Yaroslav O. Zhuk](/en/people/zhuk-yaroslav/)** heads the Institute’s Department of Thermoplasticity and the Department of Theoretical and Applied Mechanics at Taras Shevchenko National University of Kyiv. He is a Doctor of Physical and Mathematical Sciences, a professor, and a corresponding member of the NAS of Ukraine.
+- **[Yaroslav O. Zhuk](/en/people/zhuk-yaroslav/)** heads the Institute’s Department of Thermoelasticity and the Department of Theoretical and Applied Mechanics at Taras Shevchenko National University of Kyiv. He is a Doctor of Physical and Mathematical Sciences, a professor, and a corresponding member of the NAS of Ukraine.
 
 ## Award-winning team
 

@@ -1,8 +1,8 @@
 ---
 name: "Карнаухов Василь Гаврилович"
 nameEn: "Vasyl H. Karnaukhov"
-position: "Завідувач відділу термопружності"
-positionEn: "Head of the Department of Thermoelasticity"
+position: "Головний науковий співробітник"
+positionEn: "Principal Researcher"
 department: "Відділ термопружності"
 departmentEn: "Department of Thermoelasticity"
 departmentUrl: "/departments/07-thermoelasticity/"
@@ -13,7 +13,7 @@ academicTitleEn: "Professor"
 email: "karn@inmech.kyiv.ua"
 photo: "/people/karnaukhov.png"
 featured: false
-order: 1
+order: 3
 
 profiles:
   - label: "Scopus"
@@ -32,8 +32,8 @@ researchAreasEn:
   - "Numerical and analytical methods for solving coupled problems of thermoelectromechanics."
   - "Mathematical models and methods for studying active damping of forced vibrations of thin-walled structural elements using piezoelectric inclusions."
 
-professionalActivity: "Наукова діяльність пов'язана з термомеханікою зв'язаних полів, електротермов'язкопружністю, дисипативним розігрівом непружних тіл та активним демпфуванням коливань тонкостінних елементів конструкцій."
-professionalActivityEn: "Scientific activity is related to coupled-field thermomechanics, electrothermoviscoelasticity, dissipative heating of inelastic bodies, and active damping of vibrations of thin-walled structural elements."
+professionalActivity: "Починаючи з 1988 року впродовж багатьох років очолював відділ термопружності. Наукова діяльність пов'язана з термомеханікою зв'язаних полів, електротермов'язкопружністю, дисипативним розігрівом непружних тіл та активним демпфуванням коливань тонкостінних елементів конструкцій."
+professionalActivityEn: "He led the Department of Thermoelasticity for many years, starting in 1988. His research covers coupled-field thermomechanics, electrothermoviscoelasticity, dissipative heating of inelastic bodies, and active damping of vibrations of thin-walled structural elements."
 
 publications:
   - title: "Основні публікації"

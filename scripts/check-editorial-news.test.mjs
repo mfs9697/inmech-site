@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { accessDescription, kyivDay, homeSelection, activeOn, chronological } from '../src/utils/editorial.mjs';
+import { accessDescription, kyivDay, homeSelection, activeOn, chronological, selectHomeHighlight } from '../src/utils/editorial.mjs';
+
+import { homeQuickHighlights } from '../src/data/homeQuickHighlights.mjs';
 
 const focus = { priority: 2, start: '2026-12-05', end: '2026-12-25' };
 const entry = (id, day, fields = {}) => ({ id, data: { date: new Date(day), ...fields } });
@@ -47,4 +49,24 @@ test('renewed access updates the displayed range and the visibility window toget
   assert.equal(activeOn(original, renewed.start), false);
   assert.equal(activeOn(renewed, renewed.start), true);
   assert.equal(activeOn(renewed, '2028-12-02'), false);
+});
+
+test('quick access: inclusive deadline and Kyiv midnight', () => {
+  const [ms28] = homeQuickHighlights;
+  assert.equal(selectHomeHighlight(homeQuickHighlights, '2026-12-04'), null);
+  assert.equal(selectHomeHighlight(homeQuickHighlights, '2026-12-05'), ms28);
+  assert.equal(selectHomeHighlight(homeQuickHighlights, kyivDay(new Date('2027-01-31T21:59:59Z'))), ms28);
+  assert.equal(selectHomeHighlight(homeQuickHighlights, kyivDay(new Date('2027-01-31T22:00:00Z'))), null);
+});
+
+test('quick access supports updated sections, priority and deterministic ties', () => {
+  const [ms28] = homeQuickHighlights;
+  const update = { id: 'section', kind: 'update', priority: 2, start: '2027-01-28', end: '2027-02-05' };
+  assert.equal(selectHomeHighlight([update, ms28], '2027-01-30'), ms28);
+  assert.equal(selectHomeHighlight([ms28, update], '2027-02-01'), update);
+  assert.equal(selectHomeHighlight([ms28, update], '2027-02-06'), null);
+  const urgent = { ...update, priority: 1 };
+  assert.equal(selectHomeHighlight([ms28, urgent], '2027-01-30'), urgent);
+  const tie = { ...urgent, id: 'a' };
+  assert.equal(selectHomeHighlight([urgent, tie], '2027-01-30'), tie);
 });

@@ -38,3 +38,10 @@ export function accessDescription(period, en) {
     ? `The confirmed period of free access for the Institute is from ${start} through ${end}, inclusive. During this period, authentication is automatic through the Institute’s registered IP addresses.`
     : `Безкоштовний доступ для Інституту надано з ${start} до ${end} включно. У цей період авторизація здійснюється автоматично за зареєстрованими IP-адресами Інституту.`;
 }
+
+/** Select at most one active temporary quick-access entry. */
+export function selectHomeHighlight(entries, day) {
+  return entries.filter(entry => activeOn(entry, day)).sort((a, b) =>
+    a.priority - b.priority || b.start.localeCompare(a.start) || a.id.localeCompare(b.id)
+  )[0] ?? null;
+}

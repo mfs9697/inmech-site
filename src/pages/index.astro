@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import { hasNewsScope } from '../utils/newsScopes';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import HomeNewsBlock from '../components/HomeNewsBlock.astro';
+import EditorialNews from '../components/EditorialNews.astro';
 import HomeVacanciesButton from '../components/HomeVacanciesButton.astro';
 import { activeVacancyAnnouncements } from '../data/vacancies';
 import DepartmentCard from '../components/DepartmentCard.astro';
@@ -19,9 +19,7 @@ function withBase(path: string) {
 }
 
 const news = (await getCollection('news'))
-  .filter((entry) => hasNewsScope(entry, 'institute'))
-  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
-  .slice(0, 4);
+  .filter((entry) => hasNewsScope(entry, 'institute'));
 
 const departments = (await getCollection('departments'))
   .sort((a, b) => a.data.order - b.data.order);
@@ -93,7 +91,7 @@ const groupedDepartments = [...departments.reduce((acc, entry) => {
         </div>
       </div>
 
-      <HomeNewsBlock entries={news} archiveHref="/news/" lang="uk" />
+      <EditorialNews entries={news} lang="uk" />
     </div>
   </section>
 

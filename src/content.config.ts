@@ -4,6 +4,9 @@ import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { electionDocumentSchema } from './data/elections/documents-schema.mjs';
 
+const calendarRange = z.object({ start: z.iso.date(), end: z.iso.date() });
+const orderedRange = (range: { start: string; end: string }) => range.start <= range.end;
+
 const news = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/news' }),
   schema: z.object({
@@ -24,6 +27,9 @@ const news = defineCollection({
     imageSecondaryAlt: z.string().optional(),
     imageSecondaryAltEn: z.string().optional(),
     year: z.number(),
+    focus: calendarRange.extend({ priority: z.union([z.literal(1), z.literal(2), z.literal(3)]) }).refine(orderedRange).optional(),
+    achievement: z.boolean().default(false),
+    availability: calendarRange.refine(orderedRange).optional(),
     featured: z.boolean().default(false),
     externalUrl: z.string().optional()
   })

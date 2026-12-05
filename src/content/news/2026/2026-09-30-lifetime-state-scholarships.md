@@ -8,6 +8,7 @@ category: "Відзнаки"
 categoryEn: "Honours"
 tags: ["НАН України", "державні стипендії", "відзнаки"]
 tagsEn: ["NAS of Ukraine", "state scholarships", "honours"]
+achievement: true
 year: 2026
 featured: true
 ---

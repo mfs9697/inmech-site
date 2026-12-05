@@ -1,0 +1,61 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import HomeNewsBlock from './HomeNewsBlock.astro';
+import { homeSelection, publicationDate } from '../utils/editorial.mjs';
+interface Props { entries: CollectionEntry<'news'>[]; lang: 'uk' | 'en' }
+const { entries, lang } = Astro.props;
+const en = lang === 'en';
+const prefix = en ? '/en' : '';
+const windows = entries.flatMap(({data}) => data.focus ? [data.focus] : []);
+// Selections can change only on a start date or the day following an end date.
+const boundaries = [...new Set(windows.flatMap(({start, end}) => [
+  start, new Date(Date.parse(end) + 86400000).toISOString().slice(0, 10)
+]))].sort();
+const selections = ['', ...boundaries].map(day => ({day, ...homeSelection(entries, day)}));
+---
+<a href={prefix + '/achievements/'}>{en ? 'Research Achievements' : 'Наукові здобутки'} →</a>
+<editorial-news>
+{selections.map(({day, focus, latest}, index) => {
+  const Wrapper = index ? 'template' : 'div';
+  return <Wrapper data-start={day}><div>
+    {focus.length > 0 && <section id="focus"><h3>{en ? 'In Focus' : 'У центрі уваги'}</h3>
+      <div class="focus-grid">{focus.map(({id,data}) => <article class="panel">
+        {data.image && <img src={data.image} alt={(en ? data.imageAltEn : data.imageAlt) ?? ''} />}
+        <div class="meta-line"><time datetime={data.date.toISOString().slice(0,10)}>{publicationDate(data.date, en)}</time><span>{en ? data.categoryEn ?? data.category : data.category}</span></div>
+        <h4><a href={data.externalUrl ?? prefix + '/news/' + id + '/'}>{en ? data.titleEn ?? data.title : data.title}</a></h4>
+        <p>{en ? data.descriptionEn ?? data.description : data.description}</p>
+      </article>)}</div></section>}
+    <h3>{en ? 'Latest News' : 'Останні новини'}</h3>
+    <HomeNewsBlock entries={latest} lang={lang} />
+  </div></Wrapper>;
+})}
+</editorial-news>
+<script>
+ import { kyivDay } from '../utils/editorial.mjs';
+ class EditorialNews extends HTMLElement {
+   connectedCallback() {
+     const target = this.querySelector(':scope > div')!;
+     const fallback = target.cloneNode(true) as HTMLElement;
+     const choices = Array.from(this.querySelectorAll<HTMLTemplateElement>(':scope > template'));
+     let current = '';
+     const update = () => {
+       const today = kyivDay();
+       const selected = choices.filter(item => item.dataset.start! <= today).at(-1);
+       const start = selected?.dataset.start ?? '';
+       if (start === current) return;
+       current = start;
+       target.replaceChildren((selected?.content ?? fallback.firstElementChild!).cloneNode(true));
+     };
+     update();
+     window.addEventListener('pageshow', update);
+     document.addEventListener('visibilitychange', update);
+     window.setInterval(update, 60000);
+   }
+ }
+ customElements.define('editorial-news', EditorialNews);
+</script>
+<style>
+ editorial-news{display:block} h3{margin:1.5rem 0 1rem;font-size:1.5rem}
+ .focus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+ article{padding:1.25rem} img{width:100%;height:10rem;object-fit:contain} h4{font-size:1.25rem;margin:.75rem 0}
+</style>

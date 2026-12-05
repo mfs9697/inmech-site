@@ -19,11 +19,15 @@ const selections = ['', ...boundaries].map(day => ({day, ...homeSelection(entrie
   const Wrapper = index ? 'template' : 'div';
   return <Wrapper data-start={day}><div>
     {focus.length > 0 && <section id="focus"><h3>{en ? 'In Focus' : 'У центрі уваги'}</h3>
-      <div class="focus-grid">{focus.map(({id,data}) => <article class="panel">
-        {data.image && <img src={data.image} alt={(en ? data.imageAltEn : data.imageAlt) ?? ''} />}
-        <div class="meta-line"><time datetime={data.date.toISOString().slice(0,10)}>{publicationDate(data.date, en)}</time><span>{en ? data.categoryEn ?? data.category : data.category}</span></div>
-        <h4><a href={data.externalUrl ?? prefix + '/news/' + id + '/'}>{en ? data.titleEn ?? data.title : data.title}</a></h4>
-        <p>{en ? data.descriptionEn ?? data.description : data.description}</p>
+      <div class="focus-grid">{focus.map(({id,data}) => <article class="panel focus-card">
+        {data.image && <a class="focus-image" href={data.externalUrl ?? prefix + '/news/' + id + '/'} aria-label={en ? data.titleEn ?? data.title : data.title}>
+          <img src={data.image} alt={(en ? data.imageAltEn : data.imageAlt) ?? ''} loading="eager" decoding="async" />
+        </a>}
+        <div class="focus-content">
+          <div class="meta-line"><time datetime={data.date.toISOString().slice(0,10)}>{publicationDate(data.date, en)}</time><span>{en ? data.categoryEn ?? data.category : data.category}</span></div>
+          <h4><a href={data.externalUrl ?? prefix + '/news/' + id + '/'}>{en ? data.titleEn ?? data.title : data.title}</a></h4>
+          <p>{en ? data.descriptionEn ?? data.description : data.description}</p>
+        </div>
       </article>)}</div></section>}
     <h3>{en ? 'Latest News' : 'Останні новини'}</h3>
     <HomeNewsBlock entries={latest} lang={lang} />
@@ -57,5 +61,18 @@ const selections = ['', ...boundaries].map(day => ({day, ...homeSelection(entrie
 <style>
  editorial-news{display:block} h3{margin:1.5rem 0 1rem;font-size:1.5rem}
  .focus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
- article{padding:1.25rem} img{width:100%;height:10rem;object-fit:contain} h4{font-size:1.25rem;margin:.75rem 0}
+ .focus-card{padding:0;overflow:hidden}
+ .focus-image{display:block;overflow:hidden}
+ .focus-image img{display:block;width:100%;height:auto;aspect-ratio:16 / 9;object-fit:cover;object-position:center;transition:transform .25s ease}
+ .focus-content{padding:1.25rem}
+ h4{font-size:1.25rem;margin:.75rem 0}
+ @media (hover:hover) and (prefers-reduced-motion:no-preference){
+   .focus-image:hover img{transform:scale(1.03)}
+ }
+ @media (prefers-reduced-motion:reduce){
+   .focus-image img{transition:none}
+ }
+ @media (min-width:860px){
+   .focus-card:only-child:has(.focus-image){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+ }
 </style>

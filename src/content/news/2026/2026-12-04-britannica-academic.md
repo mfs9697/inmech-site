@@ -9,9 +9,14 @@ categoryEn: "Announcements"
 tags: ["Britannica Academic", "EIFL", "інформаційні ресурси"]
 tagsEn: ["Britannica Academic", "EIFL", "information resources"]
 availability: { start: "2026-12-02", end: "2027-12-01" }
+image: "/images/news/2026/britannica-academic.webp"
+imageAlt: "Наукові книги та ноутбук з умовним інтерфейсом академічного ресурсу"
+imageAltEn: "Scientific books and a laptop displaying a conceptual academic resource interface"
 year: 2026
 featured: false
 ---
+
+*Тематична ілюстрація Інституту, створена за допомогою ШІ.*
 
 Інститут механіки ім. С. П. Тимошенка НАН України отримав безкоштовний доступ до міжнародного інформаційного ресурсу Britannica Academic у межах ініціативи EIFL з підтримки українських наукових та освітніх установ.
 
@@ -29,6 +34,8 @@ Britannica Academic є інформаційним ресурсом, призна
 - [Відеопрезентація ASK Britannica](https://www.youtube.com/watch?v=CPhCZA3nNzs) — пошукового інструменту на основі штучного інтелекту.
 
 <!-- en:start -->
+
+*Thematic illustration by the Institute, created with AI assistance.*
 
 The S. P. Timoshenko Institute of Mechanics of the National Academy of Sciences of Ukraine has received free access to Britannica Academic through the EIFL initiative supporting Ukrainian research and educational institutions.
 

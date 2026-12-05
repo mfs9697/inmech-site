@@ -1,0 +1,15 @@
+---
+import { getCollection } from 'astro:content';
+import { hasNewsScope } from '../utils/newsScopes';
+import { chronological } from '../utils/editorial.mjs';
+const { en = false } = Astro.props;
+const entries = (await getCollection('news')).filter(entry => entry.data.achievement && hasNewsScope(entry, 'institute')).sort(chronological);
+const years = [...new Set(entries.map(entry => entry.data.year))];
+---
+<div class="container section">
+<h1>{en ? 'Research Achievements' : 'Наукові здобутки'}</h1>
+{years.map(year => <section><h2>{year}</h2><ul>{entries.filter(entry => entry.data.year === year).map(({id,data}) =>
+  <li><a href={data.externalUrl ?? (en ? '/en' : '') + '/news/' + id + '/'}>{en ? data.titleEn ?? data.title : data.title}</a>
+    <p>{en ? data.descriptionEn ?? data.description : data.description}</p></li>)}</ul></section>)}
+</div>
+<style>section{margin-top:2rem}ul{padding:0;list-style:none}li{padding:1rem 0;border-bottom:1px solid var(--line)}li a{font-size:1.2rem;font-weight:700}p{margin:.4rem 0}</style>

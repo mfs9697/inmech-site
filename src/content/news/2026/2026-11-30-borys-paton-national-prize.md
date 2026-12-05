@@ -11,6 +11,8 @@ tagsEn: ["NAS of Ukraine", "Borys Paton National Prize", "honours"]
 image: "/images/news/2026/borys-paton-national-prize-medal.jpg"
 imageAlt: "Почесний знак лауреата Національної премії України імені Бориса Патона у футлярі"
 imageAltEn: "Badge of honour of the Borys Paton National Prize of Ukraine in its presentation case"
+achievement: true
+focus: { priority: 1, start: "2026-11-30", end: "2027-01-13" }
 year: 2026
 featured: true
 ---

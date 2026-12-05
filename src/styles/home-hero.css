@@ -213,3 +213,8 @@
     flex-direction: column;
   }
 }
+
+@media (max-width: 480px) {
+  .home-department-group { min-width: 0; overflow-wrap: anywhere; }
+  .home-department-group .department-grid { grid-template-columns: minmax(0, 1fr); }
+}

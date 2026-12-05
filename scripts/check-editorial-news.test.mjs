@@ -1,0 +1,38 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { kyivDay, homeSelection, activeOn, chronological } from '../src/utils/editorial.mjs';
+
+const focus = { priority: 2, start: '2026-12-05', end: '2026-12-25' };
+const entry = (id, day, fields = {}) => ({ id, data: { date: new Date(day), ...fields } });
+const award = entry('award','2026-11-30',{ achievement: true, focus: { priority: 1, start: '2026-11-30', end: '2027-01-13' } });
+const young = entry('young','2026-12-05',{ achievement: true, focus });
+const ordinary = Array.from({ length: 4 }, (_, i) => entry('news-' + i, '2026-12-06', { featured: true }));
+const entries = [young, ...ordinary, award];
+
+test('selection on inclusive dates and across New Year', () => {
+  for (const [day, ids] of [
+    ['2026-11-29', []], ['2026-12-04',['award']], ['2026-12-05',['award','young']],
+    ['2026-12-25',['award','young']], ['2026-12-26',['award']], ['2027-01-13',['award']], ['2027-01-14',[]]
+  ]) {
+    const selected = homeSelection(entries, day);
+    assert.deepEqual(selected.focus.map(item => item.id), ids);
+    assert.equal(selected.latest.length, 4);
+    assert.ok(selected.latest.every(item => !selected.focus.includes(item)));
+  }
+  assert.deepEqual(homeSelection(entries,'2026-12-07').latest, ordinary);
+  assert.equal(entries.filter(item => item.data.achievement).length, 2);
+  assert.equal([...entries].sort(chronological)[0], ordinary[0]);
+});
+
+test('third candidate, date and stable ID break ties', () => {
+  const next = entry('another','2026-12-06',{ focus });
+  assert.deepEqual(homeSelection([...entries,next],'2026-12-07').focus,[award,next]);
+  const tie = entry('a','2026-12-06',{ focus });
+  assert.deepEqual(homeSelection([...entries,next,tie],'2026-12-07').focus,[award,tie]);
+});
+
+test('Kyiv midnight expires practical access', () => {
+  const period = { start: '2026-12-02', end: '2027-12-01' };
+  assert.ok(activeOn(period, kyivDay(new Date('2027-12-01T21:59:59Z'))));
+  assert.ok(!activeOn(period, kyivDay(new Date('2027-12-01T22:00:00Z'))));
+});

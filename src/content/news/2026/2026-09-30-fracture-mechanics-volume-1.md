@@ -14,6 +14,7 @@ imageAltEn: "Cover of Volume 1 of “Fracture Mechanics and Adjacent Fields”"
 imageSecondary: "/assets/img/history/books/978-3-032-30684-5.webp"
 imageSecondaryAlt: "Обкладинка другого тому монографії «Fracture Mechanics and Adjacent Fields»"
 imageSecondaryAltEn: "Cover of Volume 2 of “Fracture Mechanics and Adjacent Fields”"
+achievement: true
 year: 2026
 featured: true
 ---

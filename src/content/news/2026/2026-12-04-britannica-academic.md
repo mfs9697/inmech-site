@@ -8,6 +8,7 @@ category: "Оголошення"
 categoryEn: "Announcements"
 tags: ["Britannica Academic", "EIFL", "інформаційні ресурси"]
 tagsEn: ["Britannica Academic", "EIFL", "information resources"]
+availability: { start: "2026-12-02", end: "2027-12-01" }
 year: 2026
 featured: false
 ---

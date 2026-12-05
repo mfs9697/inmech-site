@@ -1,0 +1,23 @@
+---
+import { getEntry } from 'astro:content';
+const { en = false } = Astro.props;
+const entry = await getEntry('news','2026/2026-12-04-britannica-academic');
+const period = entry?.data.availability;
+---
+{period && <aside class="container panel" data-access-period={JSON.stringify(period)}>
+<h2>Britannica Academic</h2>
+<p>{en ? 'The Institute received 12 months of free access starting December 2, 2026. During this period, users are authenticated automatically through the Institute’s registered IP addresses.' : 'Інститут отримав 12 місяців безкоштовного доступу з 2 грудня 2026 року. У цей період авторизація здійснюється автоматично за зареєстрованими IP-адресами Інституту.'}</p>
+<a href="https://academic.eb.com/">{en ? 'Open Britannica Academic' : 'Перейти до Britannica Academic'}</a> · <a href={(en ? '/en' : '') + '/news/' + entry.id + '/'}>{en ? 'Institute announcement' : 'Повідомлення Інституту'}</a>
+</aside>}
+<script>
+ import { kyivDay, activeOn } from '../utils/editorial.mjs';
+ for (const block of document.querySelectorAll<HTMLElement>('[data-access-period]')) {
+   const period = JSON.parse(block.dataset.accessPeriod!);
+   const update = () => { block.hidden = !activeOn(period, kyivDay()); };
+   update();
+   window.addEventListener('pageshow', update);
+   document.addEventListener('visibilitychange', update);
+   window.setInterval(update, 60000);
+ }
+</script>
+<style>aside{padding:1.5rem}aside[hidden]{display:none}</style>

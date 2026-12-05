@@ -11,10 +11,12 @@ tags: ["механіка", "молоді вчені", "конкурси"]
 tagsEn: ["mechanics", "young scientists", "competitions"]
 focus: { priority: 2, start: "2026-12-05", end: "2026-12-25" }
 achievement: true
-image: "/people/borysenko.png"
-imageAlt: "Максим Юрійович Борисенко"
-imageAltEn: "Maksym Yu. Borysenko"
+image: "/images/news/2026/best-young-scientist-borysenko.webp"
+imageAlt: "Найкращий молодий вчений Академії 2026 — Максим Борисенко, номінація «Механіка». Символічна відзнака та мотиви механіки"
+imageAltEn: "Best Young Scientist of the Academy 2026 — Maksym Borysenko, Mechanics category. A symbolic award and mechanics motifs"
 ---
+
+*Тематична ілюстрація Інституту, створена за допомогою ШІ.*
 
 [Максим Юрійович Борисенко](/people/borysenko/), доктор технічних наук, старший дослідник, провідний науковий співробітник [відділу обчислювальних методів](/departments/04-computational-methods/) Інституту механіки ім. С. П. Тимошенка НАН України, став переможцем конкурсу «Найкращий молодий вчений Академії» 2026 року в номінації «Механіка».
 
@@ -31,6 +33,8 @@ imageAltEn: "Maksym Yu. Borysenko"
 [Офіційне повідомлення Ради молодих вчених НАН України](https://ysc-nasu.org.ua/ogolosheno-peremozhcziv-konkursu-najkrashhyj-molodyj-vchenyj-akademiyi-2026-roku/) · [Банер конкурсу на сайті Ради](https://ysc-nasu.org.ua/wp-content/uploads/2026/10/best-young-nasu.jpeg).
 
 <!-- en:start -->
+
+*Thematic illustration by the Institute, created with AI assistance.*
 
 [Maksym Yu. Borysenko](/en/people/borysenko/), Doctor of Technical Sciences, Senior Researcher and Leading Researcher in the [Department of Computational Methods](/en/departments/04-computational-methods/) at the S. P. Timoshenko Institute of Mechanics of the NAS of Ukraine, has won the mechanics category of the 2026 Best Young Scientist of the Academy competition.
 

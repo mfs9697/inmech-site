@@ -1,12 +1,13 @@
 ---
 import { getEntry } from 'astro:content';
+import { accessDescription } from '../utils/editorial.mjs';
 const { en = false } = Astro.props;
 const entry = await getEntry('news','2026/2026-12-04-britannica-academic');
 const period = entry?.data.availability;
 ---
 {period && <aside class="container panel" data-access-period={JSON.stringify(period)}>
 <h2>Britannica Academic</h2>
-<p>{en ? 'The Institute received 12 months of free access starting December 2, 2026. During this period, users are authenticated automatically through the Institute’s registered IP addresses.' : 'Інститут отримав 12 місяців безкоштовного доступу з 2 грудня 2026 року. У цей період авторизація здійснюється автоматично за зареєстрованими IP-адресами Інституту.'}</p>
+<p>{accessDescription(period, en)}</p>
 <a href="https://academic.eb.com/">{en ? 'Open Britannica Academic' : 'Перейти до Britannica Academic'}</a> · <a href={(en ? '/en' : '') + '/news/' + entry.id + '/'}>{en ? 'Institute announcement' : 'Повідомлення Інституту'}</a>
 </aside>}
 <script>

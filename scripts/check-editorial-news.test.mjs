@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { kyivDay, homeSelection, activeOn, chronological } from '../src/utils/editorial.mjs';
+import { accessDescription, kyivDay, homeSelection, activeOn, chronological } from '../src/utils/editorial.mjs';
 
 const focus = { priority: 2, start: '2026-12-05', end: '2026-12-25' };
 const entry = (id, day, fields = {}) => ({ id, data: { date: new Date(day), ...fields } });
@@ -35,4 +35,16 @@ test('Kyiv midnight expires practical access', () => {
   const period = { start: '2026-12-02', end: '2027-12-01' };
   assert.ok(activeOn(period, kyivDay(new Date('2027-12-01T21:59:59Z'))));
   assert.ok(!activeOn(period, kyivDay(new Date('2027-12-01T22:00:00Z'))));
+});
+
+test('renewed access updates the displayed range and the visibility window together', () => {
+  const original = { start: '2026-12-02', end: '2027-12-01' };
+  const renewed = { start: '2027-12-02', end: '2028-12-01' };
+  for (const [en, dates] of [[true, ['December 2, 2027', 'December 1, 2028']], [false, ['2 грудня 2027', '1 грудня 2028']]]) {
+    for (const date of dates) assert.ok(accessDescription(renewed, en).includes(date));
+    assert.notEqual(accessDescription(original, en), accessDescription(renewed, en));
+  }
+  assert.equal(activeOn(original, renewed.start), false);
+  assert.equal(activeOn(renewed, renewed.start), true);
+  assert.equal(activeOn(renewed, '2028-12-02'), false);
 });

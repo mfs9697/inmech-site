@@ -1,0 +1,33 @@
+---
+import { homeQuickHighlights } from '../data/homeQuickHighlights.mjs';
+import { publicationDate } from '../utils/editorial.mjs';
+
+interface Props { locale: 'uk' | 'en' }
+const { locale } = Astro.props;
+const en = locale === 'en';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const prefix = en ? '/en' : '';
+---
+{homeQuickHighlights.map(item => (
+  <a class="button hero-quick-highlight" href={base + prefix + item.path}
+     data-home-highlight={JSON.stringify({ id: item.id, priority: item.priority, start: item.start, end: item.end })}
+     hidden>
+    <span>{en ? item.titleEn : item.titleUk}</span>
+    <small>{item.kind === 'deadline'
+      ? (en ? 'Through ' : 'До ') + publicationDate(new Date(item.end), en).replace(/ р\.$/, ' року')
+      : en ? item.detailEn : item.detailUk}</small>
+  </a>
+))}
+<script>
+  import { kyivDay, selectHomeHighlight } from '../utils/editorial.mjs';
+  const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-home-highlight]'));
+  const entries = links.map(link => JSON.parse(link.dataset.homeHighlight!));
+  const update = () => {
+    const selected = selectHomeHighlight(entries, kyivDay());
+    links.forEach((link, index) => { link.hidden = entries[index].id !== selected?.id; });
+  };
+  update();
+  window.addEventListener('pageshow', update);
+  document.addEventListener('visibilitychange', update);
+  window.setInterval(update, 60_000);
+</script>

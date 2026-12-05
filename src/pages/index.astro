@@ -4,6 +4,7 @@ import { hasNewsScope } from '../utils/newsScopes';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import EditorialNews from '../components/EditorialNews.astro';
 import HomeVacanciesButton from '../components/HomeVacanciesButton.astro';
+import HomeQuickHighlight from '../components/HomeQuickHighlight.astro';
 import { activeVacancyAnnouncements } from '../data/vacancies';
 import DepartmentCard from '../components/DepartmentCard.astro';
 import { site } from '../data/site';
@@ -65,10 +66,8 @@ const groupedDepartments = [...departments.reduce((acc, entry) => {
             <a class="button primary" href={withBase('/departments/')}>Наукові відділи</a>
             <a class="button secondary" href={withBase('/news/')}>Останні новини</a>
             <HomeVacanciesButton locale="uk" href={withBase('/vacancies/')} announcements={activeVacancyAnnouncements} />
-            <a class="button secondary" href={withBase('/ncutam/')}>Національний комітет України з теоретичної і прикладної механіки</a>
-            <a class="button hero-election-button" href={withBase('/director-election/2026/')}>
-              Архів виборів директора · 2026
-            </a>
+            <a class="button secondary" href={withBase('/ncutam/')} aria-label="Національний комітет України з теоретичної і прикладної механіки" title="Національний комітет України з теоретичної і прикладної механіки">НКУТіПМ</a>
+            <HomeQuickHighlight locale="uk" />
           </div>
         </figure>
       </div>

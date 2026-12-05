@@ -1,3 +1,28 @@
+/* The homepage identity is already visible in the site header.
+   Keep its main heading available to assistive technology without a second
+   visible title. Only the single quick-access card occupies the hero area. */
+.home-quick-access {
+  padding: clamp(12px, 2vw, 24px) 0 8px;
+}
+.home-page-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.home-quick-access + #news {
+  padding-top: clamp(12px, 2vw, 24px);
+}
+#about .section-text + .section-text {
+  margin-top: 10px;
+}
+
 .hero-grid.hero-grid-single {
   grid-template-columns: 1fr;
 }

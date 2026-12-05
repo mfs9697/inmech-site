@@ -47,29 +47,18 @@ const groupedDepartments = [...departments.reduce((acc, entry) => {
   description={site.description}
   activePage="home"
 >
-  <section class="hero">
-    <div class="container hero-grid hero-grid-single">
-      <div class="hero-card hero-card-visual" data-block-tone="neutral">
-        <div class="hero-text">
-          <p class="eyebrow">Національна академія наук України</p>
-          <h1>Інститут механіки ім. С.П. Тимошенка НАН України</h1>
-          <p class="lead">
-            Провідна наукова установа НАН України, що здійснює фундаментальні та прикладні дослідження
-            в галузі механіки деформівного твердого тіла, динаміки, стійкості, термопружності,
-            повзучості, механіки руйнування та механіки композитних матеріалів.
-          </p>
-        </div>
-
-        <figure class="hero-image-card">
-          <img src={withBase('/assets/img/institute-logo-hero-2026.svg')} alt="Логотип Інституту механіки ім. С.П. Тимошенка НАН України" loading="eager" />
-          <div class="hero-actions hero-image-actions">
-            <a class="button primary" href={withBase('/departments/')}>Наукові відділи</a>
-            <a class="button secondary" href={withBase('/news/')}>Останні новини</a>
-            <HomeVacanciesButton locale="uk" href={withBase('/vacancies/')} announcements={activeVacancyAnnouncements} />
-            <a class="button secondary" href={withBase('/ncutam/')} aria-label="Національний комітет України з теоретичної і прикладної механіки" title="Національний комітет України з теоретичної і прикладної механіки">НКУТіПМ</a>
-            <HomeQuickHighlight locale="uk" />
-          </div>
-        </figure>
+  <section class="home-quick-access" aria-labelledby="home-page-title">
+    <div class="container">
+      <h1 id="home-page-title" class="home-page-title">Інститут механіки ім. С.П. Тимошенка НАН України</h1>
+      <div class="hero-image-card">
+        <img src={withBase('/assets/img/institute-logo-hero-2026.svg')} alt="Логотип Інституту механіки ім. С.П. Тимошенка НАН України" loading="eager" />
+        <nav class="hero-actions hero-image-actions" aria-label="Швидкий доступ">
+          <a class="button primary" href={withBase('/departments/')}>Наукові відділи</a>
+          <a class="button secondary" href={withBase('/news/')}>Останні новини</a>
+          <HomeVacanciesButton locale="uk" href={withBase('/vacancies/')} announcements={activeVacancyAnnouncements} />
+          <a class="button secondary" href={withBase('/ncutam/')} aria-label="Національний комітет України з теоретичної і прикладної механіки" title="Національний комітет України з теоретичної і прикладної механіки">НКУТіПМ</a>
+          <HomeQuickHighlight locale="uk" />
+        </nav>
       </div>
     </div>
   </section>
@@ -101,9 +90,14 @@ const groupedDepartments = [...departments.reduce((acc, entry) => {
           <p class="eyebrow">Про інститут</p>
           <h2 class="section-title">Наукова школа, дослідження та інженерні застосування</h2>
           <p class="section-text">
-            Інститут механіки ім. С.П. Тимошенка НАН України проводить дослідження у ключових напрямах
-            теоретичної та прикладної механіки, поєднуючи розвиток математичних моделей, експериментальні
-            дослідження, чисельне моделювання та впровадження результатів у практику.
+            Інститут механіки ім. С.П. Тимошенка НАН України — провідна наукова установа,
+            що здійснює фундаментальні та прикладні дослідження в галузі механіки деформівного
+            твердого тіла, динаміки, стійкості, термопружності, повзучості, механіки руйнування
+            та механіки композитних матеріалів.
+          </p>
+          <p class="section-text">
+            У своїй діяльності Інститут поєднує розвиток математичних моделей, експериментальні
+            дослідження, чисельне моделювання та впровадження наукових результатів у практику.
           </p>
         </div>
       </div>

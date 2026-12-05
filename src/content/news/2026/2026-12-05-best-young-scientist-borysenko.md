@@ -16,7 +16,7 @@ imageAlt: "Найкращий молодий вчений Академії 2026 
 imageAltEn: "Best Young Scientist of the Academy 2026 — Maksym Borysenko, Mechanics category. A symbolic award and mechanics motifs"
 ---
 
-*Тематична ілюстрація Інституту, створена за допомогою ШІ.*
+*Ілюстрація: Інститут механіки (ШІ).*
 
 [Максим Юрійович Борисенко](/people/borysenko/), доктор технічних наук, старший дослідник, провідний науковий співробітник [відділу обчислювальних методів](/departments/04-computational-methods/) Інституту механіки ім. С. П. Тимошенка НАН України, став переможцем конкурсу «Найкращий молодий вчений Академії» 2026 року в номінації «Механіка».
 
@@ -34,7 +34,7 @@ imageAltEn: "Best Young Scientist of the Academy 2026 — Maksym Borysenko, Mech
 
 <!-- en:start -->
 
-*Thematic illustration by the Institute, created with AI assistance.*
+*Illustration: Institute of Mechanics (AI-generated).*
 
 [Maksym Yu. Borysenko](/en/people/borysenko/), Doctor of Technical Sciences, Senior Researcher and Leading Researcher in the [Department of Computational Methods](/en/departments/04-computational-methods/) at the S. P. Timoshenko Institute of Mechanics of the NAS of Ukraine, has won the mechanics category of the 2026 Best Young Scientist of the Academy competition.
 

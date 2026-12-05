@@ -16,7 +16,7 @@ year: 2026
 featured: false
 ---
 
-*Тематична ілюстрація Інституту, створена за допомогою ШІ.*
+*Ілюстрація: Інститут механіки (ШІ).*
 
 Інститут механіки ім. С. П. Тимошенка НАН України отримав безкоштовний доступ до міжнародного інформаційного ресурсу Britannica Academic у межах ініціативи EIFL з підтримки українських наукових та освітніх установ.
 
@@ -35,7 +35,7 @@ Britannica Academic є інформаційним ресурсом, призна
 
 <!-- en:start -->
 
-*Thematic illustration by the Institute, created with AI assistance.*
+*Illustration: Institute of Mechanics (AI-generated).*
 
 The S. P. Timoshenko Institute of Mechanics of the National Academy of Sciences of Ukraine has received free access to Britannica Academic through the EIFL initiative supporting Ukrainian research and educational institutions.
 

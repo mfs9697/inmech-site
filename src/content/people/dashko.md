@@ -21,6 +21,9 @@ profiles:
     value: "0000-0002-4775-418X"
     url: "https://orcid.org/0000-0002-4775-418X"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/6507950998"
+    kind: "scopus"
 
 researchAreas:
   - "Теорія пружності."

@@ -15,7 +15,10 @@ photo: "/people/savelieva.png"
 featured: false
 order: 4
 
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/7003552992"
+    kind: "scopus"
 
 researchAreas:
   - "Теорія поширення лінійних і нелінійних хвиль у пружних і в’язкопружних матеріалах."

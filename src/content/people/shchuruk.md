@@ -18,6 +18,9 @@ profiles:
     value: "0009-0006-8860-0191"
     url: "https://orcid.org/0009-0006-8860-0191"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/6507542591"
+    kind: "scopus"
 
 researchAreas:
   - "Хвильові процеси в циліндричних ортотропних оболонках, які містять ідеальну або в’язку стисливу рідину."

@@ -19,6 +19,9 @@ profiles:
   - label: "ORCID"
     url: "https://orcid.org/0000-0002-2654-5143"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/13004786300"
+    kind: "scopus"
 
 researchAreas:
   - "Кінетика тріщин втоми."

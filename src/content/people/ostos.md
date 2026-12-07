@@ -22,6 +22,9 @@ profiles:
   - label: "ORCID"
     url: "https://orcid.org/0009-0007-3546-2247"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/57218594809"
+    kind: "scopus"
 
 researchAreasEn:
   - "Dynamic characteristics of an ideal compressible fluid excited by a spherical segment or a sphere in an infinite or semi-infinite cylindrical cavity."

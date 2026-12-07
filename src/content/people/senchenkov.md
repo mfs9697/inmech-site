@@ -22,6 +22,9 @@ profiles:
   - label: "ResearchGate"
     url: "https://www.researchgate.net/profile/I-Senchenkov"
     kind: "researchgate"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/7006220648"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка зв’язаних полів у матеріалах і елементах конструкцій."

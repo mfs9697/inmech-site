@@ -13,7 +13,13 @@ photo: "/people/ushakova.png"
 featured: false
 order: 7
 
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/57218917668"
+    kind: "scopus"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/60356621400"
+    kind: "scopus"
 
 researchAreas:
   - "Ідентифікація ядер спадковості нелінійно-в'язкопружних матеріалів за умов складного напруженого стану."

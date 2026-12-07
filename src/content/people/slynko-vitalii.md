@@ -20,6 +20,9 @@ profiles:
   - label: "ResearchGate"
     url: "https://www.researchgate.net/profile/V-Slynko"
     kind: "researchgate"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/6603780508"
+    kind: "scopus"
 ---
 
 Профіль провідного наукового співробітника відділу стійкості процесів Інституту механіки ім. С.П. Тимошенка НАН України.

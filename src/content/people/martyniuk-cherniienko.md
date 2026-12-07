@@ -15,6 +15,9 @@ profiles:
   - label: "Google Scholar"
     url: "https://scholar.google.com/citations?user=rJize7UAAAAJ"
     kind: "scholar"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/6602071147"
+    kind: "scopus"
 
 researchAreasEn:
   - "Stability of dynamical systems with imprecise parameter values."

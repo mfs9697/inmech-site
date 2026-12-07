@@ -28,6 +28,9 @@ profiles:
   - label: "ResearchGate"
     url: "https://www.researchgate.net/profile/A-Grigorenko"
     kind: "researchgate"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/60572924300"
+    kind: "scopus"
 
 researchAreas:
   - "Поля переміщень, деформацій і напружень оболонкових систем з анізотропних неоднорідних матеріалів."

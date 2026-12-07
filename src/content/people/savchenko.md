@@ -14,7 +14,10 @@ email: "plast@inmech.kyiv.ua"
 featured: false
 order: 3
 
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/7201559567"
+    kind: "scopus"
 
 researchAreas:
   - "Теорія та чисельні методи розв’язування задач термов’язкопластичності для дискретно однорідних тонкостінних і товстостінних тіл обертання складної форми."

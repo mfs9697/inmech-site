@@ -31,6 +31,9 @@ profiles:
   - label: "Web of Science"
     url: "https://www.webofscience.com/wos/author/record/PGM-1566-2026"
     kind: "wos"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/60900190900"
+    kind: "scopus"
 
 researchAreas:
   - "Аналітичні, чисельні та аналітично-чисельні методи розв’язання нелінійних і лінійних задач теорії металевих і композитних оболонок."

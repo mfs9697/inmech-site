@@ -15,4 +15,7 @@ profiles:
   - label: "ORCID"
     url: "https://orcid.org/0009-0005-1318-7470"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/58259255000"
+    kind: "scopus"
 ---

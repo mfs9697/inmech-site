@@ -11,5 +11,8 @@ degreeEn: "Candidate of Physical and Mathematical Sciences"
 email: "tk.ne@ukr.net"
 featured: false
 order: 6
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/16505283800"
+    kind: "scopus"
 ---

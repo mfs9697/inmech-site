@@ -15,6 +15,12 @@ profiles:
   - label: "Google Scholar"
     url: "https://scholar.google.com/citations?user=Z7DfTsgAAAAJ"
     kind: "scholar"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/6603634788"
+    kind: "scopus"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/59504498100"
+    kind: "scopus"
 ---
 
 Профіль старшого наукового співробітника відділу стійкості процесів Інституту механіки ім. С.П. Тимошенка НАН України.

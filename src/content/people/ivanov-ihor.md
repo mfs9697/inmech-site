@@ -13,7 +13,10 @@ photo: "/people/ivanov.png"
 featured: false
 order: 4
 
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/57194422361"
+    kind: "scopus"
 
 researchAreas:
   - "Стійкість механічних систем із запізненням та імпульсною дією."

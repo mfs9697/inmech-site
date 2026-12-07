@@ -19,6 +19,9 @@ profiles:
   - label: "ORCID"
     url: "https://orcid.org/0000-0003-4615-9837"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/6602516792"
+    kind: "scopus"
 
 researchAreas:
   - "Зв’язані задачі термоелектромеханіки геометрично нелінійних матеріалів при гармонічному навантаженні."

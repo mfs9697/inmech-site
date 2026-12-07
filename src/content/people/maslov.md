@@ -19,6 +19,9 @@ profiles:
   - label: "ResearchGate"
     url: "https://www.researchgate.net/profile/Boris-Maslov-2"
     kind: "researchgate"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/7004347334"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка повзучості."

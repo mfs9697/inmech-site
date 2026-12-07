@@ -21,6 +21,9 @@ profiles:
   - label: "ORCID iD"
     url: "https://orcid.org/0000-0002-0108-6702"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/12788500400"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка деформівного твердого тіла."

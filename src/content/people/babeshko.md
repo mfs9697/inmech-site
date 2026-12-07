@@ -14,7 +14,13 @@ email: "plast@inmech.kyiv.ua"
 featured: false
 order: 4
 
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/7003820517"
+    kind: "scopus"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/60091170000"
+    kind: "scopus"
 
 researchAreas:
   - "Просторові задачі термопластичності."

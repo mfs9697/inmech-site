@@ -12,7 +12,10 @@ email: "svsinchilo@gmail.com"
 featured: false
 order: 7
 
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/6507847643"
+    kind: "scopus"
 
 researchAreas:
   - "Теорія нелінійних пружних хвиль у матеріалах."

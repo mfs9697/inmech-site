@@ -22,6 +22,9 @@ profiles:
   - label: "ResearchGate"
     url: "https://www.researchgate.net/profile/A-Khoroshun"
     kind: "researchgate"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/24779211000"
+    kind: "scopus"
 
 researchAreas:
   - "Метод функцій Ляпунова в теорії стійкості руху."

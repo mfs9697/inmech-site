@@ -24,6 +24,9 @@ profiles:
   - label: "Енциклопедія сучасної України"
     url: "https://esu.com.ua/search_articles.php?id=18296"
     kind: "other"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/57815232500"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка деформівного твердого тіла."

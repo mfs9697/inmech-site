@@ -13,7 +13,10 @@ photo: "/people/pavliuk.png"
 featured: false
 order: 4
 
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/35751499900"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка деформівного твердого тіла."

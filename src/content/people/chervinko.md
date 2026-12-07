@@ -15,7 +15,10 @@ photo: "/people/chervinko.png"
 featured: false
 order: 5
 
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/7004573661"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка зв’язаних полів у матеріалах і елементах конструкцій."

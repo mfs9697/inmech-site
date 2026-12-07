@@ -19,6 +19,9 @@ profiles:
   - label: "Google Scholar"
     url: "https://scholar.google.com/citations?user=6zQ1RAcAAAAJ"
     kind: "scholar"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/7801460126"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка матеріалів і реологія."

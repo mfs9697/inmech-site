@@ -18,6 +18,12 @@ profiles:
     value: "0009-0003-8622-6405"
     url: "https://orcid.org/0009-0003-8622-6405"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/7003824926"
+    kind: "scopus"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/60987209700"
+    kind: "scopus"
 
 researchAreas:
   - "Методи й алгоритми чисельного розв’язування нелінійних вироджуваних задач теорії композитних оболонок."

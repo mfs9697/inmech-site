@@ -28,6 +28,9 @@ profiles:
   - label: "ResearchGate"
     url: "https://www.researchgate.net/profile/M-Borisenko-3"
     kind: "researchgate"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/57208327049"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка деформівного твердого тіла."

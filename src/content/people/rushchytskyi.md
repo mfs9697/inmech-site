@@ -23,6 +23,12 @@ profiles:
     value: "0000-0002-0839-5030"
     url: "https://orcid.org/0000-0002-0839-5030"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/10041258900"
+    kind: "scopus"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/60930263900"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка матеріалів і сучасні проблеми реології."

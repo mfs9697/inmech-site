@@ -17,6 +17,12 @@ profiles:
     value: "0000-0002-2699-3771"
     url: "https://orcid.org/0000-0002-2699-3771"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/7006147628"
+    kind: "scopus"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/60737641500"
+    kind: "scopus"
 
 researchAreas:
   - "Стійкість композитних оболонок з початковими недосконалостями."

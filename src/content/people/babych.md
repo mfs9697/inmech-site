@@ -27,6 +27,12 @@ profiles:
   - label: "Енциклопедія сучасної України"
     url: "https://esu.com.ua/search_articles.php?id=38597"
     kind: "other"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/57269984800"
+    kind: "scopus"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/60930136700"
+    kind: "scopus"
 
 researchAreas:
   - "Методи розв’язування контактних задач для тіл з початковими напруженнями."

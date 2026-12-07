@@ -21,6 +21,9 @@ profiles:
   - label: "ResearchGate"
     url: "https://www.researchgate.net/profile/Serhii-Babenko"
     kind: "researchgate"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/40460981500"
+    kind: "scopus"
 
 researchAreas:
   - "Стійкість динамічних рівнянь на часових шкалах."

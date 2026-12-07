@@ -11,7 +11,10 @@ photo: "/people/pelykh.png"
 featured: false
 order: 6
 
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/57195257601"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка деформівного твердого тіла."

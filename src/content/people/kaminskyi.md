@@ -29,6 +29,9 @@ profiles:
   - label: "ResearchGate"
     url: "https://www.researchgate.net/profile/Anatoly-Kaminsky"
     kind: "researchgate"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/57873440000"
+    kind: "scopus"
 
 researchAreas:
   - "механіка в’язкопружних тіл;"

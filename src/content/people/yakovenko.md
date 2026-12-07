@@ -17,6 +17,9 @@ profiles:
   - label: "НАН України"
     url: "https://www.nas.gov.ua/UA/PersonalSite/Pages/default.aspx?PersonID=0000031678"
     kind: "other"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/58309221600"
+    kind: "scopus"
 
 researchAreas:
   - "Механіка зв’язаних полів у матеріалах і елементах конструкцій."

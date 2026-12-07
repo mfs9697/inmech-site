@@ -19,6 +19,9 @@ profiles:
   - label: "ORCID"
     url: "https://orcid.org/0000-0001-8097-5876"
     kind: "orcid"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/6507154606"
+    kind: "scopus"
 
 researchAreas:
   - "Зв’язані задачі електротермомеханіки неоднорідних тіл з п’єзомагнітних в’язкопружних матеріалів при гармонічному навантаженні."

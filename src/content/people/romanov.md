@@ -13,7 +13,10 @@ photo: "/people/romanov.png"
 featured: false
 order: 3
 
-profiles: []
+profiles:
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/58810216300"
+    kind: "scopus"
 
 researchAreas:
   - "Вплив виду напруженого стану на процес тривалого деформування конструкційних матеріалів."

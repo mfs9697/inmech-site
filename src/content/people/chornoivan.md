@@ -31,6 +31,9 @@ profiles:
   - label: "ResearchGate"
     url: "https://www.researchgate.net/profile/Yuri-Chornoivan"
     kind: "researchgate"
+  - label: "Scopus"
+    url: "https://www.scopus.com/pages/authors/61047070500"
+    kind: "scopus"
 
 researchAreas:
   - "механіка контактної взаємодії;"

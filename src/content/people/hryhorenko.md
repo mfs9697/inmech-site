@@ -31,9 +31,6 @@ profiles:
   - label: "Scopus"
     url: "https://www.scopus.com/pages/authors/60572924300"
     kind: "scopus"
-  - label: "Scopus"
-    url: "https://www.scopus.com/pages/authors/60788614200"
-    kind: "scopus"
 
 researchAreas:
   - "Поля переміщень, деформацій і напружень оболонкових систем з анізотропних неоднорідних матеріалів."

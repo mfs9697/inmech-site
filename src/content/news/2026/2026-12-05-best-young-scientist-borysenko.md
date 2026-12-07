@@ -16,6 +16,8 @@ imageAlt: "Найкращий молодий вчений Академії 2026 
 imageAltEn: "Best Young Scientist of the Academy 2026 — Maksym Borysenko, Mechanics category. A symbolic award and mechanics motifs"
 ---
 
+**Доповнено 7 грудня 2026 року**
+
 *Ілюстрація: Інститут механіки (ШІ).*
 
 [Максим Юрійович Борисенко](/people/borysenko/), доктор технічних наук, старший дослідник, провідний науковий співробітник [відділу обчислювальних методів](/departments/04-computational-methods/) Інституту механіки ім. С. П. Тимошенка НАН України, став переможцем конкурсу «Найкращий молодий вчений Академії» 2026 року в номінації «Механіка».
@@ -26,13 +28,22 @@ imageAltEn: "Best Young Scientist of the Academy 2026 — Maksym Borysenko, Mech
 
 Перемога нашого колеги в загальноакадемічному конкурсі є визнанням його наукових здобутків і свідченням розвитку нового покоління дослідників Інституту механіки.
 
+Максим Борисенко також удостоєний окремої відзнаки — премії Президента України для молодих вчених. 3 грудня 2026 року Комітет з Національної премії України імені Бориса Патона офіційно повідомив Інститут про присудження Максиму Борисенку цієї премії за роботу, представлену Інститутом механіки ім. С. П. Тимошенка НАН України.
+
 Колектив Інституту щиро вітає Максима Юрійовича з перемогою та бажає нових наукових досягнень, творчої наснаги й успішної реалізації дослідницьких задумів!
 
 За повідомленням Ради молодих вчених НАН України від 2 грудня 2026 року, інформацію про проведення урочистої церемонії нагородження буде опубліковано додатково.
 
 [Офіційне повідомлення Ради молодих вчених НАН України](https://ysc-nasu.org.ua/ogolosheno-peremozhcziv-konkursu-najkrashhyj-molodyj-vchenyj-akademiyi-2026-roku/) · [Банер конкурсу на сайті Ради](https://ysc-nasu.org.ua/wp-content/uploads/2026/10/best-young-nasu.jpeg).
 
+## Офіційні документи
+
+- [Указ Президента України № 1138/2026 від 23 листопада 2026 року](https://www.president.gov.ua/documents/11382026-62541)
+- [Офіційний лист Комітету з Національної премії України імені Бориса Патона від 3 грудня 2026 року (PDF)](/documents/news/2026/2026-12-03-borysenko-award-committee-letter.pdf)
+
 <!-- en:start -->
+
+**Updated December 7, 2026**
 
 *Illustration: Institute of Mechanics (AI-generated).*
 
@@ -44,10 +55,17 @@ Dr. Borysenko develops numerical and experimental methods for studying mechanica
 
 This Academy-wide award recognizes our colleague’s scientific achievements and highlights the work of a new generation of researchers at the Institute.
 
+Maksym Borysenko also received a separate distinction, the Prize of the President of Ukraine for Young Scientists. On December 3, 2026, the Committee for the Borys Paton National Prize of Ukraine officially notified the Institute that he had received the prize for research nominated by the S. P. Timoshenko Institute of Mechanics of the National Academy of Sciences of Ukraine.
+
 The Institute congratulates Dr. Borysenko and wishes him inspiration and success in his future research.
 
 In its December 2 announcement, the Council said it would publish details of the award ceremony at a later date.
 
 [Official announcement by the Young Scientists Council of the NAS of Ukraine](https://ysc-nasu.org.ua/ogolosheno-peremozhcziv-konkursu-najkrashhyj-molodyj-vchenyj-akademiyi-2026-roku/) · [Competition banner on the Council’s website](https://ysc-nasu.org.ua/wp-content/uploads/2026/10/best-young-nasu.jpeg).
+
+## Official documents
+
+- [Presidential Decree No. 1138/2026 of November 23, 2026](https://www.president.gov.ua/documents/11382026-62541)
+- [Official letter from the Committee for the Borys Paton National Prize of Ukraine, December 3, 2026 (PDF)](/documents/news/2026/2026-12-03-borysenko-award-committee-letter.pdf)
 
 <!-- en:end -->

@@ -37,6 +37,12 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to stability and post-critical behaviour of composite shells, in particular shells with initial geometric imperfections."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Elena Shikula; Nataliia Zhukova; Victor Vyshnivskyi; Svitlana Bilousova. Модель деформування армованих у площині волокнистих матеріалів із фізично нелінійною матрицею. Bulletin of Taras Shevchenko National University of Kyiv. Series: Physics and Mathematics. 2026. 165-169. https://doi.org/10.17721/1812-5409.2026/1.22"
+      - "Alexander Grigorenko; Volodymyr Trach; Andrii Podvornyi; Natalia Zhukova. Напружено-деформований стан анізотропних товстостінних циліндричних оболонок під змінним навантаженням. Bulletin of Taras Shevchenko National University of Kyiv. Series: Physics and Mathematics. 2026. 115-118. https://doi.org/10.17721/1812-5409.2026/1.14"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

@@ -39,6 +39,12 @@ researchAreasEn:
 professionalActivity: "Сфера професійної діяльності охоплює актуальні питання механіки деформівного твердого тіла, зокрема дослідження динаміки оболонок зі складними конструктивними особливостями та тришарових оболонок із неоднорідним заповнювачем. Важливе місце посідає моделювання дії вибухів на різноманітні середовища та конструкції."
 professionalActivityEn: "His professional activity covers current issues in the mechanics of deformable solids, including the dynamics of shells with structural features and three-layer shells with heterogeneous cores. A significant focus is placed on modelling the effects of explosions on various media and structures."
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "P. Z. Lugovyi; V. M. Sirenko; D. V. Klimenko; K. E. Kotenko; A. S. Koliadiuk. Dynamics of three-layer spherical-cylindrical combined shells with inhomogeneous filler under action of plane shock wave. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01430-4"
+      - "P. Z. Lugovyi; V. M. Sirenko; K. E. Kotenko; S. P. Orlenko. Dynamics of three-layer inhomogeneous cylindrical shells on Pasternak elastic foundation under nonstationary loading. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01440-2"
   - title: "Статті"
     titleEn: "Articles"
     type: "ordered"

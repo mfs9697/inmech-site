@@ -46,11 +46,15 @@ professionalActivity: "Професійна діяльність пов’яза
 professionalActivityEn: "Professional activity is connected with Oles Honchar Dnipro National University."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Kaminsky, A.A., Dudyk, M.V. & Chornoivan, Y.O. An analytical evaluation of T-stress influence in the process zone modelling for the interface crack kinking. Int J Fract 250, 22 (2026). DOI: https://doi.org/10.1007/s10704-026-00916-z."
   - title: "Статті у реферованих виданнях"
     titleEn: "Articles in peer-reviewed journals"
     type: "ordered"
     items:
-      - "Kaminsky, A.A., Dudyk, M.V. & Chornoivan, Y.O. An analytical evaluation of T-stress influence in the process zone modelling for the interface crack kinking. Int J Fract 250, 22 (2026). DOI: https://doi.org/10.1007/s10704-026-00916-z."
       - "Kaminsky A. A., Dudyk M. V., Chornoivan Y. O. An Analytical Solution for the Interface Crack in a Quasi-Brittle Bonding Material. Fatigue & Fracture of Engineering Materials & Structures. 2025. DOI: https://doi.org/10.1111/ffe.14655."
       - "Kaminsky A. O., Dudyk M. V., Polishchuk T. V. Crack Initiation Model in Elastic Piecewise Homogeneous Body with Broken Interface. International Applied Mechanics. 2025. DOI: https://doi.org/10.1007/s10778-025-01319-8."
       - "Dudyk M., Kaminsky A., Reshitnyk Yu., Chornoivan Yu. On analytical model of interface crack in bonding quasi-brittle material between distinct elastic media. Procedia Structural Integrity. 2025. DOI: https://doi.org/10.1016/j.prostr.2025.06.022."

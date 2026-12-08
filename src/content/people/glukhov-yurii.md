@@ -38,6 +38,12 @@ professionalActivity: "Професійна діяльність пов’яза
 professionalActivityEn: "Professional activity is associated with the S.P. Timoshenko Institute of Mechanics of the NAS of Ukraine."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Yu. P. Glukhov. Regulation-spectral method with structural regularization for analysis of multilayer media. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01425-1"
+      - "Ye. A. Storozhuk; Yu. P. Glukhov. Two models of protective coating for elastic foundation with initial stresses. International Applied Mechanics. 2026. 62(1). 144-156. https://doi.org/10.1007/s10778-026-01415-3"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

@@ -30,6 +30,11 @@ professionalActivityEn: "Her scientific work is related to stability, motion con
 professionalActivity: "Наукова діяльність пов’язана зі стійкістю, керуванням рухом і дослідженням динамічних систем з параметричною невизначеністю."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "A. A. Martynyuk; Y. A. Martynyuk-Chernienko. Regularization and asymptotic equilibrium in fuzzy equations of perturbed motion. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01433-1"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

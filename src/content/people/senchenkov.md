@@ -41,6 +41,12 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to coupled problems of thermomechanics, thermoviscoplasticity, microstructural transformations, and numerical modelling of technological thermomechanical processes."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Y. A. Zhuk; I. K. Senchenkov; A. S. Fallah; N. Navadeh. Methodology for assessing residual stress-strain state of metal rod under action of pulsed thermal irradiation of end. International Applied Mechanics. 2026. 62(1). 206-216. https://doi.org/10.1007/s10778-026-01410-8"
+      - "I. O. Ryabtsev; V. V. Knysh; I. K. Senchenkov; A. A. Babinets; I. I. Ryabtsev; S. O. Solovey. Effect of deposited ductile interlayers on fatigue life of multilayer hardfaced specimens. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01441-1"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

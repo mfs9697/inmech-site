@@ -50,6 +50,18 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to the mechanics of deformable solids, non-classical problems of fracture mechanics, stability of deformed bodies, mechanics of composite materials, systems analysis of complex systems, and the history and methodology of science. He is the author and co-author of 265 scientific works, including 21 monographs and 2 textbooks."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Anatoly Zagorodny; Viacheslav Bogdanov; Tatiana Ermolieva; Nadejda Komendantova; Petr Havlik. Integrated Solutions to Food–Energy–Water–Environmental NEXUS Security Modeling and Management: Robust Downscaling and Models’ Linkage Procedures. Studies in Systems, Decision and Control. 2026. 1-37. https://doi.org/10.1007/978-3-032-03616-2_1"
+      - "V. L. Bogdanov; V. M. Nazarenko; A. L. Kipnis. Wrinkling–buckling interaction in a hyperelastic bilayer with interfacial delamination under compression: critical load analysis and comparison with approximate models. International Journal of Fracture. 2026. 250(2). 13. https://doi.org/10.1007/s10704-026-00912-3"
+      - "V. L. Bogdanov; V. M. Nazarenko; O. L. Kipnis. Stability of a Nonlinear-Elastic Layered Composite with Two Parallel Interphase Cracks Under Compression Along the Cracks. Strength of Materials. 2026. 58(2). 380-391. https://doi.org/10.1007/s11223-026-00894-6"
+      - "Viacheslav Bogdanov; Danylo Selivanov. Potential-based cohesive modeling of mixed-mode crack kinking. International Journal of Fracture. 2026. 250(3). 35. https://doi.org/10.1007/s10704-026-00930-1"
+      - "V. L. Bogdanov; O. I. Lesik. Fracture Mechanics Plane Problem of a Prestressed Body with Two Parallel Mode I Cracks. Strength of Materials. 2026. 58(3). 629-641. https://doi.org/10.1007/s11223-026-00916-3"
+      - "A. Zagorodny; V. Bogdanov; H. J. Schellnhuber; T. Ermolieva; P. Havlik; N. Komendantova. Robust Downscaling and Models’ Linkage Procedures for Integrated Modeling and Management of Systemic Risks, Resilience, and Food–Energy–Water–Environmental Nexus Security. Cybernetics and Systems Analysis. 2026. 62(3). 406-422. https://doi.org/10.1007/s10559-026-00878-z"
+      - "Viacheslav Bogdanov; Zinoviy Nazarchuk; Olha Zvirko. Structural Integrity Issues at Repurposing Gas Pipelines for Hydrogen Service. Structural Integrity. 2026. 3-17. https://doi.org/10.1007/978-3-032-19748-1_1"
+      - "V. L. Bogdanov; A. Ya. Grigorenko; L. S. Rozhok; I. B. Chepkov; I. V. Odnoralov; A. V. Kuchinskyy. Stress-strain state of elliptical cylindrical shells made of a composite material: numerical simulation based on three-dimensional elasticity theory. Strength of Materials. 2026. https://doi.org/10.1007/s11223-026-00999-y"
   - title: "Основні наукові публікації (монографії)"
     titleEn: "Selected scientific publications (monographs)"
     type: "ordered"

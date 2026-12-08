@@ -38,6 +38,11 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to numerical methods in shell theory, nonlinear deformation of composite materials, and analysis of thin-walled structural elements."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "R. V. Koba; V. A. Maksymyuk; V. S. Ushakova; O. V. Ushakov. Experimental investigation of dynamic mechanical phenomena in vertical water bullet trap. International Applied Mechanics. 2026. 62(1). 157-168. https://doi.org/10.1007/s10778-026-01414-4"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

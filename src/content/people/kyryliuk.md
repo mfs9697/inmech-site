@@ -42,6 +42,11 @@ professionalActivityEn: "His scientific work is related to mathematical modellin
 professionalActivity: "Наукова діяльність пов’язана з математичним моделюванням контактної взаємодії, задачами механіки руйнування та електропружних середовищ."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "V. S. Kirilyuk; O. I. Levchuk. Mathematical modeling of the contact interaction of a heated rigid flat elliptical punch with a piezoelectric half-space. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01444-y"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

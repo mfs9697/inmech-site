@@ -41,6 +41,11 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to the theory of motion stability, the Lyapunov function method, dynamics of large-scale systems, and motion-control problems for mechanical objects."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "V. S. Loveikin; Yu. O. Romasevych; Yu. V. Loveikin; A. S. Khoroshun. Optimization of jib crane startup under simultaneous outreach variation and load hoisting. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01442-0"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

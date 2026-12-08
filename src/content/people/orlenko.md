@@ -32,6 +32,11 @@ researchAreasEn:
 professionalActivity: "Динаміка оболонок з конструктивними особливостями та оболонок з неоднорідним заповнювачем."
 professionalActivityEn: "Dynamics of shells with structural features and shells with heterogeneous filler."
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "P. Z. Lugovyi; V. M. Sirenko; K. E. Kotenko; S. P. Orlenko. Dynamics of three-layer inhomogeneous cylindrical shells on Pasternak elastic foundation under nonstationary loading. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01440-2"
   - title: "Статті"
     titleEn: "Articles"
     type: "ordered"

@@ -38,7 +38,14 @@ researchAreasEn:
 professionalActivity: "Наукова діяльність пов’язана з теорією стійкості руху, методом функцій Ляпунова, дослідженням неточних динамічних систем і систем із нечіткими значеннями параметрів."
 professionalActivityEn: "Scientific activity is related to the theory of motion stability, the Lyapunov function method, and the study of uncertain dynamic systems and systems with fuzzy parameter values."
 
-publications: []
+publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "A. A. Martynyuk; Y. A. Martynyuk-Chernienko. Regularization and asymptotic equilibrium in fuzzy equations of perturbed motion. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01433-1"
+      - "A. A. Martynyuk; V. O. Chernienko. Conditions for controllability, observability, and stability of microsatellite motion. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01438-w"
+      - "Martin Bohner; A. A. Martynyuk. Equilibrium Stability Under Nuclear Confrontation. Differential Equations and Dynamical Systems. 2026. 34(1). 209-223. https://doi.org/10.1007/s12591-024-00683-0"
 ---
 
 **Освіта:** Національний Черкаський університет імені Богдана Хмельницького.

@@ -313,6 +313,18 @@
   color: var(--text);
 }
 
+.publication-doi {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  overflow-wrap: anywhere;
+}
+
+.publication-doi:focus-visible {
+  outline: 2px solid var(--accent-dark);
+  outline-offset: 2px;
+}
+
 .publication-list li::marker {
   color: var(--accent);
   font-weight: 900;

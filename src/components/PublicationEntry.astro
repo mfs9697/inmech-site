@@ -1,0 +1,16 @@
+---
+import { splitPublicationDoiLinks } from '../utils/publication-doi.mjs';
+
+interface Props {
+  citation: string;
+}
+
+const { citation } = Astro.props;
+// Local build opt-in through WP3-A. Remove the switch when WP3-B is accepted.
+const parts = import.meta.env.PUBLICATION_DOI_LINKS === '1'
+  ? splitPublicationDoiLinks(citation)
+  : null;
+---
+<li>{parts ? parts.map((part) => part.href
+  ? <a class="publication-doi" href={part.href}>{part.text}</a>
+  : part.text) : citation}</li>

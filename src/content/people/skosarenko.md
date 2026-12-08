@@ -41,8 +41,8 @@ publications:
     items:
       - "Lugovyi, P.Z., Gaidaichuk, V.V., Skosarenko, Y.V. et al. Stress–Strain State of Three-Layer Cylindrical Shells with Reinforced Light Core Under Nonstationary Loading // International Applied Mechanics. 2021. Vol. 57, No. 4. P. 395–404."
       - "Lugovyi P.Z., Skosarenko Yu.V. Vibrations of a Layered Conical Shell Under Nonstationary Load // International Applied Mechanics. 2022. Vol. 58, No. 3. P. 289–288."
-      - "P.Z. Lugovyi, Yu.V. Skosarenko, K.E. Kotenko, S.P. Orlenko. Dynamics of Sandwich Cylindrical Shells with Inhomogeneous Core under Operational Loads // International Applied Mechanics. 2024. Vol. 60, No. 1. P. 59–69."
-      - "Skosarenko, Y. Dynamics of Shell with Structural Features // Selected Problems of Solid Mechanics and Solving Methods. Advanced Structured Materials. 2024. Vol. 204. P. 479–487. Springer, Cham."
+      - "P.Z. Lugovyi, Yu.V. Skosarenko, K.E. Kotenko, S.P. Orlenko. Dynamics of Sandwich Cylindrical Shells with Inhomogeneous Core under Operational Loads // International Applied Mechanics. 2024. Vol. 60, No. 1. P. 59–69. DOI: https://doi.org/10.1007/s10778-024-01262-0."
+      - "Skosarenko, Y. Dynamics of Shell with Structural Features // Selected Problems of Solid Mechanics and Solving Methods. Advanced Structured Materials. 2024. Vol. 204. P. 479–487. Springer, Cham. DOI: https://doi.org/10.1007/978-3-031-54063-9_30."
       - "Luhovyi, P.Z., Skosarenko, Y.V., Kotenko, K.E., Batutina T.Ya. Analysis of Dynamic Characteristics of Asymmetric Sandwich Cylindrical Rocket Elements Under Combined Nonstationary Loads // International Applied Mechanics. 2025. Vol. 61, No. 1. P. 42–52. https://doi.org/10.1007/s10778-025-01331-y"
 ---
 

@@ -53,17 +53,17 @@ publications:
     type: "ordered"
     items:
       - >-
-        Storozhuk E.A. Stress-Strain State and Stability of Flexible Circular Cylindrical Shell with Allowance for Deformations of Transverse Shear // International Applied Mechanics. 2021. Vol. 57, No. 5. P. 554–567.
+        Storozhuk E.A. Stress-Strain State and Stability of Flexible Circular Cylindrical Shell with Transverse Shear Strains // International Applied Mechanics. 2021. Vol. 57, No. 5. P. 554–567. DOI: https://doi.org/10.1007/s10778-021-01106-1.
       - >-
-        Meish V.F., Meish Yu.A., Kornienko V.F., Storozhuk E.A. Solution of Dynamic Problems for Elliptical Cylindrical Shells Under Distributed Impulsive Loads // International Applied Mechanics. 2022. Vol. 58, No. 3. P. 320–326.
+        Meish V.F., Meish Yu.A., Kornienko V.F., Storozhuk E.A. Solution of Dynamic Problems for Elliptical Cylindrical Shells Under Distributed Impulsive Loads // International Applied Mechanics. 2022. Vol. 58, No. 3. P. 320–326. DOI: https://doi.org/10.1007/s10778-022-01157-y.
       - >-
-        Maksymyuk V., Storozhuk E., Chernyshenko I. Analytical and Numerical Solution of Static Problems of Non-Circular Cylindrical Shells. In: Advances in Mechanics. Advanced Structured Materials, vol. 191. Cham: Springer, 2023. P. 343–366.
+        Maksymyuk V., Storozhuk E., Chernyshenko I. Analytical and Numerical Solution of Static Problems of Non-Circular Cylindrical Shells. In: Advances in Mechanics. Advanced Structured Materials, vol. 191. Cham: Springer, 2023. P. 343–366. DOI: https://doi.org/10.1007/978-3-031-37313-8_20.
       - >-
-        Storozhuk E.A. Nonlinear Deformation and Stability of Transverse Shear-Compliant Long Cylindrical Panels with Noncircular Cross-Section // International Applied Mechanics. 2023. Vol. 59, No. 6. P. 666–684.
+        Storozhuk E.A. Nonlinear Deformation and Stability of Transverse Shear-Compliant Long Cylindrical Panels with Noncircular Cross-Section // International Applied Mechanics. 2023. Vol. 59, No. 6. P. 666–684. DOI: https://doi.org/10.1007/s10778-024-01250-4.
       - >-
-        Storozhuk E.A., Kudin O.V. Analytical Solution of Geometrically Nonlinear Problem for Long Sandwich Plate // International Applied Mechanics. 2024. Vol. 60, No. 5. P. 548–559.
+        Storozhuk E.A., Kudin O.V. Analytical Solution of Geometrically Nonlinear Problem for Long Sandwich Plate // International Applied Mechanics. 2024. Vol. 60, No. 5. P. 548–559. DOI: https://doi.org/10.1007/s10778-025-01306-z.
       - >-
-        Klymenko D.V., Maksymyuk V.A., Storozhuk E.A., Chernyshenko I.S. Numerical Modeling of Nonlinear Elastic State of Rocket Fuel Tank Bottom Considering Actual Shear Stiffness of Composite Material // International Applied Mechanics. 2025. Vol. 61, No. 1. P. 1–11.
+        Klymenko D.V., Maksymyuk V.A., Storozhuk E.A., Chernyshenko I.S. Numerical Modeling of Nonlinear Elastic State of Rocket Fuel Tank Bottom Considering Actual Shear Stiffness of Composite Material // International Applied Mechanics. 2025. Vol. 61, No. 1. P. 1–11. DOI: https://doi.org/10.1007/s10778-025-01327-8.
 ---
 
 **Освіта:** Київський державний університет імені Т.Г. Шевченка, механіко-математичний факультет.

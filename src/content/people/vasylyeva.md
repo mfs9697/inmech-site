@@ -57,7 +57,7 @@ publications:
     items:
       - "Analysis of a Radiotherapy Model for Brain Tumors / M. Chugunova, H. Ji, R. Taranets, N. Vasylyeva. Studies in Applied Mathematics. 2025. DOI: https://doi.org/10.1111/sapm.70074."
       - "Pata V., Siryk S. V., Vasylyeva N. Multi-term fractional linear equations modeling oxygen subdiffusion through capillaries. Applicable Analysis. 2025. DOI: https://doi.org/10.1080/00036811.2025.2533956."
-      - "Pereverzyev S., Siryk S. V., Vasylyeva N. Identification of the memory order in multi-term subdiffusion equations. Numerical Functional Analysis and Optimization. 2025. DOI: https://doi.org/10.1080/01630563.2024.2447247."
+      - "Pereverzyev S., Siryk S. V., Vasylyeva N. Identification of the Memory Order in Multi-Term Semilinear Subdiffusion. Numerical Functional Analysis and Optimization. 2025. Vol. 46, No. 3. P. 275–309. DOI: https://doi.org/10.1080/01630563.2024.2447247."
 ---
 
 Профіль старшого наукового співробітника відділу механіки руйнування матеріалів Інституту механіки ім. С.П. Тимошенка НАН України.

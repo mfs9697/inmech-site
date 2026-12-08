@@ -47,15 +47,22 @@ publications:
       - >-
         Гузь А.Н., Декрет В.А. Модель коротких волокон в теории устойчивости композитов. LAP Lambert Academic Publishing, 2015. 315 с.
       - >-
-        Bystrov V.M., Dekret V.A., Zelenskii V.S. Numerical Analysis of the Edge Effect in a Composite Laminate with Uniaxially Compressed Reinforcement Plies // International Applied Mechanics. 2015. Vol. 51, No. 5. P. 561–566.
+        Bystrov V.M., Dekret V.A., Zelenskii V.S. Numerical Analysis of the Edge Effect in a Composite Laminate with Compressed Reinforcement Plies // International Applied Mechanics. 2015. Vol. 51, No. 5. P. 561–566. DOI: https://doi.org/10.1007/s10778-015-0711-9.
       - >-
-        Guz A.N., Dekret V.A. Model of short fibers in three-dimensional theory of stability of composite materials // International Applied Mechanics. 2016. Vol. 52, No. 1. P. 3–77.
+        Гузь А. Н., Декрет В. А. Модель волокон конечных размеров в трёхмерной теории устойчивости композитных материалов (обзор) // Прикладна механіка. 2016. Т. 52, № 1. С. 3–77. Англомовна версія: A. N. Guz; V. A. Dekret. Finite-Fiber Model in the Three-Dimensional Theory of Stability of Composites (Review). International Applied Mechanics. 2016. 52(1). 1–48. https://doi.org/10.1007/s10778-016-0730-1.
       - >-
-        Bystrov V.M., Dekret V.A., Zelenskii V.S. Loss of Stability in a Composite Laminate Compressed by a Surface Load // International Applied Mechanics. 2017. Vol. 53, No. 2. P. 156–163.
+        Bystrov V.M., Dekret V.A., Zelenskii V.S. Loss of Stability in a Composite Laminate Compressed by a Surface Load // International Applied Mechanics. 2017. Vol. 53, No. 2. P. 156–163. DOI: https://doi.org/10.1007/s10778-017-0801-y.
       - >-
         Химич А.Н., Декрет В.А., Попов А.В., Чистяков А.В. Численное исследование устойчивости композитных материалов на компьютерах гибридной архитектуры // Проблемы управления и информатики. 2018. № 4. С. 73–88.
       - >-
-        Декрет В.А., Зеленський В.С., Бистров В.М. Просторова задача стійкості композитного матеріалу, армованого двома послідовно розміщеними волокнами // Проблеми обчислювальної механіки і міцності конструкцій. 2024. Вип. 38. С. 64–71.
+        Декрет В.А., Зеленський В.С., Бистров В.М. Просторова задача стійкості композитного матеріалу, армованого двома послідовно розміщеними волокнами // Проблеми обчислювальної механіки і міцності конструкцій. 2024. Вип. 38. С. 64–71. DOI: https://doi.org/10.15421/4224105.
+    itemsEn:
+      - "Гузь А.Н., Декрет В.А. Модель коротких волокон в теории устойчивости композитов. LAP Lambert Academic Publishing, 2015. 315 с."
+      - "Bystrov V.M., Dekret V.A., Zelenskii V.S. Numerical Analysis of the Edge Effect in a Composite Laminate with Compressed Reinforcement Plies // International Applied Mechanics. 2015. Vol. 51, No. 5. P. 561–566. DOI: https://doi.org/10.1007/s10778-015-0711-9."
+      - "Гузь А. Н., Декрет В. А. Модель волокон конечных размеров в трёхмерной теории устойчивости композитных материалов (обзор) // Прикладна механіка. 2016. Т. 52, № 1. С. 3–77. English edition: A. N. Guz; V. A. Dekret. Finite-Fiber Model in the Three-Dimensional Theory of Stability of Composites (Review). International Applied Mechanics. 2016. 52(1). 1–48. https://doi.org/10.1007/s10778-016-0730-1."
+      - "Bystrov V.M., Dekret V.A., Zelenskii V.S. Loss of Stability in a Composite Laminate Compressed by a Surface Load // International Applied Mechanics. 2017. Vol. 53, No. 2. P. 156–163. DOI: https://doi.org/10.1007/s10778-017-0801-y."
+      - "Химич А.Н., Декрет В.А., Попов А.В., Чистяков А.В. Численное исследование устойчивости композитных материалов на компьютерах гибридной архитектуры // Проблемы управления и информатики. 2018. № 4. С. 73–88."
+      - "Декрет В.А., Зеленський В.С., Бистров В.М. Просторова задача стійкості композитного матеріалу, армованого двома послідовно розміщеними волокнами // Проблеми обчислювальної механіки і міцності конструкцій. 2024. Вип. 38. С. 64–71. DOI: https://doi.org/10.15421/4224105."
 ---
 
 **Освіта:** Ніжинський державний педагогічний інститут, спеціальність «математика і фізика», кваліфікація «вчитель математики і фізики».

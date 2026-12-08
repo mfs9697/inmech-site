@@ -43,11 +43,11 @@ publications:
     type: "ordered"
     items:
       - >-
-        Grigorenko A.Y., Borysenko M.Y., Boychuk O.V., Boreiko N.P. Free Vibration Corrugated Open Cylindrical Shells. In: Recent Approaches in the Theory of Plates and Plate-Like Structures. Advanced Structured Materials, vol. 151. Springer, 2021. P. 63–74.
+        Grigorenko A.Y., Borysenko M.Y., Boychuk O.V., Boreiko N.P. Free Vibration Corrugated Open Cylindrical Shells. In: Recent Approaches in the Theory of Plates and Plate-Like Structures. Advanced Structured Materials, vol. 151. Springer, 2021. P. 63–74. DOI: https://doi.org/10.1007/978-3-030-87185-7_6.
       - >-
-        Bespalova O.I., Boreiko N.P. Stability of Shells of Revolution with Different Gaussian Curvature in the Field of Combined Static Loads // International Applied Mechanics. 2021. Vol. 57, No. 4. P. 405–413.
+        Bespalova O.I., Boreiko N.P. Stability of Shells of Revolution with Different Gaussian Curvature in the Field of Combined Static Loads // International Applied Mechanics. 2021. Vol. 57, No. 4. P. 405–413. DOI: https://doi.org/10.1007/s10778-021-01092-4.
       - >-
-        Grigorenko O.Y., Borysenko M.Y., Boreiko N.P., Baburov V.V. Numerical Analysis of Frequencies of Free Vibrations of Pentagonal Plates with One Edge Rigidly Fixed // International Applied Mechanics. 2025. Vol. 61, No. 1. P. 31–41.
+        Grigorenko O.Y., Borysenko M.Y., Boreiko N.P., Baburov V.V. Numerical Analysis of Frequencies of Free Vibrations of Pentagonal Plates with One Edge Rigidly Fixed // International Applied Mechanics. 2025. Vol. 61, No. 1. P. 31–41. DOI: https://doi.org/10.1007/s10778-025-01330-z.
       - >-
-        Grigorenko O.Ya., Rozhok L.S., Boreiko N.P., Kharytonova L.V. Numerical analysis of stress state of non-thin elliptical cylindrical shells made of continuously inhomogeneous materials // International Applied Mechanics. 2024. Vol. 60, No. 6. P. 653–664.
+        Grigorenko O.Ya., Rozhok L.S., Boreiko N.P., Kharytonova L.V. Numerical analysis of stress state of non-thin elliptical cylindrical shells made of continuously inhomogeneous materials // International Applied Mechanics. 2024. Vol. 60, No. 6. P. 653–664. DOI: https://doi.org/10.1007/s10778-025-01317-w.
 ---

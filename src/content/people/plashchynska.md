@@ -41,7 +41,7 @@ publications:
     type: "ordered"
     items:
       - >-
-        Golub V.P., Plashchynska A.V. A phenomenological model of fatigue crack growth in perfectly plastic infinite plates under completely reversed uniaxial loading // International Applied Mechanics. 2005. Vol. 41, No. 12. P. 1426–1436.
+        Golub V.P., Plashchynska A.V. A phenomenological model of fatigue crack growth in perfectly plastic infinite plates under completely reversed uniaxial loading // International Applied Mechanics. 2005. Vol. 41, No. 12. P. 1426–1436. DOI: https://doi.org/10.1007/s10778-006-0052-9.
       - >-
         Плащинская А.В. Анализ влияния асимметрии цикла нагружения на кинетику роста усталостных трещин // Авиационно-космическая техника и технология. 2014. Т. 7, № 7/114. С. 125–131.
       - >-

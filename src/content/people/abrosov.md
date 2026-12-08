@@ -34,9 +34,9 @@ publications:
     type: "ordered"
     items:
       - >-
-        Abrosov Yu.Yu., Maksymyuk V.A. Statics of Long Cylindrical Shell with Supercircular Cross-Section Made of Nonlinear Elastic Orthotropic Composite // International Applied Mechanics. 2025. Vol. 61, No. 4. P. 460–467.
+        Abrosov Yu.Yu., Maksymyuk V.A. Statics of Long Cylindrical Shell with Supercircular Cross-Section Made of Nonlinear Elastic Orthotropic Composite // International Applied Mechanics. 2025. Vol. 61, No. 4. P. 460–467. DOI: https://doi.org/10.1007/s10778-026-01367-8.
       - >-
-        Abrosov Yu.Yu., Maksymyuk V.A., Chernyshenko I.S. Physically Nonlinear Deformation of a Long Orthotropic Cylindrical Shell with Elliptic Cross-Section // International Applied Mechanics. 2021. Vol. 57, No. 3. P. 282–289.
+        Abrosov Yu.Yu., Maksymyuk V.A., Chernyshenko I.S. Physically Nonlinear Deformation of a Long Orthotropic Cylindrical Shell with Elliptic Cross-Section // International Applied Mechanics. 2021. Vol. 57, No. 3. P. 282–289. DOI: https://doi.org/10.1007/s10778-021-01079-1.
       - >-
         Абросов Ю.Ю. Розрахунок довгої замкнутої тонкої циліндричної оболонки супереліптичного поперечного перерізу // Annual Scientific Conference MPTM2026, Dnipro, Ukraine, 2026.
       - >-

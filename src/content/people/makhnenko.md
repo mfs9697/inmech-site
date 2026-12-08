@@ -57,5 +57,5 @@ publications:
       - >-
         Makhnenko O.V., Milenin O.S., Saprykina H.Y. et al. Mathematical Modeling of Welding Stresses and Strains in Large-Sized Structures Using Inherent Strain Method // International Applied Mechanics. 2025. Vol. 61. P. 468–478.
       - >-
-        Milenin O., Velikoivanenko E., Rozynka G., Makhnenko O. Numerical Assessment of Structural Integrity of Welded Absorbing Elements in VVER-1000 Control and Protection System. In: Advances in Mechanical and Power Engineering III. Lecture Notes in Mechanical Engineering. Springer, 2026.
+        Milenin O., Velikoivanenko E., Rozynka G., Makhnenko O. Numerical Assessment of Structural Integrity of Welded Absorbing Elements in VVER-1000 Control and Protection System. In: Advances in Mechanical and Power Engineering III. Lecture Notes in Mechanical Engineering. Springer, 2026. DOI: https://doi.org/10.1007/978-3-032-16381-3_12.
 ---

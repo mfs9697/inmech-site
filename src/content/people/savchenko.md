@@ -37,15 +37,15 @@ publications:
     type: "ordered"
     items:
       - >-
-        Savchenko V.G., Shevchenko Yu.N. Methods for Investigating Thermoviscoplastic Deformation of Three-Dimensional Structural Members (Review) // International Applied Mechanics. 1993. Vol. 29, No. 9. P. 677–691.
+        Savchenko V.G., Shevchenko Yu.N. Methods for Investigating Thermoviscoplastic Deformation of Three-Dimensional Structural Members (Review) // International Applied Mechanics. 1993. Vol. 29, No. 9. P. 677–691. DOI: https://doi.org/10.1007/bf00847365.
       - >-
         Savchenko V.G., Shevchenko Yu.N. Spatial Thermoviscoplastic Problems // International Applied Mechanics. 2000. Vol. 36, No. 11. P. 1399–1433.
       - >-
         Savchenko V.G., Shevchenko Yu.N. Nonaxisymmetrical thermal stressed state of laminated bodies of revolution of orthotropic materials under nonisothermic loading // Mechanics of Composite Materials. 2004. Vol. 40, No. 6. P. 731–751.
       - >-
-        Savchenko V.G. A Method to Study the Nonaxisymmetric Plastic Deformation of Solids of Revolution with Allowance for the Stress Mode // International Applied Mechanics. 2008. Vol. 44, No. 9. P. 975–981.
+        Savchenko V.G. A Method to Study the Nonaxisymmetric Plastic Deformation of Solids of Revolution with Allowance for the Stress Mode // International Applied Mechanics. 2008. Vol. 44, No. 9. P. 975–981. DOI: https://doi.org/10.1007/s10778-009-0119-5.
       - >-
-        Shevchenko Yu.N., Savchenko V.G. Three-Dimensional Problems of Thermoviscoplasticity: Focus on Ukrainian Research (Review) // International Applied Mechanics. 2016. Vol. 52, No. 3. P. 217–271.
+        Shevchenko Yu.N., Savchenko V.G. Three-Dimensional Problems of Thermoviscoplasticity: Focus on Ukrainian Research (Review) // International Applied Mechanics. 2016. Vol. 52, No. 3. P. 217–271. DOI: https://doi.org/10.1007/s10778-016-0749-3.
       - >-
         Шевченко Ю.Н., Бабешко М.Е., Пискун В.В., Савченко В.Г. Пространственные задачи термопластичности. Київ: Наукова думка, 1980. 262 с.
       - >-

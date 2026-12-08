@@ -40,7 +40,7 @@ function canonicalHref(text) {
     || /(?:https?:\/\/|doi:)/iu.test(identifier.slice(identifier.indexOf('/') + 1))
     || !balancedDelimiters(identifier)) return null;
 
-  const path = identifier.split('/');
+  const path = identifier.replace(/[A-Z]/g, (letter) => letter.toLowerCase()).split('/');
   if (path.some((part) => part === '' || part === '.' || part === '..')) return null;
   const encoded = path.map((part) => encodeURIComponent(part)
     .replace(/[!'()*]/g, (char) => '%' + char.charCodeAt(0).toString(16).toUpperCase()));

@@ -3,10 +3,10 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
-import { splitPublicationDoiLinks } from '../src/utils/publication-doi.mjs';
+const expectedUrls = JSON.parse(readFileSync(new URL('./expected-profile-dois.json', import.meta.url), 'utf8'));
+const verified = new Set();
 
 const dist = process.argv[2] ?? 'dist';
-const enabled = process.env.PUBLICATION_DOI_LINKS === '1';
 const source = 'src/content/people';
 
 function decode(text) {
@@ -52,8 +52,10 @@ for (const path of readdirSync(source, { recursive: true }).filter((p) => p.ends
             return label;
           });
         assert.equal(decode(text), citation, `${page}: citation ${index}/${itemIndex}`);
-        const wanted = enabled ? splitPublicationDoiLinks(citation).filter((part) => part.href) : [];
-        assert.deepEqual(anchors, wanted, `${page}: DOI links ${index}/${itemIndex}`);
+        const key = `${id}:${index + 1}:items:${itemIndex + 1}`;
+        const wanted = expectedUrls[key];
+        assert.deepEqual(anchors.map((a) => a.href), wanted ? [wanted] : [], `${page}: DOI links ${key}`);
+        if (wanted) verified.add(`${lang}:${key}`);
         assert.ok(anchors.every((a) => a.href.startsWith('https://doi.org/')), page);
         entries++;
         links += anchors.length;
@@ -63,4 +65,5 @@ for (const path of readdirSync(source, { recursive: true }).filter((p) => p.ends
   }
 }
 assert.ok(pages > 0 && entries > 0, 'No rendered publications checked');
-console.log(`Publication rendering checked on ${pages} pages: ${entries} entries, ${links} active links (${enabled ? 'enabled' : 'disabled'}).`);
+assert.equal(verified.size, Object.keys(expectedUrls).length * 2, 'Expected addresses must be verified in both languages');
+console.log(`Publication rendering checked on ${pages} pages: ${entries} entries, ${links} independently verified DOI links.`);

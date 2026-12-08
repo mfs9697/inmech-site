@@ -42,7 +42,7 @@ publications:
       - >-
         Паталаха Е.И., Гончар В.В., Сенченков И.К., Червинко О.П. Элементы геодинамики Карпат. Прогноз углеводородов и сейсмоопасности. Київ: ПП «ЭКМО», 2003. 152 с.
       - >-
-        Senchenkov I.K., Oksenchuk N.D., Chervinko O.P. Influence of microstructural transformations on the stress-strain state of a steel cylinder irradiated by heat pulses // Journal of Mathematical Sciences. 2014. Vol. 198, No. 2. P. 147–157.
+        Senchenkov I.K., Oksenchuk N.D., Chervinko O.P. Influence of microstructural transformations on the stress-strain state of a steel cylinder irradiated by heat pulses // Journal of Mathematical Sciences. 2014. Vol. 198, No. 2. P. 147–157. DOI: https://doi.org/10.1007/s10958-014-1779-1.
       - >-
         Senchenkov I.K., Chervinko O.P., Banyas M.V. Modelling of thermomechanical process in growing viscoplastic bodies with accounting of microstructural transformation // Encyclopedia of Thermal Stresses. Dordrecht: Springer, 2014. P. 3147–3157.
       - >-
@@ -52,7 +52,7 @@ publications:
       - >-
         Senchenkov I.K., Ryabtsev I.A., Turyk E., Chervinko O.P. Using the theory of growing bodies in calculation of stress-strain state of the parts manufactured applying additive cladding technologies // The Paton Welding Journal. 2016. No. 5–6. P. 124–129. DOI: https://doi.org/10.15407/tpwj2016.06.21.
       - >-
-        Senchenkov I.K., Chervinko O.P. Unsteady processes in stiffened by thin shell viscoelastic cylinder under pulse loading // Bulletin of Taras Shevchenko National University of Kyiv. Series Physics & Mathematics. 2019. No. 1. P. 202–205.
+        Senchenkov I.K., Chervinko O.P. Unsteady processes in stiffened by thin shell viscoelastic cylinder under pulse loading // Bulletin of Taras Shevchenko National University of Kyiv. Series Physics & Mathematics. 2019. No. 1. P. 202–205. DOI: https://doi.org/10.17721/1812-5409.2019/1.47.
       - >-
         Сенченков І.К., Рябцев І.О., Червінко О.П., Бабінець А.А. Розрахунок залишкового напружено-деформованого стану наплавлених сталевих тонколистових пластин // Автоматичне зварювання. 2021. № 5. С. 51–55. DOI: https://doi.org/10.37434/as2021.05.08.
 ---

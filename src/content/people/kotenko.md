@@ -45,9 +45,9 @@ publications:
     items:
       - "Luhovyi, P.Z., Skosarenko, Y.V., Kotenko, K.E., Batutina T.Ya. Analysis of Dynamic Characteristics of Asymmetric Sandwich Cylindrical Rocket Elements Under Combined Nonstationary Loads // International Applied Mechanics. 2025. Vol. 61. P. 42–52. https://doi.org/10.1007/s10778-025-01331-y"
       - "Lugovyy, P., Skosarenko, Y., Sirenko, V., Klymenko, D., Kotenko, K. Theoretical analysis of the influence of structural defects on the amplitude-frequency characteristics of three-layer cylindrical shells // ZAMM. 2025. Vol. 105. e70279. https://doi.org/10.1002/zamm.70279"
-      - "Luhovyi, P.Z., Klymenko, D.V., Orlenko, S.P., Kotenko, K.E. Influence of Elastic Foundation on Dynamics of Three-Layer Inhomogeneous Conical Shells Under Impulse Loads // International Applied Mechanics. 2025. Vol. 61. P. 602–616."
-      - "Grigorenko, A., Lugovyi, P., Orlenko, S., Kotenko, K. Exploring dynamic response in a three-layer dome with non-homogeneous elastic core under a concentrated impact at its apex // Continuum Mechanics and Thermodynamics. 2024. Vol. 36, No. 4. P. 955–968."
-      - "Lugovyi, P.Z., Sirenko, V.M., Kotenko, K.E., Lugovyi, M.P. Dynamics of Three-Layer Inhomogeneous Cylindrical Shells on Elastic Foundation Under Nonstationary Loadings // International Applied Mechanics. 2024. Vol. 60, No. 3. P. 279–290."
+      - "Luhovyi, P.Z., Klymenko, D.V., Orlenko, S.P., Kotenko, K.E. Influence of Elastic Foundation on Dynamics of Three-Layer Inhomogeneous Conical Shells Under Impulse Loads // International Applied Mechanics. 2025. Vol. 61. P. 602–616. DOI: https://doi.org/10.1007/s10778-026-01379-4."
+      - "Grigorenko, A., Lugovyi, P., Orlenko, S., Kotenko, K. Exploring dynamic response in a three-layer dome with non-homogeneous elastic core under a concentrated impact at its apex // Continuum Mechanics and Thermodynamics. 2024. Vol. 36, No. 4. P. 955–968. DOI: https://doi.org/10.1007/s00161-024-01306-3."
+      - "Lugovyi, P.Z., Sirenko, V.M., Kotenko, K.E., Lugovyi, M.P. Dynamics of Three-Layer Inhomogeneous Cylindrical Shells on Elastic Foundation Under Nonstationary Loadings // International Applied Mechanics. 2024. Vol. 60, No. 3. P. 279–290. DOI: https://doi.org/10.1007/s10778-024-01281-x."
   - title: "Тези"
     titleEn: "Conference abstracts"
     type: "ordered"

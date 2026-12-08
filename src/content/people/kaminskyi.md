@@ -50,7 +50,7 @@ publications:
     titleEn: "Articles in peer-reviewed journals"
     type: "ordered"
     items:
-      - "Kaminsky, A.A., Dudyk, M.V. & Chornoivan, Y.O. An analytical evaluation of T-stress influence in the process zone modelling for the interface crack kinking. Int J Fract 250, 22 (2026)."
+      - "Kaminsky, A.A., Dudyk, M.V. & Chornoivan, Y.O. An analytical evaluation of T-stress influence in the process zone modelling for the interface crack kinking. Int J Fract 250, 22 (2026). DOI: https://doi.org/10.1007/s10704-026-00916-z."
       - "Kaminsky A. A., Dudyk M. V., Chornoivan Y. O. An Analytical Solution for the Interface Crack in a Quasi-Brittle Bonding Material. Fatigue & Fracture of Engineering Materials & Structures. 2025. DOI: https://doi.org/10.1111/ffe.14655."
       - "Kaminsky A. O., Dudyk M. V., Polishchuk T. V. Crack Initiation Model in Elastic Piecewise Homogeneous Body with Broken Interface. International Applied Mechanics. 2025. DOI: https://doi.org/10.1007/s10778-025-01319-8."
       - "Dudyk M., Kaminsky A., Reshitnyk Yu., Chornoivan Yu. On analytical model of interface crack in bonding quasi-brittle material between distinct elastic media. Procedia Structural Integrity. 2025. DOI: https://doi.org/10.1016/j.prostr.2025.06.022."
@@ -62,7 +62,7 @@ publications:
       - "Kaminsky A. O., Dudyk M. V. Analytical Methods of Modeling the Prefracture Zone near an Interfacial Crack Tip (Review). International Applied Mechanics. 2023. Vol. 59. P. 505–539. DOI: https://doi.org/10.1007/s10778-024-01239-z."
       - "Камінський А. О., Дудик М. В. Аналітичні методи моделювання зони передруйнування біля вершини міжфазної тріщини (огляд). Прикладна механіка. 2023. Т. 59, № 5. С. 3–43."
       - "Kamins’kyi A. O., Dudyk M. V., Reshitnyk Yu. V., Fen’kiv V. M. Investigation of the initial stage of fracture of a piecewise homogeneous body with interface crack compressed along the interface. Journal of Mathematical Sciences. 2023. Vol. 273, no. 6. P. 1016–1030. DOI: https://doi.org/10.1007/s10958-023-06561-4."
-      - "Kaminsky A. O., Dudyk M. V., Reshitnyk Yu. V. Two-parameter model of the prefracture zone in a quasi-elastic material near the tip of an interface crack. Bulletin of the Taras Shevchenko National University of Kyiv. Physics and Mathematics. 2023. No. 2. P. 116–119. DOI: https://doi.org/10.17721/1812-5409.2023/2.172."
+      - "Kaminsky A. O., Dudyk M. V., Reshitnyk Yu. V. Two-parameter model of the prefracture zone in a quasi-elastic material near the tip of an interface crack. Bulletin of the Taras Shevchenko National University of Kyiv. Physics and Mathematics. 2023. No. 2. P. 116–119. DOI: https://doi.org/10.17721/1812-5409.2023/2.17."
       - "Kaminsky A. O., Kurchakov E. E. Tensor-Nonlinear Constitutive Equations for an Elastic Body with Primary Anisotropy. International Applied Mechanics. 2022. Vol. 58, no. 2. P. 154–159. DOI: https://doi.org/10.1007/s10778-022-01142-5."
       - "Kaminsky A. O., Kurchakov E. E., Chornoivan Yu. O. Boundary-value problems of fracture mechanics for a nonlinear anisotropic body. International Applied Mechanics. 2022. Vol. 58, no. 3. P. 243–279. DOI: https://doi.org/10.1007/s10778-022-01152-3."
       - "Камінський А. О., Дудик М. В., Феньків В. М., Чорноіван Ю. О. Про границі застосовності і обмеження моделі Комніноу для тріщини з ламаною межею розділу. Прикладна механіка. 2022. Т. 58, № 4. С. 32–44."

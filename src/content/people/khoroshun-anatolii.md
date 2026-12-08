@@ -46,9 +46,9 @@ publications:
     type: "ordered"
     items:
       - >-
-        Loveikin V.S., Romasevich Y.A., Khoroshun A.S. Optimal Stabilization Control of an Inverted Pendulum with a Flywheel. Part 2 // International Applied Mechanics. 2021. Vol. 57, No. 4. P. 327–335. DOI: https://doi.org/10.1007/s10778-021-01084-4.
+        Loveikin V.S., Romasevich Y.A., Khoroshun A.S. Optimal Stabilization Control of an Inverted Pendulum with a Flywheel. Part 2 // International Applied Mechanics. 2021. Vol. 57, No. 3. P. 327–335. DOI: https://doi.org/10.1007/s10778-021-01084-4.
       - >-
-        Khoroshun A.S. On Global Positional Stabilization of a Single-Link Manipulator with a Nonlinear Elastic Joint // International Applied Mechanics. 2021. Vol. 57, No. 5. P. 578–591. DOI: https://doi.org/10.1007/s10778-021-01108-z.
+        Khoroshun A.S. On Global Positional Stabilization of a Single-Link Manipulator with a Nonlinear Elastic Joint // International Applied Mechanics. 2021. Vol. 57, No. 5. P. 578–590. DOI: https://doi.org/10.1007/s10778-021-01108-z.
       - >-
         Romasevych Y.O., Loveikin V.S., Khoroshun A.S., Makarets V.V. Synthesis of Optimal Feedback Control of the Crane–Load System // International Applied Mechanics. 2022. Vol. 58, No. 2. P. 199–207. DOI: https://doi.org/10.1007/s10778-022-01151-4.
       - >-

@@ -52,13 +52,13 @@ publications:
     type: "ordered"
     items:
       - >-
-        Grigorenko O.Ya., Borisenko M.Yu., Boichuk O.V. Free vibrations of a corrugated closed cylindrical shell // International Applied Mechanics. 2022. Vol. 58, No. 1. P. 43–52.
+        Grigorenko O.Ya., Borisenko M.Yu., Boichuk O.V. Free vibrations of a corrugated closed cylindrical shell // International Applied Mechanics. 2022. Vol. 58, No. 1. P. 43–52. DOI: https://doi.org/10.1007/s10778-022-01133-6.
       - >-
-        Bogdanov V.L., Grigorenko O.Ya., Malanchuk V.O., Sorochenko G.V., Tormakhov M.M. Support reactions of removable partial dentures // International Applied Mechanics. 2022. Vol. 58, No. 2. P. 147–153.
+        Bogdanov V.L., Grigorenko O.Ya., Malanchuk V.O., Sorochenko G.V., Tormakhov M.M. Support reactions of removable partial dentures // International Applied Mechanics. 2022. Vol. 58, No. 2. P. 147–153. DOI: https://doi.org/10.1007/s10778-022-01141-6.
       - >-
-        Grigorenko A.Ya., Yaremchenko S.N. On the stress-strain state of elliptic cylinders in the three-dimensional statement // Journal of Mathematical Sciences. 2022. Vol. 261, No. 1. P. 143–150.
+        Grigorenko A.Ya., Yaremchenko S.N. On the stress-strain state of elliptic cylinders in the three-dimensional statement // Journal of Mathematical Sciences. 2022. Vol. 261, No. 1. P. 143–150. DOI: https://doi.org/10.1007/s10958-022-05742-x.
       - >-
-        Altenbach H., Bogdanov V., Grigorenko A., Khimich O., Kushnir R., Nazarenko V. Selected Problems of Solid Mechanics and Solving Methods. Advanced Structured Materials. Springer, 2024.
+        Altenbach H., Bogdanov V., Grigorenko A.Ya., Kushnir R.M., Nazarenko V.M., Eremeyev V.A. (eds). Selected Problems of Solid Mechanics and Solving Methods. Advanced Structured Materials. Springer, 2024. DOI: https://doi.org/10.1007/978-3-031-54063-9.
       - >-
-        Bogdanov V.L., Grigorenko A.Ya., Chepkov I.B. et al. Identification of Special-Purpose Structures by Their Fragments Based on Scanning Electron Microscopy Methods. Advanced Structured Materials. Springer, 2025.
+        Bogdanov V.L., Grigorenko A.Ya., Chepkov I.B. et al. Identification of Special-Purpose Structures by Their Fragments Based on Scanning Electron Microscopy. Advanced Structured Materials. Springer, 2025. DOI: https://doi.org/10.1007/978-3-031-88827-4.
 ---

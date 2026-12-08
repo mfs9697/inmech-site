@@ -44,13 +44,13 @@ publications:
     type: "ordered"
     items:
       - >-
-        Grigorenko Ya.M., Grigorenko O.Ya., Rozhok L.S. Stress State of Non-Thin Nearly Circular Cylindrical Shells Made of Continuously Inhomogeneous Materials // International Applied Mechanics. 2022. Vol. 58, No. 4. P. 381–388.
+        Grigorenko Ya.M., Grigorenko O.Ya., Rozhok L.S. Stress State of Non-Thin Nearly Circular Cylindrical Shells Made of Continuously Inhomogeneous Materials // International Applied Mechanics. 2022. Vol. 58, No. 4. P. 381–388. DOI: https://doi.org/10.1007/s10778-022-01163-0.
       - >-
-        Rozhok L.S., Sperkach S., Vasil’eva L. Solving of Stress State Problems of Anisotropic Thick Noncircular Cylindrical Shells with Different Nonhomogeneous Structures Based on Discrete Continual Approach. In: Selected Problems of Solid Mechanics and Solving Methods. Advanced Structured Materials, vol. 204. Springer, 2024. P. 425–441.
+        Rozhok L.S., Sperkach S., Vasil’eva L. Solving of Stress State Problems of Anisotropic Thick Noncircular Cylindrical Shells with Different Nonhomogeneous Structures Based on Discrete Continual Approach. In: Selected Problems of Solid Mechanics and Solving Methods. Advanced Structured Materials, vol. 204. Springer, 2024. P. 425–441. DOI: https://doi.org/10.1007/978-3-031-54063-9_27.
       - >-
-        Rozhok L.S. Numerical Analysis of the Stress State of Near-Circular Hollow Cylinders Made of Functionally Graded Materials // Journal of Mechanical Engineering. 2024. Vol. 27, No. 2. P. 43–53.
+        Rozhok L.S. Numerical Analysis of the Stress State of Near-Circular Hollow Cylinders Made of Functionally Graded Materials // Journal of Mechanical Engineering. 2024. Vol. 27, No. 2. P. 43–53. DOI: https://doi.org/10.15407/pmach2024.02.043.
       - >-
-        Григоренко О.Я., Рожок Л.С., Крук Л.А., Борейко Н.П., Харитонова Л.В. Чисельний розв’язок задачі про напружений стан нетонких неоднорідних циліндричних еліптичних оболонок на основі просторової моделі // Доповіді НАН України. 2024. № 3. С. 18–26.
+        Григоренко О.Я., Рожок Л.С., Крук Л.А., Борейко Н.П., Харитонова Л.В. Чисельний розв’язок задачі про напружений стан нетонких неоднорідних циліндричних еліптичних оболонок на основі просторової моделі // Доповіді НАН України. 2024. № 3. С. 18–26. DOI: https://doi.org/10.15407/dopovidi2024.03.018.
       - >-
-        Grigorenko O.Ya., Rozhok L.S., Boreiko N.P., Kharitonova L.V. Numerical Analysis of Stress State of Non-Thin Elliptical Cylindrical Shells Made of Continuously Inhomogeneous Materials // International Applied Mechanics. 2024. Vol. 60, No. 6. P. 653–664.
+        Grigorenko O.Ya., Rozhok L.S., Boreiko N.P., Kharitonova L.V. Numerical Analysis of Stress State of Non-Thin Elliptical Cylindrical Shells Made of Continuously Inhomogeneous Materials // International Applied Mechanics. 2024. Vol. 60, No. 6. P. 653–664. DOI: https://doi.org/10.1007/s10778-025-01317-w.
 ---

@@ -5,6 +5,7 @@ import { splitPublicationDoiLinks } from '../src/utils/publication-doi.mjs';
 const cases = [
   ['plain citation', 'Journal, 2026. Vol. 62 (1), pp. 45–56.', []],
   ['canonical URL', 'https://doi.org/10.1007/s10778-026-01421-5', ['10.1007/s10778-026-01421-5']],
+  ['ASCII case in identifier', 'https://doi.org/10.1023/A:1024983219491.', ['10.1023/a%3A1024983219491']],
   ['bare identifier', '10.1007/s10778-016-0730-1', ['10.1007/s10778-016-0730-1']],
   ['label without space', 'doi:10.1007/book_25', ['10.1007/book_25']],
   ['legacy resolver', 'http://dx.doi.org/10.1007/978-3-031-04548-6_25', ['10.1007/978-3-031-04548-6_25']],
@@ -38,7 +39,7 @@ for (const [label, citation, identifiers] of cases) {
       const url = new URL(href);
       assert.equal(url.origin, 'https://doi.org');
       assert.equal(url.search + url.hash, '');
-      assert.equal(decodeURIComponent(url.pathname.slice(1)), decodeURIComponent(text));
+      assert.equal(decodeURIComponent(url.pathname.slice(1)), decodeURIComponent(text).replace(/[A-Z]/g, (letter) => letter.toLowerCase()));
     }
   });
 }

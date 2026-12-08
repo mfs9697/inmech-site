@@ -58,9 +58,9 @@ publications:
       - >-
         Гузь А.Н., Бабич С.Ю., Глухов Ю.П. Смешанные задачи для упругого основания с начальными напряжениями. LAP Lambert Academic Publishing, 2015. 468 с.
       - >-
-        Guz A.N., Babich S.Yu., Rudnitsky V.B. Contact problems for elastic bodies with initial stresses: Focus on Ukrainian research // Applied Mechanics Reviews. 1998. Vol. 51, No. 5. P. 343–371.
+        Guz A.N., Babich S.Yu., Rudnitsky V.B. Contact problems for elastic bodies with initial stresses: Focus on Ukrainian research // Applied Mechanics Reviews. 1998. Vol. 51, No. 5. P. 343–371. DOI: https://doi.org/10.1115/1.3099009.
       - >-
-        Babich S.Yu., Glukhov Yu.P. Bending a Plate on Prestressed Elastic Foundation Under Live Static Load // International Applied Mechanics. 2017. Vol. 53, No. 3. P. 287–299.
+        Babich S.Yu., Glukhov Yu.P. Bending a Plate on Prestressed Elastic Foundation Under Live Static Load // International Applied Mechanics. 2017. Vol. 53, No. 3. P. 287–299. DOI: https://doi.org/10.1007/s10778-017-0810-x.
       - >-
         Бабич С.Ю., Ярецька Н.О., Дехтяр С.В. Контактна задача для півпросторів та пружного циліндра з початковими напруженнями // Прикладна механіка. 2023. Т. 59, № 4. С. 76–89.
 ---

@@ -45,11 +45,11 @@ publications:
     type: "ordered"
     items:
       - >-
-        Григоренко О.Я., Рожок Л.С., Крук Л.А., Борейко Н.П., Харитонова Л.В. Чисельний розв’язок задачі про напружений стан нетонких неоднорідних циліндричних еліптичних оболонок на основі просторової моделі // Доповіді НАН України. 2024. № 3. С. 18–26.
+        Григоренко О.Я., Рожок Л.С., Крук Л.А., Борейко Н.П., Харитонова Л.В. Чисельний розв’язок задачі про напружений стан нетонких неоднорідних циліндричних еліптичних оболонок на основі просторової моделі // Доповіді НАН України. 2024. № 3. С. 18–26. DOI: https://doi.org/10.15407/dopovidi2024.03.018.
       - >-
         Григоренко О.Я., Рожок Л.С., Борейко Н.П., Харитонова Л.В. Чисельний аналіз напруженого стану нетонких еліптичних циліндричних оболонок з неперервно-неоднорідних матеріалів // Прикладна механіка. 2024. Т. 60, № 6. С. 16–27.
       - >-
-        Grigorenko O.Ya., Rozhok L.S., Boreiko N.P., Kharytonova L.V. Numerical analysis of stress state of non-thin elliptical cylindrical shells made of continuously inhomogeneous materials // International Applied Mechanics. 2024. Vol. 60, No. 6. P. 653–664.
+        Grigorenko O.Ya., Rozhok L.S., Boreiko N.P., Kharytonova L.V. Numerical analysis of stress state of non-thin elliptical cylindrical shells made of continuously inhomogeneous materials // International Applied Mechanics. 2024. Vol. 60, No. 6. P. 653–664. DOI: https://doi.org/10.1007/s10778-025-01317-w.
       - >-
         Григоренко О.Я., Рожок Л.С, Борейко Н.П., Харитонова Л.В. Дослідження напруженого стану суцільних циліндрів неоднорідної структури за різних граничних умов на торцях // Проблеми машинобудування. 2025. Т. 28, № 2. С. 61–72.
 ---

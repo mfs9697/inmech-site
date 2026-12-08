@@ -44,11 +44,11 @@ publications:
       - >-
         Іванов І.Л. Синхронізація хаосу в неідентичних енергосистемах з запізненням при імпульсних збуреннях // Прикладна механіка. 2025. Т. 61, № 6. С. 131–141.
       - >-
-        Ivanov I., Brovchenko I. Gender Impact Assessment of the COVID-19 Pandemic in Ukraine. In: International scientific-practical conference. Cham: Springer Nature Switzerland, 2022. P. 61–72.
+        Ivanov I., Brovchenko I. Gender Impact Assessment of the COVID-19 Pandemic in Ukraine. In: Mathematical Modeling and Simulation of Systems. Cham: Springer Nature Switzerland, 2023. P. 61–72. DOI: https://doi.org/10.1007/978-3-031-30251-0_5.
       - >-
         Ivanov I. Method of Assessment of Years of Life Lost Due to COVID-19 Pandemic in Ukraine. In: Mathematical Modeling and Simulation of Systems. MODS 2023. Lecture Notes in Networks and Systems, vol. 1091. Cham: Springer, 2024. DOI: https://doi.org/10.1007/978-3-031-67348-1_3.
       - >-
-        Ivanov I., Brovchenko I. Modeling of COVID-19 Excess Mortality in Ukraine for 2020–2021 Based on Daily and Age-Gender Data. In: International scientific-practical conference. Cham: Springer Nature Switzerland, 2024. P. 81–91.
+        Ivanov I., Brovchenko I. Modeling of COVID-19 Excess Mortality in Ukraine for 2020–2021 Based on Daily and Age-Gender Data. In: Mathematical Modeling and Simulation of Systems. Cham: Springer Nature Switzerland, 2025. P. 81–91. DOI: https://doi.org/10.1007/978-3-031-90735-7_7.
 ---
 
 Сторінку підготовлено за матеріалами старої сторінки відділу.

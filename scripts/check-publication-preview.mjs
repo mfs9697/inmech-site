@@ -1,19 +1,14 @@
-// Exercise the opt-in in an isolated output directory. CI's default dist stays disabled.
+// Exercise Astro escaping in an isolated output directory.
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const root = mkdtempSync(join(process.cwd(), '.publication-preview-'));
-const env = { ...process.env, PUBLICATION_DOI_LINKS: '1' };
-const node = (script, ...args) => execFileSync(process.execPath, [script, ...args], { env, stdio: 'inherit' });
+const node = (script, ...args) => execFileSync(process.execPath, [script, ...args], { stdio: 'inherit' });
 const astro = 'node_modules/astro/bin/astro.mjs';
 
 try {
-  const output = join(root, 'site');
-  node(astro, 'build', '--outDir', output);
-  node('scripts/check-publication-rendering.mjs', output);
-
   // The real profiles are not modified even temporarily. A miniature Astro
   // site exercises framework escaping and the real component with hostile text.
   const fixture = join(root, 'fixture');

@@ -55,7 +55,7 @@ publications:
       - >-
         Маслов Б.П. Hereditary creep of isotropic composites of random structure under a complex stress state // Вісник Київського національного університету імені Тараса Шевченка. Серія фізико-математичні науки. 2021. № 4. С. 44–65.
       - >-
-        Maslov B.P. Combined Numerical and Analytical Determination of Poisson's Ratio for Viscoelastic Isotropic Materials // International Applied Mechanics. 2018. Vol. 54, No. 2. P. 220–230. DOI: https://doi.org/10.1007/s10778-018-0876-0.
+        Maslov B.P. Combined Numerical and Analytical Determination of Poisson's Ratio for Viscoelastic Isotropic Materials // International Applied Mechanics. 2018. Vol. 54, No. 2. P. 220–230. DOI: https://doi.org/10.1007/s10778-018-0874-2.
       - >-
         Хорошун Л.П., Маслов Б.П. Нелинейные свойства композитных материалов стохастической структуры. Київ: Наукова думка, 2013. 412 с.
 ---

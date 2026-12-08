@@ -45,7 +45,7 @@ publications:
       - >-
         Senchenkov I.K., Oksenchuk N.D. Modeling of a nonisothermal flow with regard for the dependence of plastic properties on the microstructure of a material // Journal of Mathematical Sciences. 2013. Vol. 190, No. 6. P. 796–803. DOI: https://doi.org/10.1007/s10958-013-1289-6.
       - >-
-        Senchenkov I.K., Oksenchuk N.D., Chervinko O.P. Influence of microstructural transformations on the stress-strain state of a steel cylinder irradiated by heat pulses // Journal of Mathematical Sciences. 2014. Vol. 198, No. 2. P. 147–157.
+        Senchenkov I.K., Oksenchuk N.D., Chervinko O.P. Influence of microstructural transformations on the stress-strain state of a steel cylinder irradiated by heat pulses // Journal of Mathematical Sciences. 2014. Vol. 198, No. 2. P. 147–157. DOI: https://doi.org/10.1007/s10958-014-1779-1.
       - >-
         Оксенчук Н.Д., Сенченков І.К., Якименко С.Н. Вплив тривалості теплового імпульсу на глибину мікроструктурних перетворень // Вісник Київського національного університету ім. Тараса Шевченка. Серія: фізико-математичні науки. Спец. випуск. 2015. С. 185–188.
       - >-

@@ -43,15 +43,15 @@ publications:
     type: "ordered"
     items:
       - >-
-        Khoma I.Y., Dashko O.G. Solving the Third Homogeneous Boundary-Value Problem of the Deformation of a Transversely Isotropic Plate with a Curved Hole Under Uniform Tension // International Applied Mechanics. 2016. Vol. 52, No. 6. P. 605–615.
+        Khoma I.Y., Dashko O.G. Solving the Third Homogeneous Boundary-Value Problem of the Deformation of a Transversely Isotropic Plate with a Curved Hole Under Uniform Tension // International Applied Mechanics. 2016. Vol. 52, No. 6. P. 605–615. DOI: https://doi.org/10.1007/s10778-016-0781-3.
       - >-
-        Khoma I.Y., Dashko O.G. Stress State of a Nonthin Transversely Isotropic Plate with a Curved Hole // International Applied Mechanics. 2015. Vol. 51, No. 4. P. 461–473.
+        Khoma I.Y., Dashko O.G. Stress State of a Nonthin Transversely Isotropic Plate with a Curved Hole // International Applied Mechanics. 2015. Vol. 51, No. 4. P. 461–473. DOI: https://doi.org/10.1007/s10778-015-0707-5.
       - >-
-        Dashko O.G. Uncoupled magnetoelastic problem for a ferromagnetic body with a spherical cavity // International Applied Mechanics. 2007. Vol. 43, No. 10. P. 1100–1106.
+        Dashko O.G. Uncoupled magnetoelastic problem for a ferromagnetic body with a spherical cavity // International Applied Mechanics. 2007. Vol. 43, No. 10. P. 1100–1106. DOI: https://doi.org/10.1007/s10778-007-0110-y.
       - >-
-        Podil'chuk Yu.N., Dashko O.G. Stress state of a soft ferromagnetic with an ellipsoidal cavity in a homogeneous magnetic field // International Applied Mechanics. 2005. Vol. 41, No. 3. P. 283–290.
+        Podil'chuk Yu.N., Dashko O.G. Stress state of a soft ferromagnetic with an ellipsoidal cavity in a homogeneous magnetic field // International Applied Mechanics. 2005. Vol. 41, No. 3. P. 283–290. DOI: https://doi.org/10.1007/s10778-005-0086-4.
       - >-
-        Podil'chuk Yu.N., Dashko O.G. Stress-strain state of a ferromagnetic with a paraboloidal inclusion in a homogeneous magnetic field // International Applied Mechanics. 2004. Vol. 40, No. 5. P. 517–526.
+        Podil'chuk Yu.N., Dashko O.G. Stress-strain state of a ferromagnetic with a paraboloidal inclusion in a homogeneous magnetic field // International Applied Mechanics. 2004. Vol. 40, No. 5. P. 517–526. DOI: https://doi.org/10.1023/b%3Ainam.0000037298.27705.34.
       - >-
         Podil'chuk Yu.N., Dashko O.G. The stress-strain state of an elastic ferromagnetic with ellipsoidal inclusion under action of homogeneous magnetic field // International Applied Mechanics. 2003. Vol. 39, No. 7. P. 802–811.
 ---

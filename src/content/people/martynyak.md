@@ -42,9 +42,9 @@ publications:
     items:
       - "Martynyak R. M., Mykytyn M. M., Malanchuk N. I. Thermomechanical contact of an elastic half-space and a rigid base under the action of a circular heat sink. Materials Science. 2025."
       - "Streliaev Y. M., Martynyak R. M. Partial Slipping of Flat Punch in Thermomechanical Contact with Elastic Half-Space. International Applied Mechanics. 2024. Vol. 60, no. 2. P. 212–220."
-      - "Kozachok О. P., Martynyak R. M., Malanchuk N. I. Contact Interaction of Bodies with Flat Surfaces Under Local Wear Along a Streak. Strength of Materials. 2025. Vol. 57, no. 5. P. 939–946."
-      - "Malanchuk N. I., Martynyak R. M., Kozachok О. P. Fretting wear of elastic half-spaces with a groove in a frictional slip zone. Materials Science. 2025. Vol. 61, no. 5. P. 706–712."
-      - "Streliaiev Y., Martynyak R. M., Chumak K. A. Thermomechanical Slip in Elastic Contact between Identical Materials. Acta Mechanica et Automatica. 2021. Vol. 15, no. 4. P. 187–192."
+      - "Kozachok О. P., Martynyak R. M., Malanchuk N. I. Contact Interaction of Bodies with Flat Surfaces Under Local Wear Along a Streak. Strength of Materials. 2025. Vol. 57, no. 5. P. 939–946. DOI: https://doi.org/10.1007/s11223-025-00824-y."
+      - "Malanchuk N. I., Martynyak R. M., Kozachok О. P. Fretting wear of elastic half-spaces with a groove in a frictional slip zone. Materials Science. 2025. Vol. 61, no. 5. P. 706–712. DOI: https://doi.org/10.1007/s11003-026-01044-8."
+      - "Streliaiev Y., Martynyak R. M., Chumak K. A. Thermomechanical Slip in Elastic Contact between Identical Materials. Acta Mechanica et Automatica. 2021. Vol. 15, no. 4. P. 187–192. DOI: https://doi.org/10.2478/ama-2021-0024."
 ---
 
 Профіль провідного наукового співробітника відділу механіки руйнування матеріалів Інституту механіки ім. С.П. Тимошенка НАН України.

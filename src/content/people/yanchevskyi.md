@@ -47,7 +47,7 @@ publications:
     type: "ordered"
     items:
       - >-
-        Kubenko V.D., Yanchevskyi I.V. Acoustic impact on incapsulated spherical particle of liquid in cylindrical vessel // Wave Motion. 2021. Vol. 106. Article 102801. DOI: https://doi.org/10.1016/j.wavemoti.2021.102801.
+        Kubenko V.D., Yanchevskyi I.V. Acoustic field effect on encapsulated spherical drop located in liquid filled cylindrical vessel // Wave Motion. 2021. Vol. 106. Article 102801. DOI: https://doi.org/10.1016/j.wavemoti.2021.102801.
       - >-
         Lachmayer R., Yanchevskyi I. et al. Identification of several non-stationary loads applied to an elastically deformed structure // Applied and Computational Mechanics. 2018. Vol. 12, Iss. 1. P. 17–32. DOI: https://doi.org/10.24132/acm.2018.365.
       - >-

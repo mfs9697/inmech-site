@@ -63,7 +63,7 @@ publications:
       - >-
         Steblyanko P., Shevchenko Yu. Computational methods in stationary and nonstationary thermal-plasticity problems // Encyclopedia of Thermal Stresses. Springer, 2014. P. 630–636.
       - >-
-        Steblyanko P., Chernyakov Y., Petrov A., Loboda V. Phenomenological Model of Pseudo-Elastic-Plastic Material Under Nonstationary Combining Loading // Structural Integrity, vol. 8. Springer, 2019. P. 205–208.
+        Steblyanko P., Chernyakov Y., Petrov A., Loboda V. Phenomenological Model of Pseudo-Elastic-Plastic Material Under Nonstationary Combining Loading // Structural Integrity, vol. 8. Springer, 2019. P. 205–208. DOI: https://doi.org/10.1007/978-3-030-21894-2_39.
 ---
 
 **Освіта:** Дніпровський національний університет, механіко-математичний факультет, спеціальність «механіка».

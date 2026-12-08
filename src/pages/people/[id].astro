@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { site } from '../../data/site';
+import PublicationEntry from '../../components/PublicationEntry.astro';
 import '../../styles/profile.css';
 
 export async function getStaticPaths() {
@@ -173,11 +174,11 @@ const pageDescription = person.position
                     <h3>{group.title}</h3>
                     {group.type === 'ordered' ? (
                       <ol class="publication-list">
-                        {group.items.map((item) => <li>{item}</li>)}
+                        {group.items.map((item) => <PublicationEntry citation={item} />)}
                       </ol>
                     ) : (
                       <ul class="publication-list unordered">
-                        {group.items.map((item) => <li>{item}</li>)}
+                        {group.items.map((item) => <PublicationEntry citation={item} />)}
                       </ul>
                     )}
                   </section>

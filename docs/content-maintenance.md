@@ -220,6 +220,8 @@ src/components/DefendedDissertationCatalog.astro
 
 ## Сторінки співробітників
 
+Щорічний цикл бібліографічної актуалізації описано в [робочій процедурі](workflows/annual-publications-maintenance.md).
+
 Профілі співробітників зберігаються у:
 
 ```text

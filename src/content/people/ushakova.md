@@ -34,6 +34,11 @@ professionalActivity: "Наукова діяльність пов'язана з 
 professionalActivityEn: "Scientific activity is related to the identification of heredity kernels of nonlinear viscoelastic materials and the calculation of creep deformation and stress relaxation under complex stress states. The data were prepared using the old profile of Vira S. Reznik."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "R. V. Koba; V. A. Maksymyuk; V. S. Ushakova; O. V. Ushakov. Experimental investigation of dynamic mechanical phenomena in vertical water bullet trap. International Applied Mechanics. 2026. 62(1). 157-168. https://doi.org/10.1007/s10778-026-01414-4"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

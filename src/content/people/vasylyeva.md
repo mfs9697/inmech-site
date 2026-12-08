@@ -51,12 +51,19 @@ professionalActivity: "Наукова діяльність охоплює ана
 professionalActivityEn: "Research activity covers analysis and differential equations, dynamical systems, fractional analysis, inverse problems, free-boundary problems, biomathematics, and biomechanics."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Pata V., Siryk S. V., Vasylyeva N. Multi-term fractional linear equations modeling oxygen subdiffusion through capillaries. Applicable Analysis. 2026. 105(3). 659–697. Published online 2025-07-29. DOI: https://doi.org/10.1080/00036811.2025.2533956."
+      - "Andrii Hulianytskyi; Sergei Pereverzyev; Sergii V. Siryk; Nataliya Vasylyeva. Regularized Reconstruction of Scalar Parameters in Subdiffusion with Memory via a Nonlocal Observation. Applied Mathematics & Optimization. 2026. 93(3). 67. https://doi.org/10.1007/s00245-026-10421-3"
+      - "Filippo Dell'Oro; Vittorino Pata; Nataliya Vasylyeva. The Gurtin-Pipkin heat equation: What's left. Journal of Functional Analysis. 2026. 291(4). 111528. https://doi.org/10.1016/j.jfa.2026.111528"
+      - "Vasyl Semenov; Nataliya Vasylyeva. On the explicit formula linking a function to the order of its fractional derivative. Journal of Pseudo-Differential Operators and Applications. 2026. 17(3). 43. https://doi.org/10.1007/s11868-026-00792-0"
   - title: "Статті у реферованих виданнях"
     titleEn: "Articles in peer-reviewed journals"
     type: "ordered"
     items:
       - "Analysis of a Radiotherapy Model for Brain Tumors / M. Chugunova, H. Ji, R. Taranets, N. Vasylyeva. Studies in Applied Mathematics. 2025. DOI: https://doi.org/10.1111/sapm.70074."
-      - "Pata V., Siryk S. V., Vasylyeva N. Multi-term fractional linear equations modeling oxygen subdiffusion through capillaries. Applicable Analysis. 2025. DOI: https://doi.org/10.1080/00036811.2025.2533956."
       - "Pereverzyev S., Siryk S. V., Vasylyeva N. Identification of the Memory Order in Multi-Term Semilinear Subdiffusion. Numerical Functional Analysis and Optimization. 2025. Vol. 46, No. 3. P. 275–309. DOI: https://doi.org/10.1080/01630563.2024.2447247."
 ---
 

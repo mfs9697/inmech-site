@@ -37,12 +37,17 @@ professionalActivityEn: "His scientific work is related to wave dynamics of comp
 professionalActivity: "Наукова діяльність пов’язана з хвильовою динамікою стисливої рідини, гідродинамічними характеристиками тіл у циліндричних порожнинах і задачами взаємодії тіл із середовищем."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Кубенко В.Д., Янчевський І.В., Остос О.Х., П'ятецька О.В. Гармонічні коливання сферичного сегмента в заповненій ідеальною стисливою рідиною напівнескінченній циліндричній порожнині // Прикладна механіка. 2026. Т. 62, № 1. С. 45–56. Англомовна версія: V. D. Kubenko; I. V. Yanchevskyi; O. K. Ostos; O. V. Pyatetska. Harmonic oscillations of spherical segment in semi-infinite cylindrical cavity filled with compressible ideal fluid. International Applied Mechanics. 2026. 62(1). 48–60. https://doi.org/10.1007/s10778-026-01421-5."
+    itemsEn:
+      - "Кубенко В.Д., Янчевський І.В., Остос О.Х., П'ятецька О.В. Гармонічні коливання сферичного сегмента в заповненій ідеальною стисливою рідиною напівнескінченній циліндричній порожнині // Прикладна механіка. 2026. Т. 62, № 1. С. 45–56. English edition: V. D. Kubenko; I. V. Yanchevskyi; O. K. Ostos; O. V. Pyatetska. Harmonic oscillations of spherical segment in semi-infinite cylindrical cavity filled with compressible ideal fluid. International Applied Mechanics. 2026. 62(1). 48–60. https://doi.org/10.1007/s10778-026-01421-5."
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"
     items:
-      - >-
-        Кубенко В.Д., Янчевський І.В., Остос О.Х., П'ятецька О.В. Гармонічні коливання сферичного сегмента в заповненій ідеальною стисливою рідиною напівнескінченній циліндричній порожнині // Прикладна механіка. 2026. Т. 62, № 1. С. 45–56.
       - >-
         Zhuk Y.A., Ostos O.K. Effect of Prestresses on Stationary Coupled Thermomechanical Behavior of Square Viscoelastic Plate // International Applied Mechanics. 2025. Vol. 61. P. 570–580. DOI: https://doi.org/10.1007/s10778-026-01376-7.
       - >-

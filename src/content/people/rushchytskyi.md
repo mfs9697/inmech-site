@@ -47,6 +47,11 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to the development of rheology, mechanics of composite and nanocomposite materials, theory of linear and nonlinear waves, and mechanics of auxetic materials."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Y. Y. Rushchytskyi. Influence of variations in initial density on torsional wave propagation in hyperelastic cylinder. International Applied Mechanics. 2026. 62(1). 91-99. https://doi.org/10.1007/s10778-026-01418-0"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

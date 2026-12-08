@@ -47,6 +47,12 @@ professionalActivity: "Професійна діяльність пов’яза
 professionalActivityEn: "Professional activity is related to the preparation of scientific papers, conference reports and research reports, as well as participation in the work of a specialized academic council for dissertation defenses."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "S. Yu. Babych; N. O. Yarets’ka; S. V. Degtiar. Contact problem for elastic annular punch and elastic layer with initial (residual) stresses. International Applied Mechanics. 2026. 62(1). 169-180. https://doi.org/10.1007/s10778-026-01413-5"
+      - "S. Yu. Babych; N. O. Yarets’ka. Pressure of two elastic coaxial cylindrical punches on prestressed layer. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01427-z"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

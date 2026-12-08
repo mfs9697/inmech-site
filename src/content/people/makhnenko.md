@@ -48,6 +48,14 @@ professionalActivity: "Наукова діяльність охоплює про
 professionalActivityEn: "Scientific activity covers welding and related processes, mathematical modelling of the stress-strain state of welded structures, strength and service life of welded joints, and computational studies of repair technologies and post-weld heat treatment."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "L.M. Lobanov; E.O. Paton Electric Welding Institute, NASU; O.V. Makhnenko; E.O. Paton Electric Welding Institute, NASU; O.S. Milenin; E.O. Paton Electric Welding Institute, NASU; O.A. Velykoivanenko; E.O. Paton Electric Welding Institute, NASU; G.P. Rozynka; E.O. Paton Electric Welding Institute, NASU; N.R. Basystyuk; E.O. Paton Electric Welding Institute, NASU; G.Yu. Saprykina; E.O. Paton Electric Welding Institute, NASU. Computer program for modelling stress-strain state of a circumferential welded joint. The Paton Welding Journal. 2026. 2026(4). 24-36. https://doi.org/10.37434/tpwj2026.04.04"
+      - "O. Ya. Grygorenko; O. V. Makhnenko; O. S. Milenin; H. Yu. Saprykina; O. A. Velykoivanenko; H. P. Rozynka. Mathematical Modeling of Welding Deformations of Large-Scale Cylindrical Shells Using the Shrinkage Function Method. Strength of Materials. 2026. 58(2). 413-430. https://doi.org/10.1007/s11223-026-00897-3"
+      - "L.M. Lobanov; E.O. Paton Electric Welding Institute, NASU; O.V. Makhnenko; E.O. Paton Electric Welding Institute, NASU; O.S. Milenin; E.O. Paton Electric Welding Institute, NASU; M.G. Malhin; E.O. Paton Electric Welding Institute, NASU; G.Yu. Saprykina; E.O. Paton Electric Welding Institute, NASU; O.M. Savitskaya; E.O. Paton Electric Welding Institute, NASU. The application of artificial intelligence in welding and related technologies. The Paton Welding Journal. 2026. 2026(6). 3-16. https://doi.org/10.37434/tpwj2026.06.01"
+      - "Petro Pavlenko; Xuezhi Shi; Jinbao Wang; Oleh Makhnenko; Oleksii Milenin; Mykhailo Malhin; Hanxiang Zhou; Bo Yin. Physics-driven digital twin based architecture of wire arc additive manufacturing enabled by fast surrogate calculations. The International Journal of Advanced Manufacturing Technology. 2026. 145(11-12). 8457-8476. https://doi.org/10.1007/s00170-026-18661-x"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

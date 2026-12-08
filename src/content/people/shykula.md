@@ -36,5 +36,10 @@ researchAreasEn:
 professionalActivity: "Наукова діяльність пов’язана з механікою композитних матеріалів і моделюванням нелінійного деформування волокнистих композитів."
 professionalActivityEn: "Scientific activity is related to the mechanics of composite materials and modelling of nonlinear deformation of fibrous composites."
 
-publications: []
+publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Elena Shikula; Nataliia Zhukova; Victor Vyshnivskyi; Svitlana Bilousova. Модель деформування армованих у площині волокнистих матеріалів із фізично нелінійною матрицею. Bulletin of Taras Shevchenko National University of Kyiv. Series: Physics and Mathematics. 2026. 165-169. https://doi.org/10.17721/1812-5409.2026/1.22"
 ---

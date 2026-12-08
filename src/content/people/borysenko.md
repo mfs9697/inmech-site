@@ -49,6 +49,11 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to the development of numerical and experimental methods for studying dynamic characteristics of thin-walled structural elements, in particular polygonal plates and cylindrical shells with structural inhomogeneity."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Alexander Grigorenko; Wolfgang Müller; Maksym Borysenko; Olena Boychuk. Numerical and Experimental Analysis of Free Vibrations of Thick‐Walled Cylindrical Shell. ZAMM - Journal of Applied Mathematics and Mechanics / Zeitschrift für Angewandte Mathematik und Mechanik. 2026. 106(7). e70519. https://doi.org/10.1002/zamm.70519"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

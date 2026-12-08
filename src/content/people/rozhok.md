@@ -39,6 +39,12 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to spatial problems of deformation of non-thin shells of complex geometry and structure, as well as to analysis of the influence of material heterogeneity on stress-state characteristics."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "V. L. Bogdanov; A. Ya. Grigorenko; L. S. Rozhok; I. B. Chepkov; I. V. Odnoralov; A. V. Kuchinskyy. Stress-strain state of elliptical cylindrical shells made of a composite material: numerical simulation based on three-dimensional elasticity theory. Strength of Materials. 2026. https://doi.org/10.1007/s11223-026-00999-y"
+      - "O. Ya. Grigorenko; L. S. Rozhok; S. O. Sperkach; A. D. Bezugla. Stress state of non-thin cylindrical shells with oval cross-section made of continuously inhomogeneous materials. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01437-x"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

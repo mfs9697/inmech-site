@@ -47,6 +47,17 @@ professionalActivity: "Працює в Інституті механіки ім.
 professionalActivityEn: "He has worked at the S.P. Timoshenko Institute of Mechanics of the NAS of Ukraine since 1981 and has headed the Department of Computational Methods since 2005. His scientific activity is related to computational methods in the mechanics of shell systems, electroelasticity of piezoceramic bodies, and applications of deformable solid mechanics to dentistry problems."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "O. Ya. Grygorenko; O. V. Makhnenko; O. S. Milenin; H. Yu. Saprykina; O. A. Velykoivanenko; H. P. Rozynka. Mathematical Modeling of Welding Deformations of Large-Scale Cylindrical Shells Using the Shrinkage Function Method. Strength of Materials. 2026. 58(2). 413-430. https://doi.org/10.1007/s11223-026-00897-3"
+      - "M. I. Vaskivskyi; A. V. Gurnovych; O. Ya. Grygorenko; A. V. Kuchynskyi; O. B. Kuchynska; S. V. Lapytskyi; I. V. Odnoralov; I. B. Chepkov. Modeling of the Hydrodynamic Working Process of a Special Brake for Super-Heavy Mechanisms Subjected to Pulse Loads. Strength of Materials. 2026. 58(2). 441-448. https://doi.org/10.1007/s11223-026-00899-1"
+      - "Alexander Grigorenko; Wolfgang Müller; Maksym Borysenko; Olena Boychuk. Numerical and Experimental Analysis of Free Vibrations of Thick‐Walled Cylindrical Shell. ZAMM - Journal of Applied Mathematics and Mechanics / Zeitschrift für Angewandte Mathematik und Mechanik. 2026. 106(7). e70519. https://doi.org/10.1002/zamm.70519"
+      - "Alexander Grigorenko; Volodymyr Trach; Andrii Podvornyi; Natalia Zhukova. Напружено-деформований стан анізотропних товстостінних циліндричних оболонок під змінним навантаженням. Bulletin of Taras Shevchenko National University of Kyiv. Series: Physics and Mathematics. 2026. 115-118. https://doi.org/10.17721/1812-5409.2026/1.14"
+      - "O. Ya. Grigorenko; I. A. Loza; I. L. Solov’ev; S. O. Sperkach. Propagation of flexoelectric axisymmetric waves in hollow piezoceramic cylinder with radial polarization. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01431-3"
+      - "V. L. Bogdanov; A. Ya. Grigorenko; L. S. Rozhok; I. B. Chepkov; I. V. Odnoralov; A. V. Kuchinskyy. Stress-strain state of elliptical cylindrical shells made of a composite material: numerical simulation based on three-dimensional elasticity theory. Strength of Materials. 2026. https://doi.org/10.1007/s11223-026-00999-y"
+      - "O. Ya. Grigorenko; L. S. Rozhok; S. O. Sperkach; A. D. Bezugla. Stress state of non-thin cylindrical shells with oval cross-section made of continuously inhomogeneous materials. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01437-x"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

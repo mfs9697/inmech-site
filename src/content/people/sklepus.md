@@ -22,4 +22,10 @@ profiles:
   - label: "ORCID"
     url: "https://orcid.org/0000-0002-4119-4310"
     kind: "orcid"
+publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "S. M. Sklepus; O. V. Arkhipov. Analysis of creep of functionally graded cylinders based on a self-consistent scalar model. Strength of Materials. 2026. https://doi.org/10.1007/s11223-026-00978-3"
 ---

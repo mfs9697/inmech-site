@@ -47,6 +47,14 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to the mechanics of coupled fields, thermomechanics and thermoelectromechanics of physically nonlinear materials, mechanics of composite materials, and nano- and micromechanics."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Oleksandr Zhuk; Yaroslav Zhuk; Maria Kashtalyan. Дія сил акустичного випромінення в ідеальній рідині на в’язку краплю. Bulletin of Taras Shevchenko National University of Kyiv. Series: Physics and Mathematics. 2026. 126-129. https://doi.org/10.17721/1812-5409.2026/1.16"
+      - "Y. A. Zhuk; I. K. Senchenkov; A. S. Fallah; N. Navadeh. Methodology for assessing residual stress-strain state of metal rod under action of pulsed thermal irradiation of end. International Applied Mechanics. 2026. 62(1). 206-216. https://doi.org/10.1007/s10778-026-01410-8"
+      - "Y. A. Zhuk; M. M. Melnichenko; S. L. Revo; A. M. Kiriev. Microhardness profiling of armor materials after shock-wave loading. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01432-2"
+      - "O. P. Zhuk; Y. A. Zhuk. Action of acoustic radiation forces on spherical viscous drop in ideal fluid. International Applied Mechanics. 2026. 62(1). 61-72. https://doi.org/10.1007/s10778-026-01420-6"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

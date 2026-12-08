@@ -42,6 +42,13 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to the mechanics of deformable solids, fracture mechanics, stability theory of deformable bodies, and non-classical problems of fracture of composite materials. He serves as Director of the S. P. Timoshenko Institute of Mechanics of the NAS of Ukraine."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "V. L. Bogdanov; V. M. Nazarenko; A. L. Kipnis. Wrinkling–buckling interaction in a hyperelastic bilayer with interfacial delamination under compression: critical load analysis and comparison with approximate models. International Journal of Fracture. 2026. 250(2). 13. https://doi.org/10.1007/s10704-026-00912-3"
+      - "V. L. Bogdanov; V. M. Nazarenko; O. L. Kipnis. Stability of a Nonlinear-Elastic Layered Composite with Two Parallel Interphase Cracks Under Compression Along the Cracks. Strength of Materials. 2026. 58(2). 380-391. https://doi.org/10.1007/s11223-026-00894-6"
+      - "Volodymyr Nazarenko. Foreword. International Applied Mechanics. 2026. 62(1). 1-3. https://doi.org/10.1007/s10778-026-01434-0"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

@@ -36,6 +36,12 @@ professionalActivity: "Професійна діяльність пов’яза
 professionalActivityEn: "Professional activity is connected with the S.P. Timoshenko Institute of Mechanics of the NAS of Ukraine."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Kostyantyn Chumak; Rostyslav Martynyak. Adhesion at the interface between an elastic half-space and a rigid rectangular-grooved surface. Archive of Applied Mechanics. 2026. 96(4). 70. https://doi.org/10.1007/s00419-026-03064-x"
+      - "O. P. Kozachok; R. M. Martynyak; N. I. Malanchuk. Effect of piecewise-homogeneous distribution of friction coefficient on wear of elastic bodies with flat contact surfaces. Strength of Materials. 2026. https://doi.org/10.1007/s11223-026-00973-8"
   - title: "Статті у реферованих виданнях"
     titleEn: "Articles in peer-reviewed journals"
     type: "ordered"

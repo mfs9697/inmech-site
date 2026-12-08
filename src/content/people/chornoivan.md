@@ -48,11 +48,16 @@ professionalActivity: "Професійна діяльність пов’яза
 professionalActivityEn: "Professional activity is connected with Taras Shevchenko National University of Kyiv and Kyiv National University of Construction and Architecture."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Kaminsky, A. A., Dudyk, M. V. & Chornoivan, Y. O. An analytical evaluation of T-stress influence in the process zone modelling for the interface crack kinking. Int J Fract 250, 22 (2026). DOI: https://doi.org/10.1007/s10704-026-00916-z."
+      - "M. F. Selivanov; Yu. O. Chornoivan. Modeling of the cohesive zone and evolution of interfacial debonding in a square unit cell with a circular inclusion as a basic element of architected metacomposites. Strength of Materials. 2026. https://doi.org/10.1007/s11223-026-00990-7"
   - title: "Статті у реферованих виданнях"
     titleEn: "Articles in peer-reviewed journals"
     type: "ordered"
     items:
-      - "Kaminsky, A. A., Dudyk, M. V. & Chornoivan, Y. O. An analytical evaluation of T-stress influence in the process zone modelling for the interface crack kinking. Int J Fract 250, 22 (2026). DOI: https://doi.org/10.1007/s10704-026-00916-z."
       - "Kaminsky A. A., Dudyk M. V., Chornoivan Y. O. An Analytical Solution for the Interface Crack in a Quasi-Brittle Bonding Material. Fatigue & Fracture of Engineering Materials & Structures. DOI: https://doi.org/10.1111/ffe.14655."
       - "Kaminsky A. O., Kurchakov E. E., Chornoivan Yu. O., Gusev V. V. Numerical Analysis of Boundary Effects in Nonlinear Orthotropic Body with Crack. International Applied Mechanics. 2025. Vol. 61, no. 1. P. 81–95. DOI: https://doi.org/10.1007/s10778-025-01335-8."
       - "Dudyk M., Kaminsky A., Reshitnyk Yu., Chornoivan Yu. On analytical model of interface crack in bonding quasi-brittle material between distinct elastic media. Procedia Structural Integrity. DOI: https://doi.org/10.1016/j.prostr.2025.06.022."

@@ -38,6 +38,11 @@ researchAreasEn:
 professionalActivity: "Динаміка оболонок з конструктивними особливостями та тришарових оболонок з неоднорідним заповнювачем; дія вибухів на різноманітні середовища та конструкції; міцність обладнання теплових та атомних електростанцій; сумісні задачі механіки деформівного твердого тіла та обчислювальна гідродинаміка."
 professionalActivityEn: "Dynamics of shells with structural features and three-layered shells with an inhomogeneous core, blast loading effects on various media and structures, structural integrity of thermal and nuclear power plant equipment, and coupled problems of deformable solid mechanics and computational fluid dynamics."
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "P. Z. Lugovyi; V. M. Sirenko; D. V. Klimenko; K. E. Kotenko; A. S. Koliadiuk. Dynamics of three-layer spherical-cylindrical combined shells with inhomogeneous filler under action of plane shock wave. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01430-4"
   - title: "Статті"
     titleEn: "Articles"
     type: "ordered"

@@ -42,6 +42,13 @@ professionalActivityEn: "His scientific work is related to nonstationary hydroel
 professionalActivity: "Наукова діяльність пов’язана з нестаціонарною гідроелектропружністю, хвильовою динамікою, акустичною взаємодією тіл і прикладними задачами оптимізації механічних систем."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "V. D. Kubenko; I. V. Yanchevskyi. Diffraction processes and acoustic radiation forces in cylindrical cavity with two encapsulated particles. Journal of Engineering Mathematics. 2026. 156(1). 15. https://doi.org/10.1007/s10665-026-10512-8"
+      - "I. V. Yanchevskyi; I. Mozgova; T. V. Hetman. Identification of multiple nonstationary loads acting on structural element of complex geometry. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01428-y"
+      - "V. D. Kubenko; I. V. Yanchevskyi; O. K. Ostos; O. V. Pyatetska. Harmonic oscillations of spherical segment in semi-infinite cylindrical cavity filled with compressible ideal fluid. International Applied Mechanics. 2026. 62(1). 48-60. https://doi.org/10.1007/s10778-026-01421-5"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

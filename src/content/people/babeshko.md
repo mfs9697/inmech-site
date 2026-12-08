@@ -37,6 +37,11 @@ professionalActivity: "Наукова діяльність пов'язана з 
 professionalActivityEn: "Scientific activity is related to thermoplasticity, thermoviscoelastoplasticity, and numerical analysis of the stress-strain state of laminated shells and bodies of revolution."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "M. O. Babeshko; V. G. Savchenko. Nonlinear deformation of structural elements in thermomechanical loading processes with allowance for complex material properties. International Applied Mechanics. 2026. 62(1). 73-90. https://doi.org/10.1007/s10778-026-01419-z"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"

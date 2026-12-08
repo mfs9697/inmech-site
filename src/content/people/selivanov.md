@@ -43,6 +43,11 @@ professionalActivity: "Професійна діяльність пов’яза
 professionalActivityEn: "Professional activity is connected with Taras Shevchenko National University of Kyiv and the S.P. Timoshenko Institute of Mechanics of the NAS of Ukraine. He serves as the Institute’s Deputy Director for Scientific Work."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "M. F. Selivanov; Yu. O. Chornoivan. Modeling of the cohesive zone and evolution of interfacial debonding in a square unit cell with a circular inclusion as a basic element of architected metacomposites. Strength of Materials. 2026. https://doi.org/10.1007/s11223-026-00990-7"
   - title: "Статті у реферованих виданнях"
     titleEn: "Articles in peer-reviewed journals"
     type: "ordered"

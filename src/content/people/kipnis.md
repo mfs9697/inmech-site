@@ -40,12 +40,18 @@ professionalActivity: "Наукова діяльність пов’язана �
 professionalActivityEn: "Scientific activity is related to fracture mechanics of composites, stability of prestressed bodies, and nonlinear mechanics of soft layered structures."
 
 publications:
+  - title: Публікації SCOPUS-2026
+    titleEn: SCOPUS-2026 publications
+    type: ordered
+    items:
+      - "Bogdanov V.L., Nazarenko V.M., Kipnis A.L. Wrinkling–buckling interaction in a hyperelastic bilayer with interfacial delamination under compression: critical load analysis and comparison with approximate models // International Journal of Fracture. 2026. Vol. 250. Article 13. DOI: https://doi.org/10.1007/s10704-026-00912-3."
+      - "O. L. Kipnis. Stability of a Homogeneous Infinite Strip Under Compression Along an Internal Crack. Journal of Mathematical Sciences. 2026. 299(4). 680-690. https://doi.org/10.1007/s10958-026-08454-8"
+      - "V. L. Bogdanov; V. M. Nazarenko; O. L. Kipnis. Stability of a Nonlinear-Elastic Layered Composite with Two Parallel Interphase Cracks Under Compression Along the Cracks. Strength of Materials. 2026. 58(2). 380-391. https://doi.org/10.1007/s11223-026-00894-6"
+      - "O. L. Kipnis. Compression of piecewise-homogeneous elastic half-plane with rigidly bonded components for arbitrary strain-energy functions along interfacial crack. International Applied Mechanics. 2026. https://doi.org/10.1007/s10778-026-01439-9"
   - title: "Основні публікації"
     titleEn: "Selected publications"
     type: "ordered"
     items:
-      - >-
-        Bogdanov V.L., Nazarenko V.M., Kipnis A.L. Wrinkling–buckling interaction in a hyperelastic bilayer with interfacial delamination under compression: critical load analysis and comparison with approximate models // International Journal of Fracture. 2026. Vol. 250. Article 13. DOI: https://doi.org/10.1007/s10704-026-00912-3.
       - >-
         Kipnis A.L. Wrinkling of hyperelastic thin film on hyperelastic semibounded substrate in cases of rigid connection and frictionless sliding of components // Journal of Elasticity. 2025. Vol. 157. Article 40. DOI: https://doi.org/10.1007/s10659-025-10130-y.
       - >-

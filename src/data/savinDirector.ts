@@ -1,3 +1,5 @@
+export const savinAcademyProfileUrl = 'https://www.nas.gov.ua/employee/savin-gurii-mikolaiovic';
+
 export const savinSources = [
   {
     uk: 'Я. Я. Рущицький. «Савін Гурій Миколайович» — Енциклопедія Сучасної України',
@@ -12,7 +14,7 @@ export const savinSources = [
   {
     uk: 'Персональна сторінка академіка — НАН України',
     en: 'Academician’s profile — National Academy of Sciences of Ukraine',
-    href: 'https://www.nas.gov.ua/employee/savin-gurii-mikolaiovic'
+    href: savinAcademyProfileUrl
   },
   {
     uk: 'Історія Інституту механіки — Енциклопедія Сучасної України',

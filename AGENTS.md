@@ -14,6 +14,26 @@ deployment state.
 - Keep changes scoped and review the final diff for unrelated edits before
   finishing.
 
+## Workspace Governance
+
+- Keep one primary local working copy of this repository. Do not create new
+  clones, worktrees (including isolated agent worktrees), or repositories
+  without the owner's explicit approval.
+- Claude and Codex must never write to the same working tree at the same time.
+- Before each work session, check the Git root, remote, branch, HEAD, and
+  status. Stop and report unexpected changes or divergence.
+- Before handing work over to the other assistant, record its state: branch,
+  HEAD, uncommitted changes, validation results, and what remains.
+- Keep auxiliary local material in `.local/`. Never commit it and never store
+  secrets there.
+- Publish to `docs/` only material that has been approved and cleared for
+  public release; this repository is public.
+- `.local/archive/` is not an independent backup.
+- Do not clean or delete anything in `.local/` without separate approval.
+- General archiving and consolidation of old working copies are governed by
+  the RPA-WAM programme (this site is the WAM-PILOT-01 pilot). Do not create
+  parallel general archive registers here.
+
 ## Site Conventions
 
 - Preserve the existing Astro architecture: pages in `src/pages/`, shared

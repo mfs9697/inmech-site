@@ -26,6 +26,9 @@ Agreed in [IDS-DD-01](design-system/decisions/IDS-DD-01-semantic-colour.md): equ
 
 Assign the tone explicitly with `data-block-tone`. Express a status with text and a functional icon, not with colour alone.
 
+- `emphasis` gives one dominant accent within a visible composition; accents of equal weight must not compete. This is not a hard limit on the number of emphasis blocks on a whole long page.
+- A warning is not a fifth tone. The content of the block decides its tone, and the warning is expressed with text and a functional icon. Do not use `heritage` merely to mark a warning on non-historical content. The visual treatment of warnings is still to be trialled.
+
 Not yet implemented: `block-colors.css` still assigns tones to some older class names, and some pages alternate tones by position.
 
 ## Base card
@@ -73,7 +76,7 @@ Agreed in [IDS-DD-06](design-system/decisions/IDS-DD-06-interaction.md), not yet
 
 ## Shared base and content components
 
-Agreed in [IDS-DD-05](design-system/decisions/IDS-DD-05-components.md): content components (person, document, news, bibliography, external source and others) are separate components built on this shared base, not parameters of one universal card. They do not exist yet; see the [component library roadmap](design-system/component-library-roadmap.md). Grids adapt to available width and content, without one set of breakpoints for every component ([IDS-DD-04](design-system/decisions/IDS-DD-04-grids-spacing.md)).
+Agreed in [IDS-DD-05](design-system/decisions/IDS-DD-05-components.md): content components (person, document, news, bibliography, external source and others) are separate components built on this shared base, not parameters of one universal card. Some content components and local card implementations already exist, not all of them built on this base; an agreed IDS component library has not been formed yet (see the [component library roadmap](design-system/component-library-roadmap.md)). Grids adapt to available width and content, without one set of breakpoints for every component ([IDS-DD-04](design-system/decisions/IDS-DD-04-grids-spacing.md)).
 
 ## Navigation-card example
 

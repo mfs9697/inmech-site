@@ -10,8 +10,17 @@ const catalogs = [
 
 for (const [source, output, selector, label] of catalogs) {
   const css = readFileSync(source, 'utf8');
-  const rule = new RegExp(selector.replaceAll('.', '\\.') + '\\s*\\{[^}]*content-visibility:\\s*auto;[^}]*contain-intrinsic-size:\\s*auto\\s+\\d+px;', 'm');
+  const rule = new RegExp(selector.replaceAll('.', '\\.') + '\\s*\\{[^}]*content-visibility:\\s*auto;[^}]*contain-intrinsic-block-size:\\s*auto\\s+\\d+px;', 'm');
   if (!rule.test(css)) throw new Error('F10: missing offscreen rendering containment in ' + source);
+  // The contain-intrinsic-size shorthand also sets the intrinsic width, which widens the page
+  // (IDS-A-001). Reject it in every rule for the group, even next to the block-size longhand.
+  const styles = [...css.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/g)].map((m) => m[1]).join('\n').replace(/\/\*[\s\S]*?\*\//g, '');
+  const target = new RegExp(selector.replaceAll('.', '\\.') + '(?![\\w-])');
+  for (const [, prelude, body] of styles.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+    if (target.test(prelude) && /contain-intrinsic-size\s*:/i.test(body)) {
+      throw new Error('F10: forbidden contain-intrinsic-size for ' + selector + ' in ' + source);
+    }
+  }
   if (!existsSync(output)) throw new Error('F10: missing generated catalogue ' + output);
   const html = readFileSync(output, 'utf8');
   if (!html.includes('content-visibility:auto') && !html.includes('content-visibility: auto')) {

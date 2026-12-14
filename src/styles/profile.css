@@ -190,7 +190,7 @@
 
 .section-kicker {
   margin-bottom: 8px;
-  color: var(--gold);
+  color: var(--gold-text);
   font-weight: 900;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -311,6 +311,7 @@
 .publication-list li {
   padding-left: 6px;
   color: var(--text);
+  overflow-wrap: anywhere;
 }
 
 .publication-doi {

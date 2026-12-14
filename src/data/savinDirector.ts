@@ -2,40 +2,68 @@ export const savinAcademyProfileUrl = 'https://www.nas.gov.ua/employee/savin-gur
 
 export const savinSources = [
   {
-    uk: 'Я. Я. Рущицький. «Савін Гурій Миколайович» — Енциклопедія Сучасної України',
-    en: 'Ya. Ya. Rushchytskyi. “Hurii Mykolaiovych Savin” — Encyclopedia of Modern Ukraine',
+    icon: '📘',
+    uk: {
+      title: 'Енциклопедія Сучасної України',
+      description: 'Біографічна стаття Я. Я. Рущицького «Савін Гурій Миколайович»'
+    },
+    en: {
+      title: 'Encyclopedia of Modern Ukraine',
+      description: 'Ya. Ya. Rushchytskyi’s biographical article “Hurii Mykolaiovych Savin”'
+    },
     href: 'https://esu.com.ua/article-886595'
   },
   {
-    uk: 'Архівна виставка до 110-річчя від дня народження Савіна — НБУВ',
-    en: 'Archival exhibition marking the 110th anniversary of Savin’s birth — Vernadsky National Library of Ukraine',
+    icon: '📁',
+    uk: {
+      title: 'Архівна виставка НБУВ',
+      description: 'Документи та історичні фотографії до 110-річчя від дня народження Савіна'
+    },
+    en: {
+      title: 'Vernadsky National Library archival exhibition',
+      description: 'Documents and historical photographs marking the 110th anniversary of Savin’s birth'
+    },
     href: 'https://www.nbuv.gov.ua/node/3346'
   },
   {
-    uk: 'Персональна сторінка академіка — НАН України',
-    en: 'Academician’s profile — National Academy of Sciences of Ukraine',
+    icon: '🎓',
+    uk: {
+      title: 'НАН України',
+      description: 'Офіційна персональна сторінка академіка'
+    },
+    en: {
+      title: 'National Academy of Sciences of Ukraine',
+      description: 'The academician’s official profile'
+    },
     href: savinAcademyProfileUrl
   },
   {
-    uk: 'Історія Інституту механіки — Енциклопедія Сучасної України',
-    en: 'History of the Institute of Mechanics — Encyclopedia of Modern Ukraine',
+    icon: '📚',
+    uk: {
+      title: 'Історія Інституту механіки',
+      description: 'Стаття в Енциклопедії Сучасної України'
+    },
+    en: {
+      title: 'History of the Institute of Mechanics',
+      description: 'Article in the Encyclopedia of Modern Ukraine'
+    },
     href: 'https://esu.com.ua/article-66754'
   }
 ];
 
 export const savinTimeline = [
-  { year: '1907', uk: 'Народився 1 лютого.', en: 'Born on February 1.' },
-  { year: '1932', uk: 'Закінчив Дніпропетровський фізико-хіміко-математичний інститут.', en: 'Graduated from the Dnipropetrovsk Institute of Physics, Chemistry, and Mathematics.' },
-  { year: '1935', uk: 'Захистив кандидатську дисертацію.', en: 'Defended his Candidate of Sciences dissertation.' },
-  { year: '1940', uk: 'Захистив докторську дисертацію.', en: 'Defended his Doctor of Sciences dissertation.' },
-  { year: '1945', uk: 'Обраний членом-кореспондентом АН УРСР.', en: 'Elected a corresponding member of the Academy of Sciences of the Ukrainian SSR.' },
-  { year: '1948', uk: 'Обраний академіком АН УРСР.', en: 'Elected a full member of the Academy of Sciences of the Ukrainian SSR.' },
-  { year: '1948–1951', uk: 'Ректор Львівського університету.', en: 'Rector of Lviv University.' },
-  { year: '1952–1957', uk: 'Віце-президент АН УРСР.', en: 'Vice President of the Academy of Sciences of the Ukrainian SSR.' },
-  { year: '1955', uk: 'Заснував журнал «Прикладна механіка».', en: 'Founded the journal Prykladna Mekhanika.' },
-  { year: '1958–1959', uk: 'Директор Інституту.', en: 'Director of the Institute.' },
-  { year: '1973', uk: 'Удостоєний премії імені О. М. Динника.', en: 'Received the O. M. Dynnyk Prize.' },
-  { year: '1975', uk: 'Помер 28 жовтня в Києві.', en: 'Died on October 28 in Kyiv.' }
+  { year: '1907', uk: 'Народився 1 лютого', en: 'Born on February 1' },
+  { year: '1932', uk: 'Закінчив Дніпропетровський фізико-хіміко-математичний інститут', en: 'Graduated from the Dnipropetrovsk Institute of Physics, Chemistry, and Mathematics' },
+  { year: '1935', uk: 'Захистив кандидатську дисертацію', en: 'Defended his Candidate of Sciences dissertation' },
+  { year: '1940', uk: 'Захистив докторську дисертацію', en: 'Defended his Doctor of Sciences dissertation' },
+  { year: '1945', uk: 'Обраний членом-кореспондентом АН УРСР', en: 'Elected a corresponding member of the Academy of Sciences of the Ukrainian SSR' },
+  { year: '1948', uk: 'Обраний академіком АН УРСР', en: 'Elected a full member of the Academy of Sciences of the Ukrainian SSR' },
+  { year: '1948–1951', uk: 'Ректор Львівського університету', en: 'Rector of Lviv University' },
+  { year: '1952–1957', uk: 'Віце-президент АН УРСР', en: 'Vice President of the Academy of Sciences of the Ukrainian SSR' },
+  { year: '1955', uk: 'Заснував журнал «Прикладна механіка»', en: 'Founded the journal Prykladna Mekhanika' },
+  { year: '1958–1959', uk: 'Директор Інституту', en: 'Director of the Institute' },
+  { year: '1973', uk: 'Удостоєний премії імені О. М. Динника', en: 'Received the O. M. Dynnyk Prize' },
+  { year: '1975', uk: 'Помер 28 жовтня в Києві', en: 'Died on October 28 in Kyiv' }
 ];
 
 export const savinWorks = [

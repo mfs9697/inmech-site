@@ -72,7 +72,7 @@ const prefix = lang === 'en' ? `${base}/en` : base;
           {savinWorks.map((work) => (
             <li>
               {'author' in work && <span lang={work.lang}>{work.author}. </span>}
-              <cite lang={work.lang}>{work.title}</cite> ({work.year}).
+              <cite lang={work.lang}>{work.title}</cite> ({work.year})
             </li>
           ))}
         </ul>
@@ -98,7 +98,7 @@ const prefix = lang === 'en' ? `${base}/en` : base;
         <li>
           <h3><a href={`https://doi.org/${reference.doi}`}>{reference.title}</a></h3>
           <p>{reference.authors}</p>
-          <p><cite>{reference.publication}</cite>, {reference.details}.</p>
+          <p><cite>{reference.publication}</cite>, {reference.details}</p>
           <p class="savin-doi">DOI {reference.doi}</p>
         </li>
       ))}

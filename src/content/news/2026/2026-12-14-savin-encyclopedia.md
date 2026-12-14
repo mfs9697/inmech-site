@@ -10,7 +10,12 @@ tags: ["публікації", "історія інституту", "Гурій 
 tagsEn: ["publications", "Institute history", "Hurii Savin"]
 year: 2026
 featured: false
+image: "/images/news/2026/savin-encyclopedia.webp"
+imageAlt: "Художній портрет Гурія Савіна на тлі умовної схеми концентрації напружень біля круглого отвору"
+imageAltEn: "Artistic portrait of Hurii Savin with a conceptual illustration of stress concentration around a circular hole"
 ---
+
+*Ілюстрація: Інститут механіки (ШІ).*
 
 5 грудня 2026 року Springer опублікував онлайн статтю *Savin, Guri Nikolaevich* в *Encyclopedia of Continuum Mechanics*. Її підготували Гольм Альтенбах з Університету імені Отто фон Ґеріке в Магдебурзі (Німеччина) та Вячеслав Богданов і Олександр Григоренко з Інституту механіки ім. С. П. Тимошенка НАН України (Україна).
 
@@ -22,6 +27,8 @@ featured: false
 - [Персональна сторінка Гурія Савіна](/history/directors/savin/)
 
 <!-- en:start -->
+
+*Illustration: Institute of Mechanics (AI-generated).*
 
 On December 5, 2026, Springer published *Savin, Guri Nikolaevich* online in the *Encyclopedia of Continuum Mechanics*. The entry was written by Holm Altenbach of Otto von Guericke University Magdeburg, Germany, and Viacheslav Bogdanov and Alexander Grigorenko of the S. P. Timoshenko Institute of Mechanics of the National Academy of Sciences of Ukraine.
 

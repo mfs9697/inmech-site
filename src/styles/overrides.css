@@ -126,7 +126,7 @@
 }
 
 .timeline-year {
-  color: var(--gold);
+  color: var(--gold-text);
   font-weight: 950;
   font-size: 1.1rem;
 }
@@ -189,7 +189,7 @@
 
 .statute-card.current .statute-year {
   background: rgba(184, 135, 47, 0.18);
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 .statute-card-body h2 {
@@ -208,7 +208,7 @@
   padding: 5px 10px;
   border-radius: 999px;
   background: rgba(184, 135, 47, 0.15);
-  color: var(--gold) !important;
+  color: var(--gold-text) !important;
   font-weight: 850;
   font-size: 0.82rem;
 }

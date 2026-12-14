@@ -108,7 +108,7 @@
   padding: 5px 10px;
   border-radius: 999px;
   background: rgba(184, 135, 47, 0.16);
-  color: var(--gold);
+  color: var(--gold-text);
   font-weight: 850;
   font-size: 0.84rem;
 }

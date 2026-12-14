@@ -10,7 +10,7 @@ const catalogs = [
 
 for (const [source, output, selector, label] of catalogs) {
   const css = readFileSync(source, 'utf8');
-  const rule = new RegExp(selector.replaceAll('.', '\\.') + '\\s*\\{[^}]*content-visibility:\\s*auto;[^}]*contain-intrinsic-size:\\s*auto\\s+\\d+px;', 'm');
+  const rule = new RegExp(selector.replaceAll('.', '\\.') + '\\s*\\{[^}]*content-visibility:\\s*auto;[^}]*contain-intrinsic-block-size:\\s*auto\\s+\\d+px;', 'm');
   if (!rule.test(css)) throw new Error('F10: missing offscreen rendering containment in ' + source);
   if (!existsSync(output)) throw new Error('F10: missing generated catalogue ' + output);
   const html = readFileSync(output, 'utf8');

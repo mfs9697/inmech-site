@@ -48,7 +48,7 @@ IDS доповнює чинні документи та не замінює їх
 | Компоненти | [`src/components/`](../src/components/) | Повторно використовувані та сторінкові компоненти |
 | Дані й контент | [`src/data/`](../src/data/), [`src/content/`](../src/content/) | Двомовні дані та колекції |
 
-Базові токени (IMPLEMENTED, `global.css`): `--bg`, `--surface`, `--surface-soft`, `--text`, `--muted`, `--line`, `--accent`, `--accent-dark`, `--accent-soft`, `--gold`, `--shadow`, `--radius` (18px), `--max` (1180px). Шрифт — системний стек без зовнішніх веб-шрифтів.
+Базові токени (IMPLEMENTED, `global.css`): `--bg`, `--surface`, `--surface-soft`, `--text`, `--muted`, `--line`, `--accent`, `--accent-dark`, `--accent-soft`, `--gold`, `--gold-text`, `--shadow`, `--radius` (18px), `--max` (1180px). Шрифт — системний стек без зовнішніх веб-шрифтів. `--gold` — декоративний (лінії, тло, маркери); для золотистого тексту — темніший `--gold-text` (DS-WP2A).
 
 ## 4. Принципи
 

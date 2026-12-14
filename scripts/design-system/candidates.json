@@ -1,0 +1,18 @@
+{
+  "status": "PROPOSED for local testing only. None of these values is approved or used by the site.",
+  "source": "docs/design-system/foundation/token-register.md and IDS-DD-02..06",
+  "spaceScalePx": [4, 8, 12, 16, 24, 32, 48, 64],
+  "smallRadiusPx": [8, 12],
+  "densityPx": { "compact": 16, "balanced": 24, "spacious": 32 },
+  "gridMinTrackPx": [260, 280, 320],
+  "panelPaddingPx": [24, 32],
+  "measureCh": { "narrow": 65, "text": 72, "wide": 83 },
+  "typography": {
+    "bodyLineHeight": [1.6, 1.7],
+    "h1SizePx": [32, 64],
+    "h2SizePx": [24, 36],
+    "h2LineHeight": 1.2,
+    "leadSizePx": [18, 20]
+  },
+  "motion": { "transitionMs": [150, 220], "cardLiftPx": [2, 3] }
+}

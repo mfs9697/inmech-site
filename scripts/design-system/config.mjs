@@ -64,7 +64,7 @@ export const COMPUTED = [
   'display', 'position', 'z-index', 'visibility', 'opacity', 'overflow-x', 'overflow-y',
   'grid-template-columns', 'flex-direction', 'max-width', 'min-height', 'object-fit', 'list-style-type', 'cursor', 'fill',
   'outline-style', 'outline-width', 'outline-color', 'outline-offset',
-  'transform', 'transition-duration', 'transition-property', 'scroll-behavior', 'content-visibility'
+  'transform', 'transition-duration', 'transition-property', 'scroll-behavior', 'content-visibility', 'backdrop-filter'
 ];
 
 export const STATE_PROPS = [

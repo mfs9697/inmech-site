@@ -182,6 +182,7 @@ export function processPage(raw, { route, width, origin, assets, sheetStore, nat
 }
 
 async function screenshot(tab, dir, stem) {
+  const flattened = await tab.evaluate(call(probe.flattenCompositedLayers));
   const { cssContentSize } = await tab.send('Page.getLayoutMetrics');
   const width = Math.ceil(await tab.evaluate('document.documentElement.clientWidth'));
   const height = Math.ceil(cssContentSize.height);
@@ -198,7 +199,7 @@ async function screenshot(tab, dir, stem) {
     fs.writeFileSync(path.join(dir, file), buffer);
     files.push({ file, sha256: sha256(buffer) });
   }
-  return { width, height, files };
+  return { width, height, flattened, files };
 }
 
 async function pressTab(tab) {
@@ -280,6 +281,9 @@ async function interact(tab, route, width, { reference, assets, origin }) {
   await tab.open(route, width);
   const focus = await traverse(tab, config.FOCUS_LIMIT, plain.map((s) => s.match), assets, origin);
   const result = { route, width, focus, scenarios: [] };
+  // The traversal can end with focus still on the first element, so hover is
+  // measured on a freshly loaded page.
+  await tab.open(route, width);
   result.hover = await hoverStates(tab, assets, origin);
   result.motion = { noPreference: { ...await tab.evaluate(call(probe.motionSummary)) } };
 

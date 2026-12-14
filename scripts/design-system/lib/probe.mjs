@@ -41,6 +41,35 @@ export async function stabilize() {
   return problems;
 }
 
+/**
+ * For screenshots only, after all measurements. Chrome rasterises a sticky or
+ * backdrop-filtered layer at a randomly rounded subpixel offset, so identical
+ * pages differ by one pixel row. At scroll position 0 such an element looks the
+ * same in normal flow. Both properties are still compared as computed styles.
+ */
+export async function flattenCompositedLayers() {
+  const affected = [];
+  for (const element of document.querySelectorAll('body *')) {
+    const style = getComputedStyle(element);
+    const sticky = style.position === 'sticky';
+    const filtered = style.backdropFilter !== 'none';
+    if (!sticky && !filtered) continue;
+    if (sticky) {
+      // Offsets mean "stick here" for sticky and "move by" for relative.
+      element.style.setProperty('position', 'relative', 'important');
+      for (const side of ['top', 'right', 'bottom', 'left']) element.style.setProperty(side, 'auto', 'important');
+    }
+    if (filtered) element.style.setProperty('backdrop-filter', 'none', 'important');
+    const classes = [...element.classList].filter((name) => !name.startsWith('astro-'));
+    affected.push(`${element.tagName.toLowerCase()}${classes.map((name) => `.${name}`).join('')}`);
+  }
+  await new Promise((resolve) => {
+    const timer = setTimeout(resolve, 200);
+    requestAnimationFrame(() => requestAnimationFrame(() => { clearTimeout(timer); resolve(); }));
+  });
+  return affected;
+}
+
 /** Horizontal overflow as the browser renders the page right now. */
 export function overflow() {
   const width = document.documentElement.clientWidth;

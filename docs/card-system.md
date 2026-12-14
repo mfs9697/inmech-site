@@ -11,6 +11,26 @@ Card structure and card meaning are independent:
 
 A card must not receive a different colour merely because of its position, odd/even order or department number. Global cards do not use decorative colour strips at their upper or lower edges; colour is provided only by the semantic tone.
 
+This document describes the card system as implemented. The agreed direction of [INMECH Design System v0.2](design-system.md) is noted where the current code does not yet follow it; such notes do not describe existing behaviour.
+
+## Choosing a tone
+
+Agreed in [IDS-DD-01](design-system/decisions/IDS-DD-01-semantic-colour.md): equivalent content gets equivalent styling.
+
+| Tone | Use for |
+| --- | --- |
+| `neutral` | the default: equivalent cards, documents, instructions, ordinary content |
+| `information` | explanation, context, orientation |
+| `heritage` | historical and scientific heritage, historical persons, archives |
+| `emphasis` | a priority action or message; not automatically the largest or newest block |
+
+Assign the tone explicitly with `data-block-tone`. Express a status with text and a functional icon, not with colour alone.
+
+- `emphasis` gives one dominant accent within a visible composition; accents of equal weight must not compete. This is not a hard limit on the number of emphasis blocks on a whole long page.
+- A warning is not a fifth tone. The content of the block decides its tone, and the warning is expressed with text and a functional icon. Do not use `heritage` merely to mark a warning on non-historical content. The visual treatment of warnings is still to be trialled.
+
+Not yet implemented: `block-colors.css` still assigns tones to some older class names, and some pages alternate tones by position.
+
 ## Base card
 
 ```astro
@@ -48,6 +68,16 @@ The grid uses three columns on large screens, two on medium screens and one on s
 - `site-card__text` — main descriptive text;
 - `site-card__action` — bottom-aligned action text.
 
+## Interaction
+
+Currently `site-card--interactive` moves the card up by 6px over 0.22s on hover and keyboard focus and has no `prefers-reduced-motion` rule.
+
+Agreed in [IDS-DD-06](design-system/decisions/IDS-DD-06-interaction.md), not yet implemented: a restrained hover state, a clear keyboard focus, an optional lift of at most 2–3px (a value to be trialled), and no optional movement when reduced motion is requested. A clickable card must not contain interactive elements with conflicting behaviour.
+
+## Shared base and content components
+
+Agreed in [IDS-DD-05](design-system/decisions/IDS-DD-05-components.md): content components (person, document, news, bibliography, external source and others) are separate components built on this shared base, not parameters of one universal card. Some content components and local card implementations already exist, not all of them built on this base; an agreed IDS component library has not been formed yet (see the [component library roadmap](design-system/component-library-roadmap.md)). Grids adapt to available width and content, without one set of breakpoints for every component ([IDS-DD-04](design-system/decisions/IDS-DD-04-grids-spacing.md)).
+
 ## Navigation-card example
 
 ```astro
@@ -63,6 +93,8 @@ The grid uses three columns on large screens, two on medium screens and one on s
   <span class="site-card__action">Перейти до розділу →</span>
 </a>
 ```
+
+The example shows current practice. For functional marks such as the arrow, IDS-DD-06 prefers outline SVG icons; the decorative emoji stays acceptable when hidden with `aria-hidden`.
 
 ## Featured does not mean gold
 

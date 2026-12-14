@@ -4,7 +4,7 @@
 
 Кількісні показники тут описують архітектуру. Кількість локальних стилів, брейкпоінтів чи HEX-кольорів сама по собі не є невідповідністю.
 
-Позначення зв'язку з IDS: номер пункту [design-system.md](../../../design-system.md). «Маршрути» — кількість зі 539 перевірених зібраних сторінок, де клас є в DOM.
+Позначення зв'язку з IDS: номер пункту [design-system.md](../../../design-system.md). «Сторінки» — кількість із 537 унікальних зібраних сторінок, де клас є в DOM (два маршрути-перенаправлення не враховано, див. [route-coverage.md](route-coverage.md)).
 
 ## 1. Обсяг
 
@@ -46,11 +46,11 @@
 
 ## 4. Спільні CSS-класи (CLS)
 
-| ID | Клас | Місце | Призначення | Маршрути | IDS |
+| ID | Клас | Місце | Призначення | Сторінки | IDS |
 | --- | --- | --- | --- | --- | --- |
-| CLS-01 | `.container` | `global.css` | обмеження `--max` | 539 | §4.4 |
-| CLS-02 | `.eyebrow`, `.lead` | `global.css` | надзаголовок і вступ | 521, 339 | §4.3 |
-| CLS-03 | `.panel` | `global.css` | базова поверхня | 239 | §3 |
+| CLS-01 | `.container` | `global.css` | обмеження `--max` | 537 | §4.4 |
+| CLS-02 | `.eyebrow`, `.lead` | `global.css` | надзаголовок і вступ | 519, 337 | §4.3 |
+| CLS-03 | `.panel` | `global.css` | базова поверхня | 237 | §3 |
 | CLS-04 | `.page-hero`, `.section`, `.section-header`, `.section-title`, `.section-text` | `global.css` | вступ і заголовки секцій | — | §4.4 |
 | CLS-05 | `.site-card`, `.site-card-grid` | `cards.css` | структурна система карток | 54, 2 | §4.6 |
 | CLS-06 | `.button` (`.primary`, `.secondary`) | `global.css` | кнопки-посилання | 51 | — |
@@ -59,7 +59,7 @@
 | CLS-09 | `.department-card`, `.department-grid` | `global.css` | відділи | 4 | §5 |
 | CLS-10 | `.info-panel`, `.content-figure`, `.content-body` | `global.css` | інформаційні блоки та ілюстрації | 6, 2 | §4.11 |
 | CLS-11 | `.history-grid`, `.statute-*`, `.management-*`, `.council-*`, `.value-card`, `.strategy-*`, `.cooperation-*`, `.resource-*`, `.tender-*` | `overrides.css` | тематичні блоки | локальні | §4.6 |
-| CLS-12 | `.skip-link`, `.site-header`, `.primary-nav`, `.site-footer` | `global.css`, `navigation.css`, `dropdown-navigation.css` | оболонка | 539 | §4.12 |
+| CLS-12 | `.skip-link`, `.site-header`, `.primary-nav`, `.site-footer` | `global.css`, `navigation.css`, `dropdown-navigation.css` | оболонка | 537 | §4.12 |
 
 ### 4.1. Спільні класи, не знайдені в DOM жодного маршруту
 

@@ -46,7 +46,8 @@ IDS доповнює чинні документи та не замінює їх
 | [Підтримка змісту сайту](content-maintenance.md) | Додавання й актуалізацію матеріалів |
 | [AI-assisted publication](workflows/AI-assisted-publication-workflow.md) | Порядок підготовки та погодження матеріалів, зокрема Design-Aware Content Creation |
 | [Записи рішень](design-system/decisions/README.md) | Контекст, зміст і стан реалізації IDS-DD-01–07; матрицю простежуваності |
-| [Програма бібліотеки компонентів](design-system/component-library-roadmap.md) | План DS-WP3 (не розпочато) |
+| [Програма бібліотеки компонентів](design-system/component-library-roadmap.md) | План DS-WP3 |
+| [Foundation Architecture](design-system/foundation/README.md) | Пропозиція архітектури токенів і базових компонентів (DS-WP3-A0) |
 | [Аудит DS-WP2](design-system/audit/2026-12-14/README.md) і [виправлення DS-WP2A](design-system/corrections/2026-12-14/README.md) | Історичні звіти; заднім числом не змінюються |
 
 Якщо IDS суперечить чинному документу, діє чинний документ, а суперечність фіксується в розділі 7 і вирішується окремим PR.
@@ -317,7 +318,7 @@ IDS доповнює чинні документи та не замінює їх
 - Переважно використовувати спільні компоненти для UA та EN.
 - Кожен майбутній спільний компонент має паспорт.
 
-Бібліотеку ще не створено; план — [component-library-roadmap.md](design-system/component-library-roadmap.md).
+Бібліотеку ще не створено; план — [component-library-roadmap.md](design-system/component-library-roadmap.md). Архітектуру фундаментального рівня запропоновано в [DS-WP3-A0](design-system/foundation/README.md) (PROPOSED).
 
 ## 5. Типологія сторінок і композиційні режими
 
@@ -456,7 +457,7 @@ IDS доповнює чинні документи та не замінює їх
 
 ## 10. Дорожня карта
 
-Склад етапів DS-WP1–DS-WP6 погоджено у v0.1; DS-WP0, DS-WP2A і DS-WP2B відображають фактично виконані та поточну роботи. Кожен наступний етап потребує окремого завдання.
+Склад етапів DS-WP1–DS-WP6 погоджено у v0.1; DS-WP0, DS-WP2A і DS-WP2B відображають фактично виконані роботи. Групу A етапу DS-WP3 за погодженням власника поділено на A0–A2. Кожен наступний етап потребує окремого завдання.
 
 | Етап | Назва | Очікуваний результат | Стан на 14 грудня 2026 року | Підтвердження |
 | --- | --- | --- | --- | --- |
@@ -464,8 +465,8 @@ IDS доповнює чинні документи та не замінює їх
 | DS-WP1 | Design Principles | Редакція принципів v0.1 | Завершено | PR [№251](https://github.com/mfs9697/inmech-site/pull/251) |
 | DS-WP2 | Design Audit | Окремий аудит компонентів, стилів, сторінок і невідповідностей | Завершено | PR [№252](https://github.com/mfs9697/inmech-site/pull/252), [звіт](design-system/audit/2026-12-14/README.md) |
 | DS-WP2A | Critical Corrections | Виправлення чотирьох знахідок P1 | Завершено | PR [№253](https://github.com/mfs9697/inmech-site/pull/253), [звіт](design-system/corrections/2026-12-14/README.md) |
-| DS-WP2B | Consolidation of Design Decisions | Записи IDS-DD-01–07 та IDS v0.2 | Триває: чекає незалежної перевірки та злиття PR | Ця редакція |
-| DS-WP3 | Component Library | Бібліотека повторно використовуваних компонентів | Не розпочато | [Програма](design-system/component-library-roadmap.md) |
+| DS-WP2B | Consolidation of Design Decisions | Записи IDS-DD-01–07 та IDS v0.2 | Завершено | PR [№255](https://github.com/mfs9697/inmech-site/pull/255), merge [`531cb58`](https://github.com/mfs9697/inmech-site/commit/531cb58f9f2b35a9efbac0eef75496f54709d1c5) |
+| DS-WP3 | Component Library | Бібліотека повторно використовуваних компонентів | Триває етап A0 (архітектура): чекає незалежної перевірки та злиття PR; A1 і A2 не розпочато | [Програма](design-system/component-library-roadmap.md), [Foundation](design-system/foundation/README.md) |
 | DS-WP4 | Design Gallery | Візуальний каталог еталонних компонентів і композицій | Не розпочато | — |
 | DS-WP5 | Progressive Unification | Поетапна уніфікація сторінок | Не розпочато | — |
 | DS-WP6 | Quality Assurance | Перевірка якості та відповідності | Не розпочато | — |

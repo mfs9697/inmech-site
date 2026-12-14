@@ -9,3 +9,7 @@ src/data/ncutam-gallery.generated.json
 
 # Signed cooperation agreements are retained outside the public repository.
 public/documents/scientific-cooperation/*.pdf
+
+# Local assistant working material and per-user settings.
+/.local/
+/.claude/settings.local.json

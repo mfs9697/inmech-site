@@ -1,0 +1,12 @@
+---
+import BaseLayoutEn from '../../../../layouts/BaseLayoutEn.astro';
+import SavinDirectorProfile from '../../../../components/history/SavinDirectorProfile.astro';
+import { savinProfile } from '../../../../data/savinDirector';
+import { siteEn } from '../../../../data/site-en';
+
+const { title, description } = savinProfile.en;
+---
+
+<BaseLayoutEn title={`${title} | ${siteEn.shortName}`} description={description} activePage="about">
+  <SavinDirectorProfile lang="en" />
+</BaseLayoutEn>

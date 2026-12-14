@@ -1,0 +1,262 @@
+---
+import {
+  savinAcademyProfileUrl,
+  savinProfile,
+  savinReferences,
+  savinSources,
+  savinTimeline,
+  savinWorks
+} from '../../data/savinDirector';
+
+interface Props {
+  lang: 'uk' | 'en';
+}
+
+const { lang } = Astro.props;
+const copy = savinProfile[lang];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const prefix = lang === 'en' ? `${base}/en` : base;
+---
+
+<div class="container savin-profile">
+  <nav class="savin-breadcrumb" aria-label={copy.breadcrumb}>
+    <a href={`${prefix}/history/#directors`}>{copy.directors}</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{copy.shortName}</span>
+  </nav>
+
+  <header class="panel savin-intro" data-block-tone="heritage">
+    <div>
+      <p class="eyebrow"><time datetime="1907-02-01">{copy.born}</time> — <time datetime="1975-10-28">{copy.died}</time></p>
+      <h1>{copy.title}</h1>
+      <p class="savin-role">{copy.role}</p>
+      <p class="lead">{copy.lead}</p>
+    </div>
+    <figure class="savin-portrait">
+      <img
+        src={`${base}/assets/img/history/directors/savin.jpg`}
+        width="353"
+        height="471"
+        alt={lang === 'uk' ? 'Портрет Гурія Миколайовича Савіна' : 'Portrait of Hurii Mykolaiovych Savin'}
+      />
+      <figcaption>
+        {lang === 'uk' ? 'Джерело фотографії' : 'Photo source'} —{' '}
+        <a href={savinAcademyProfileUrl}>{lang === 'uk' ? 'НАН України' : 'National Academy of Sciences of Ukraine'}</a>.
+      </figcaption>
+    </figure>
+  </header>
+
+  <section class="panel savin-section">
+    <h2>{copy.biographyTitle}</h2>
+    <p>{copy.biography}</p>
+    <ol class="savin-timeline" role="list">
+      {savinTimeline.map((event) => (
+        <li>
+          <strong>{event.year}</strong>
+          <span>{event[lang]}</span>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="panel savin-section">
+    <h2>{copy.researchTitle}</h2>
+    {copy.research.map((paragraph) => <p>{paragraph}</p>)}
+  </section>
+
+  <section class="panel savin-section">
+    <h2>{copy.worksTitle}</h2>
+    <ul class="savin-works">
+      {savinWorks.map((work) => (
+        <li>
+          {'author' in work && <span lang={work.lang}>{work.author}. </span>}
+          <cite lang={work.lang}>{work.title}</cite> ({work.year}).
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="panel savin-section" data-block-tone="heritage">
+    <h2>{copy.institutionalTitle}</h2>
+    <p>{copy.institutional}</p>
+    <p>
+      {copy.journalBefore}{' '}
+      <a href={`${prefix}/journal/#about`}>{lang === 'uk' ? `«${copy.journalTitle}»` : copy.journalTitle}</a>{' '}
+      {copy.journalAfter}
+    </p>
+  </section>
+
+  <section class="panel savin-section">
+    <h2>{copy.legacyTitle}</h2>
+    <p>{copy.legacy}</p>
+    <ul class="savin-references" role="list" lang="en">
+      {savinReferences.map((reference) => (
+        <li>
+          <h3><a href={`https://doi.org/${reference.doi}`}>{reference.title}</a></h3>
+          <p>{reference.authors}</p>
+          <p><cite>{reference.publication}</cite>, {reference.details}.</p>
+          <p class="savin-doi">DOI {reference.doi}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="panel savin-section">
+    <h2>{copy.sourcesTitle}</h2>
+    <ul class="savin-works">
+      {savinSources.map((source) => <li><a href={source.href}>{source[lang]}</a></li>)}
+    </ul>
+  </section>
+</div>
+
+<style>
+  .savin-profile {
+    width: min(calc(100% - 32px), 1060px);
+    padding: 28px 0 64px;
+  }
+
+  .savin-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+    font-size: 0.9rem;
+  }
+
+  .savin-intro,
+  .savin-section {
+    padding: clamp(22px, 5vw, 48px);
+  }
+
+  .savin-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(160px, 24%, 224px);
+    align-items: center;
+    gap: clamp(20px, 4vw, 44px);
+  }
+
+  .savin-portrait {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+
+  .savin-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
+
+  .savin-portrait figcaption {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  .savin-intro h1 {
+    margin: 0 0 18px;
+    font-size: clamp(2.125rem, 5.5vw, 4rem);
+    line-height: 1.06;
+    letter-spacing: -0.035em;
+  }
+
+  .savin-role {
+    color: var(--accent-dark);
+    font-size: 1.125rem;
+    font-weight: 750;
+  }
+
+  .savin-intro .lead {
+    margin-bottom: 0;
+  }
+
+  .savin-section {
+    margin-top: 20px;
+  }
+
+  .savin-section h2 {
+    margin: 0 0 16px;
+    font-size: clamp(1.5rem, 4vw, 2.4rem);
+  }
+
+  .savin-section p {
+    max-width: 76ch;
+    line-height: 1.65;
+  }
+
+  .savin-profile a {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  .savin-timeline,
+  .savin-references {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .savin-timeline li,
+  .savin-references li {
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface-soft);
+  }
+
+  .savin-timeline li {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .savin-timeline strong {
+    color: var(--accent-dark);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .savin-works {
+    margin: 0;
+    padding-inline-start: 1.25em;
+  }
+
+  .savin-works li + li {
+    margin-top: 8px;
+  }
+
+  .savin-references h3 {
+    font-size: 1.1rem;
+    margin: 0 0 8px;
+  }
+
+  .savin-references p {
+    margin: 0;
+  }
+
+  .savin-doi {
+    color: var(--muted);
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+  }
+
+  @media (max-width: 720px) {
+    .savin-intro {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .savin-portrait {
+      justify-self: center;
+      max-width: 176px;
+    }
+
+    .savin-timeline,
+    .savin-references {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

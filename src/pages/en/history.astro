@@ -41,7 +41,12 @@ const directors = [
   { name: 'S.V. Serensen', period: '1932–1940', photo: '/assets/img/history/directors/serensen.jpg' },
   { name: 'M.V. Kornoukhov', period: '1940–1944', photo: '/assets/img/history/directors/kornoukhov.jpg' },
   { name: 'F.P. Bieliankin', period: '1944–1958', photo: '/assets/img/history/directors/beliankin.jpg' },
-  { name: 'H.M. Savin', period: '1958–1959', photo: '/assets/img/history/directors/savin.jpg' },
+  {
+    name: 'H.M. Savin',
+    period: '1958–1959',
+    photo: '/assets/img/history/directors/savin.jpg',
+    url: '/en/history/directors/savin/'
+  },
   { name: 'A.D. Kovalenko', period: '1959–1965', photo: '/assets/img/history/directors/kovalenko.jpg' },
   { name: 'V.O. Kononenko', period: '1965–1975', photo: '/assets/img/history/directors/kononenko.jpg' },
   {
@@ -527,7 +532,7 @@ const externalSources = [
       </div>
     </section>
 
-    <section class="section history-content-section history-directors-section">
+    <section class="section history-content-section history-directors-section" id="directors">
       <div class="container">
         <div class="section-header history-directors-header panel">
           <div>
@@ -548,7 +553,8 @@ const externalSources = [
                 'panel',
                 'history-director-card',
                 director.featured && 'is-featured',
-                director.current && 'is-current'
+                director.current && 'is-current',
+                director.url && 'is-linked'
               ]}
             >
               <img
@@ -563,6 +569,11 @@ const externalSources = [
                 <span class="director-period">{director.period}</span>
                 {director.note && <small>{director.note}</small>}
                 {director.current && <small class="director-status">Current director</small>}
+                {director.url && (
+                  <a class="history-director-profile-link" href={withBase(director.url)} aria-label={`Read more about ${director.name}`}>
+                    Read more →
+                  </a>
+                )}
               </figcaption>
             </figure>
           ))}
@@ -1225,6 +1236,28 @@ const externalSources = [
   .history-director-card.is-current {
     border-color: rgba(29, 79, 145, 0.38);
     box-shadow: 0 10px 22px rgba(15, 31, 52, 0.09);
+  }
+
+  .history-director-card.is-linked {
+    position: relative;
+  }
+
+  .history-director-profile-link {
+    color: var(--accent-dark);
+    font-size: 0.78rem;
+    font-weight: 850;
+  }
+
+  .history-director-profile-link::after {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius);
+    content: '';
+  }
+
+  .history-director-profile-link:focus-visible::after {
+    outline: 2px solid var(--accent-dark);
+    outline-offset: 2px;
   }
 
   .history-director-card img {

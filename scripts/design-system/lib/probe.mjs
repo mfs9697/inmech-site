@@ -63,6 +63,14 @@ export async function flattenCompositedLayers() {
     const classes = [...element.classList].filter((name) => !name.startsWith('astro-'));
     affected.push(`${element.tagName.toLowerCase()}${classes.map((name) => `.${name}`).join('')}`);
   }
+  // Repaint from scratch: raster left over from the previous layer tree keeps
+  // its old rounding.
+  const root = document.documentElement;
+  const display = root.style.display;
+  root.style.display = 'none';
+  void root.offsetHeight;
+  root.style.display = display;
+  window.scrollTo({ top: 0, behavior: 'instant' });
   await new Promise((resolve) => {
     const timer = setTimeout(resolve, 200);
     requestAnimationFrame(() => requestAnimationFrame(() => { clearTimeout(timer); resolve(); }));

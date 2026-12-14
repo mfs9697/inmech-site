@@ -4,11 +4,17 @@ import path from 'node:path';
 import * as config from '../config.mjs';
 import { launchChrome } from './cdp.mjs';
 import { flattenBackground, parseColor, ratio, requiredRatio, worstRatio } from './contrast.mjs';
-import { sha256, writeJson, writeJsonGz } from './fsutil.mjs';
+import { labRoot, sha256, writeJson, writeJsonGz } from './fsutil.mjs';
 import { normalizeCssText, normalizeScopeIds, normalizeStyleValue, normalizeUrl, shortHash } from './normalize.mjs';
 import * as probe from './probe.mjs';
 import { validate } from './schema.mjs';
 import { makeSite, serve } from './site.mjs';
+
+const MEASURING_CODE = ['config.mjs', 'lib/capture.mjs', 'lib/cdp.mjs', 'lib/contrast.mjs', 'lib/normalize.mjs', 'lib/probe.mjs', 'lib/site.mjs'];
+/** Line endings are ignored so that the same checkout gives the same hash on any system. */
+export const labCodeHash = () => shortHash(MEASURING_CODE
+  .map((file) => fs.readFileSync(path.join(labRoot, file), 'utf8').replace(/\r\n/g, '\n'))
+  .join('\0'));
 
 const call = (fn, arg) => `(${fn})(${arg === undefined ? '' : JSON.stringify(arg)})`;
 const URL_ATTRIBUTES = new Set(['href', 'src', ':current', 'poster', 'data', 'action', 'data-src']);
@@ -201,15 +207,16 @@ async function pressTab(tab) {
   await tab.send('Input.dispatchKeyEvent', { type: 'keyUp', ...event });
 }
 
+function colourRatio(value, layers) {
+  const color = parseColor(value);
+  const backgrounds = flattenBackground(layers);
+  return color && backgrounds ? Math.round(Math.min(...backgrounds.map((b) => ratio(color, b))) * 100) / 100 : null;
+}
+
 function ringRatios(stop) {
   const value = (name) => stop.values[config.STATE_PROPS.indexOf(name)];
   if (value('outline-style') === 'none' || parseFloat(value('outline-width')) === 0) return { outside: null, own: null };
-  const color = parseColor(value('outline-color'));
-  const against = (layers) => {
-    const backgrounds = flattenBackground(layers);
-    return color && backgrounds ? Math.round(Math.min(...backgrounds.map((b) => ratio(color, b))) * 100) / 100 : null;
-  };
-  return { outside: against(stop.outside), own: against(stop.own) };
+  return { outside: colourRatio(value('outline-color'), stop.outside), own: colourRatio(value('outline-color'), stop.own) };
 }
 
 async function traverse(tab, limit, selectors, assets, origin) {
@@ -237,16 +244,23 @@ async function traverse(tab, limit, selectors, assets, origin) {
       label: stop.label,
       href: stop.href === null ? null : normalizeUrl(stop.href, origin, assets),
       values: stop.values.map((v) => normalizeStyleValue(v, origin, assets)),
-      indicator: outlined ? 'outline' : cues.length ? 'style-change' : 'none',
+      indicator: outlined ? 'outline' : cues.length ? 'style-change' : stop.ancestor ? 'ancestor-outline' : 'none',
       ring: rings,
+      ancestor: stop.ancestor && {
+        element: stop.ancestor.element,
+        outline: stop.ancestor.outline,
+        ratio: colourRatio(stop.ancestor.color, stop.ancestor.outside)
+      },
       matches: stop.matches
     });
   }
-  return { focusable: total, truncated: !ended, stops };
+  if (!ended) throw new Error(`keyboard traversal did not finish within ${limit} stops`);
+  return { focusable: total, truncated: false, unreached: await tab.evaluate(call(probe.unreached)), stops };
 }
 
 async function hoverStates(tab, assets, origin) {
-  const targets = await tab.evaluate(call(probe.markHoverTargets, config.HOVER_LIMIT));
+  const targets = await tab.evaluate(call(probe.markHoverTargets, config.HOVER_LIMIT + 1));
+  if (targets.length > config.HOVER_LIMIT) throw new Error(`more than ${config.HOVER_LIMIT} kinds of hover targets`);
   const { root } = await tab.send('DOM.getDocument', { depth: 0 });
   const states = [];
   for (let i = 0; i < targets.length; i++) {
@@ -264,8 +278,7 @@ async function interact(tab, route, width, { reference, assets, origin }) {
   const scenarios = config.SCENARIOS.filter((s) => s.routes.includes(route));
   const plain = scenarios.filter((s) => !s.setup);
   await tab.open(route, width);
-  const limit = reference ? config.REFERENCE_FOCUS_LIMIT : config.FOCUS_LIMIT;
-  const focus = await traverse(tab, limit, plain.map((s) => s.match), assets, origin);
+  const focus = await traverse(tab, config.FOCUS_LIMIT, plain.map((s) => s.match), assets, origin);
   const result = { route, width, focus, scenarios: [] };
   result.hover = await hoverStates(tab, assets, origin);
   result.motion = { noPreference: { ...await tab.evaluate(call(probe.motionSummary)) } };
@@ -278,7 +291,7 @@ async function interact(tab, route, width, { reference, assets, origin }) {
   for (const scenario of scenarios.filter((s) => s.setup)) {
     await tab.open(route, width);
     await tab.evaluate(`document.querySelector(${JSON.stringify(scenario.setup)}).click()`);
-    const after = await traverse(tab, limit, [scenario.match], assets, origin);
+    const after = await traverse(tab, config.FOCUS_LIMIT, [scenario.match], assets, origin);
     result.scenarios.push(cases(scenario, after.stops));
   }
   const empty = result.scenarios.filter((s) => !s.stops.length);
@@ -288,7 +301,6 @@ async function interact(tab, route, width, { reference, assets, origin }) {
     await tab.open(route, width);
     result.composition = await tab.evaluate(call(probe.composition, config.REFERENCE_SELECTORS));
     if (result.composition.missing.length) throw new Error(`reference blocks missing: ${result.composition.missing.join(', ')}`);
-    if (focus.truncated) throw new Error('reference page keyboard traversal is incomplete');
   }
 
   await tab.open(route, width, 'reduce');
@@ -305,6 +317,7 @@ async function interact(tab, route, width, { reference, assets, origin }) {
  */
 export async function capture({ build, variant = {}, runDir, label, scope = {}, concurrency = 6, log = () => {} }) {
   const params = {
+    labCode: labCodeHash(),
     widths: scope.widths ?? config.WIDTHS,
     levels: scope.levels ?? [1, 2, 3],
     routeFilter: scope.routes ?? null,

@@ -262,9 +262,26 @@ export function focusStop({ props, selectors }) {
     }
     return list;
   };
-  const classes = [...element.classList].filter((name) => !name.startsWith('astro-'));
+  const describe = (node) => {
+    const classes = [...node.classList].filter((name) => !name.startsWith('astro-'));
+    return `${node.tagName.toLowerCase()}${classes.map((name) => `.${name}`).join('')}${node.id ? `#${node.id}` : ''}`;
+  };
+  // Some cards draw the ring around themselves (:has(:focus-visible)).
+  let ancestor = null;
+  for (let node = element.parentElement; node && node !== document.body; node = node.parentElement) {
+    const style = getComputedStyle(node);
+    if (style.outlineStyle === 'none' || !parseFloat(style.outlineWidth)) continue;
+    ancestor = {
+      element: describe(node),
+      outline: `${style.outlineWidth} ${style.outlineStyle} ${style.outlineColor} offset ${style.outlineOffset}`,
+      color: style.outlineColor,
+      outside: layers(node.parentElement)
+    };
+    break;
+  }
   return {
-    element: `${element.tagName.toLowerCase()}${classes.map((name) => `.${name}`).join('')}${element.id ? `#${element.id}` : ''}`,
+    element: describe(element),
+    ancestor,
     label: (element.getAttribute('aria-label') || element.textContent || element.getAttribute('name') || '').replace(/\s+/g, ' ').trim().slice(0, 80),
     href: element.getAttribute('href'),
     values,
@@ -273,6 +290,14 @@ export function focusStop({ props, selectors }) {
     own: layers(element),
     matches: selectors.filter((selector) => element.matches(selector))
   };
+}
+
+/** Visible, enabled focusable elements that the keyboard traversal never visited. */
+export function unreached() {
+  return [...window.__rest.keys()]
+    .filter((node) => !window.__seen.has(node) && !node.matches(':disabled') && !node.closest('[inert]')
+      && node.getClientRects().length && node.checkVisibility({ visibilityProperty: true }))
+    .map((node) => `${node.tagName.toLowerCase()} ${(node.getAttribute('href') || node.textContent || node.getAttribute('name') || '').replace(/\s+/g, ' ').trim().slice(0, 80)}`);
 }
 
 /** Marks up to `limit` distinct interactive elements for forced :hover. */

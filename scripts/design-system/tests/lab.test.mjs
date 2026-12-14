@@ -55,8 +55,11 @@ async function writeRun(dir, change = {}) {
     },
     routes: { pages: data.routes, redirects: [], other: [] },
     files: {},
-    expected: { results: ['/a/@360'], interactions: ['/a/@360'], screenshots: ['/a/@360'] },
-    results: [{ key: '/a/@360', status: 'ok', file: 'page.json.gz', sha256: writeJsonGz(path.join(dir, 'page.json.gz'), data.page) }],
+    expected: { results: data.routes.map((r) => `${r}@360`), interactions: ['/a/@360'], screenshots: ['/a/@360'] },
+    results: data.routes.map((r, n) => {
+      const file = n ? `page-${n}.json.gz` : 'page.json.gz';
+      return { key: `${r}@360`, status: 'ok', file, sha256: writeJsonGz(path.join(dir, file), data.page) };
+    }),
     interactions: [{ key: '/a/@360', status: 'ok', file: 'act.json.gz', sha256: writeJsonGz(path.join(dir, 'act.json.gz'), data.interaction) }],
     screenshots: [{ key: '/a/@360', status: 'ok', width: 4, height: 4, files: [{ file: 'screenshots/a.png', sha256: shaFile(path.join(dir, 'screenshots/a.png')) }] }],
     errors: []
@@ -69,7 +72,7 @@ test('identical runs give the verdict "identical"', async () => {
   const root = temp();
   const report = await compareRuns(await writeRun(path.join(root, 'a')), await writeRun(path.join(root, 'b')));
   assert.equal(report.verdict, 'identical');
-  assert.deepEqual(report.compared, { results: 1, interactions: 1, screenshots: 1 });
+  assert.deepEqual(report.compared, { results: 2, interactions: 1, screenshots: 1 });
 });
 
 test('each kind of difference is reported in its category', async (t) => {
@@ -84,6 +87,7 @@ test('each kind of difference is reported in its category', async (t) => {
     stylesheets: (c) => { c.page.cascade = 'two'; },
     load: (c) => { c.page.pageErrors = ['Error: boom']; },
     focus: (c) => { c.interaction.focus.stops[0].indicator = 'none'; },
+    'focus ': (c) => { c.interaction.focus.unreached = ['a /x/']; },
     interaction: (c) => { c.interaction.hover[0].values = ['solid']; },
     routes: (c) => { c.routes = ['/a/']; },
     screenshot: (c) => { c.pixel = '#000000'; }
@@ -95,7 +99,7 @@ test('each kind of difference is reported in its category', async (t) => {
       mutate(change);
       const report = await compareRuns(await writeRun(path.join(root, 'a')), await writeRun(path.join(root, 'b'), change));
       assert.equal(report.verdict, 'different');
-      assert.ok(report.categories[category], `expected category ${category}, got ${Object.keys(report.categories)}`);
+      assert.ok(report.categories[category.trim()], `expected category ${category}, got ${Object.keys(report.categories)}`);
     });
   }
 });
@@ -111,6 +115,8 @@ test('damaged, incomplete or incomparable data never produces a verdict', async 
     'damaged measurement file': (dir) => fs.writeFileSync(path.join(dir, 'page.json.gz'), 'x'),
     'missing screenshot': (dir) => fs.rmSync(path.join(dir, 'screenshots/a.png')),
     'measurement not recorded': (dir) => edit(dir, (run) => { run.results = []; }),
+    'page dropped from the plan': (dir) => edit(dir, (run) => { run.expected.results.pop(); run.results.pop(); }),
+    'other measuring code': (dir) => edit(dir, (run) => { run.params.labCode = 'changed'; }),
     'run marked incomplete': (dir) => edit(dir, (run) => { run.status = 'incomplete'; }),
     'truncated manifest': (dir) => fs.writeFileSync(path.join(dir, 'run.json'), '{'),
     'foreign manifest': (dir) => writeJson(path.join(dir, 'run.json'), { hello: 1 }),

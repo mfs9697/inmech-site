@@ -7,7 +7,7 @@ import { validate } from './schema.mjs';
 
 export class InvalidRun extends Error {}
 
-const SAME_PARAMS = ['browser', 'platform', 'widths', 'levels', 'routeFilter', 'referenceDate', 'timeZone', 'locale', 'deviceScaleFactor', 'colorScheme', 'viewportHeight'];
+const SAME_PARAMS = ['labCode', 'browser', 'platform', 'widths', 'levels', 'routeFilter', 'referenceDate', 'timeZone', 'locale', 'deviceScaleFactor', 'colorScheme', 'viewportHeight'];
 const EXAMPLES = 40;
 const json = (value) => JSON.stringify(value) ?? 'undefined';
 const same = (a, b) => json(a) === json(b);
@@ -22,6 +22,15 @@ export function loadRun(dir) {
     throw new InvalidRun(`unreadable run in ${path.basename(dir)}: ${error.message}`);
   }
   if (run.status !== 'complete') throw new InvalidRun(`run "${run.label}" is incomplete (${run.errors.length} errors)`);
+  // A manifest must not be able to shrink its own list of obligations.
+  if (run.params.levels.includes(1)) {
+    const planned = new Set(run.expected.results);
+    for (const route of run.routes.pages) {
+      for (const width of run.params.widths) {
+        if (!planned.has(`${route}@${width}`)) throw new InvalidRun(`run "${run.label}": page was never measured ${route}@${width}`);
+      }
+    }
+  }
   for (const kind of ['results', 'interactions', 'screenshots']) {
     const present = new Map(run[kind].map((item) => [item.key, item]));
     for (const expected of run.expected[kind]) {
@@ -151,6 +160,7 @@ export function compareInteractions(a, b, where, add) {
   if (fa.focusable !== fb.focusable || fa.truncated !== fb.truncated || fa.stops.length !== fb.stops.length) {
     add('focus', where, `tab stops ${fa.stops.length}/${fa.focusable} -> ${fb.stops.length}/${fb.focusable}`);
   }
+  if (!same(fa.unreached, fb.unreached)) add('focus', where, `not reached by keyboard: ${short(fa.unreached)} -> ${short(fb.unreached)}`);
   for (let i = 0; i < Math.min(fa.stops.length, fb.stops.length); i++) {
     if (!same(fa.stops[i], fb.stops[i])) {
       const x = fa.stops[i];

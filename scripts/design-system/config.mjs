@@ -12,9 +12,9 @@ export const COLOR_SCHEME = 'light';
 export const VIEWPORT_HEIGHT = 900;
 export const SCREENSHOT_TILE = 4000;
 
-export const FOCUS_LIMIT = 300;
-export const REFERENCE_FOCUS_LIMIT = 5000;
-export const HOVER_LIMIT = 40;
+// Safety limits, not sampling: reaching one fails the measurement.
+export const FOCUS_LIMIT = 5000;
+export const HOVER_LIMIT = 100;
 
 const both = (route) => [route, route === '/' ? '/en/' : `/en${route}`];
 

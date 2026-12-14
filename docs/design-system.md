@@ -457,7 +457,7 @@ IDS доповнює чинні документи та не замінює їх
 
 ## 10. Дорожня карта
 
-Склад етапів DS-WP1–DS-WP6 погоджено у v0.1; DS-WP0, DS-WP2A і DS-WP2B відображають фактично виконані роботи. Групу A етапу DS-WP3 за погодженням власника поділено на A0–A2. Кожен наступний етап потребує окремого завдання.
+Склад етапів DS-WP1–DS-WP6 погоджено у v0.1; DS-WP0, DS-WP2A і DS-WP2B відображають фактично виконані роботи. Групу A етапу DS-WP3 за погодженням власника поділено на A0–A2; після A2 і до групи B передбачено перспективний пакет A3 (навігаційні примітиви). Кожен наступний етап потребує окремого завдання.
 
 | Етап | Назва | Очікуваний результат | Стан на 14 грудня 2026 року | Підтвердження |
 | --- | --- | --- | --- | --- |
@@ -466,7 +466,7 @@ IDS доповнює чинні документи та не замінює їх
 | DS-WP2 | Design Audit | Окремий аудит компонентів, стилів, сторінок і невідповідностей | Завершено | PR [№252](https://github.com/mfs9697/inmech-site/pull/252), [звіт](design-system/audit/2026-12-14/README.md) |
 | DS-WP2A | Critical Corrections | Виправлення чотирьох знахідок P1 | Завершено | PR [№253](https://github.com/mfs9697/inmech-site/pull/253), [звіт](design-system/corrections/2026-12-14/README.md) |
 | DS-WP2B | Consolidation of Design Decisions | Записи IDS-DD-01–07 та IDS v0.2 | Завершено | PR [№255](https://github.com/mfs9697/inmech-site/pull/255), merge [`531cb58`](https://github.com/mfs9697/inmech-site/commit/531cb58f9f2b35a9efbac0eef75496f54709d1c5) |
-| DS-WP3 | Component Library | Бібліотека повторно використовуваних компонентів | Триває етап A0 (архітектура): чекає незалежної перевірки та злиття PR; A1 і A2 не розпочато | [Програма](design-system/component-library-roadmap.md), [Foundation](design-system/foundation/README.md) |
+| DS-WP3 | Component Library | Бібліотека повторно використовуваних компонентів | Триває етап A0 (архітектура): уточнення R1 внесено, чекає погодження та злиття PR; A1–A3 не розпочато | [Програма](design-system/component-library-roadmap.md), [Foundation](design-system/foundation/README.md) |
 | DS-WP4 | Design Gallery | Візуальний каталог еталонних компонентів і композицій | Не розпочато | — |
 | DS-WP5 | Progressive Unification | Поетапна уніфікація сторінок | Не розпочато | — |
 | DS-WP6 | Quality Assurance | Перевірка якості та відповідності | Не розпочато | — |

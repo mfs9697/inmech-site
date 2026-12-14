@@ -46,45 +46,49 @@ const prefix = lang === 'en' ? `${base}/en` : base;
     </figure>
   </header>
 
-  <section class="panel savin-section">
-    <h2>{copy.biographyTitle}</h2>
-    <p>{copy.biography}</p>
-    <ol class="savin-timeline" role="list">
-      {savinTimeline.map((event) => (
-        <li>
-          <strong>{event.year}</strong>
-          <span>{event[lang]}</span>
-        </li>
-      ))}
-    </ol>
-  </section>
+  <div class="savin-columns">
+    <section class="panel savin-section">
+      <h2>{copy.biographyTitle}</h2>
+      <p>{copy.biography}</p>
+      <ol class="savin-timeline" role="list">
+        {savinTimeline.map((event) => (
+          <li>
+            <strong>{event.year}</strong>
+            <span>{event[lang]}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
 
-  <section class="panel savin-section">
-    <h2>{copy.researchTitle}</h2>
-    {copy.research.map((paragraph) => <p>{paragraph}</p>)}
-  </section>
+    <div class="savin-research">
+      <section class="panel savin-section">
+        <h2>{copy.researchTitle}</h2>
+        {copy.research.map((paragraph) => <p>{paragraph}</p>)}
+      </section>
 
-  <section class="panel savin-section">
-    <h2>{copy.worksTitle}</h2>
-    <ul class="savin-works">
-      {savinWorks.map((work) => (
-        <li>
-          {'author' in work && <span lang={work.lang}>{work.author}. </span>}
-          <cite lang={work.lang}>{work.title}</cite> ({work.year}).
-        </li>
-      ))}
-    </ul>
-  </section>
+      <section class="panel savin-section">
+        <h2>{copy.worksTitle}</h2>
+        <ul class="savin-works">
+          {savinWorks.map((work) => (
+            <li>
+              {'author' in work && <span lang={work.lang}>{work.author}. </span>}
+              <cite lang={work.lang}>{work.title}</cite> ({work.year})
+            </li>
+          ))}
+        </ul>
+      </section>
 
-  <section class="panel savin-section" data-block-tone="heritage">
-    <h2>{copy.institutionalTitle}</h2>
-    <p>{copy.institutional}</p>
-    <p>
-      {copy.journalBefore}{' '}
-      <a href={`${prefix}/journal/#about`}>{lang === 'uk' ? `«${copy.journalTitle}»` : copy.journalTitle}</a>{' '}
-      {copy.journalAfter}
-    </p>
-  </section>
+      <section class="panel savin-section" data-block-tone="heritage">
+        <h2>{copy.institutionalTitle}</h2>
+        <p>{copy.institutional}</p>
+        <p>
+          {copy.journalBefore}{' '}
+          <a href={`${prefix}/journal/#about`}>{lang === 'uk' ? `«${copy.journalTitle}»` : copy.journalTitle}</a>{' '}
+          {copy.journalAfter}
+        </p>
+      </section>
+    </div>
+  </div>
 
   <section class="panel savin-section">
     <h2>{copy.legacyTitle}</h2>
@@ -94,7 +98,7 @@ const prefix = lang === 'en' ? `${base}/en` : base;
         <li>
           <h3><a href={`https://doi.org/${reference.doi}`}>{reference.title}</a></h3>
           <p>{reference.authors}</p>
-          <p><cite>{reference.publication}</cite>, {reference.details}.</p>
+          <p><cite>{reference.publication}</cite>, {reference.details}</p>
           <p class="savin-doi">DOI {reference.doi}</p>
         </li>
       ))}
@@ -103,7 +107,7 @@ const prefix = lang === 'en' ? `${base}/en` : base;
 
   <section class="panel savin-section">
     <h2>{copy.sourcesTitle}</h2>
-    <ul class="savin-works">
+    <ul class="savin-sources">
       {savinSources.map((source) => <li><a href={source.href}>{source[lang]}</a></li>)}
     </ul>
   </section>
@@ -111,7 +115,6 @@ const prefix = lang === 'en' ? `${base}/en` : base;
 
 <style>
   .savin-profile {
-    width: min(calc(100% - 32px), 1060px);
     padding: 28px 0 64px;
   }
 
@@ -123,13 +126,13 @@ const prefix = lang === 'en' ? `${base}/en` : base;
     font-size: 0.9rem;
   }
 
-  .savin-intro,
   .savin-section {
-    padding: clamp(22px, 5vw, 48px);
+    padding: clamp(20px, 3vw, 32px);
   }
 
   .savin-intro {
     display: grid;
+    padding: clamp(22px, 5vw, 48px);
     grid-template-columns: minmax(0, 1fr) clamp(160px, 24%, 224px);
     align-items: center;
     gap: clamp(20px, 4vw, 44px);
@@ -172,17 +175,26 @@ const prefix = lang === 'en' ? `${base}/en` : base;
     margin-bottom: 0;
   }
 
-  .savin-section {
-    margin-top: 20px;
+  .savin-columns,
+  .savin-research {
+    display: grid;
+    gap: 18px;
+    align-items: start;
+  }
+
+  .savin-columns,
+  .savin-profile > .savin-section {
+    margin-top: 18px;
   }
 
   .savin-section h2 {
     margin: 0 0 16px;
-    font-size: clamp(1.5rem, 4vw, 2.4rem);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.2;
   }
 
   .savin-section p {
-    max-width: 76ch;
+    max-width: 72ch;
     line-height: 1.65;
   }
 
@@ -194,16 +206,15 @@ const prefix = lang === 'en' ? `${base}/en` : base;
   .savin-timeline,
   .savin-references {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    margin: 22px 0 0;
+    gap: 10px;
+    margin: 16px 0 0;
     padding: 0;
     list-style: none;
   }
 
   .savin-timeline li,
   .savin-references li {
-    padding: 16px;
+    padding: 12px 14px;
     border: 1px solid var(--line);
     border-radius: 12px;
     background: var(--surface-soft);
@@ -211,8 +222,9 @@ const prefix = lang === 'en' ? `${base}/en` : base;
 
   .savin-timeline li {
     display: grid;
-    grid-template-columns: 6rem minmax(0, 1fr);
-    gap: 8px;
+    grid-template-columns: 5.25rem minmax(0, 1fr);
+    gap: 4px 10px;
+    line-height: 1.5;
   }
 
   .savin-timeline strong {
@@ -220,13 +232,25 @@ const prefix = lang === 'en' ? `${base}/en` : base;
     font-variant-numeric: tabular-nums;
   }
 
-  .savin-works {
+  .savin-works,
+  .savin-sources {
     margin: 0;
     padding-inline-start: 1.25em;
   }
 
   .savin-works li + li {
     margin-top: 8px;
+  }
+
+  .savin-sources {
+    display: grid;
+    gap: 8px 24px;
+  }
+
+  .savin-timeline li,
+  .savin-references li,
+  .savin-sources li {
+    overflow-wrap: anywhere;
   }
 
   .savin-references h3 {
@@ -244,6 +268,32 @@ const prefix = lang === 'en' ? `${base}/en` : base;
     overflow-wrap: anywhere;
   }
 
+  @media (min-width: 600px) {
+    .savin-timeline,
+    .savin-sources {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .savin-timeline li {
+      grid-template-columns: minmax(0, 1fr);
+      align-content: start;
+    }
+
+    .savin-sources {
+      column-gap: 36px;
+    }
+  }
+
+  @media (min-width: 960px) {
+    .savin-columns {
+      grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+    }
+
+    .savin-references {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
   @media (max-width: 720px) {
     .savin-intro {
       grid-template-columns: minmax(0, 1fr);
@@ -252,11 +302,6 @@ const prefix = lang === 'en' ? `${base}/en` : base;
     .savin-portrait {
       justify-self: center;
       max-width: 176px;
-    }
-
-    .savin-timeline,
-    .savin-references {
-      grid-template-columns: 1fr;
     }
   }
 </style>

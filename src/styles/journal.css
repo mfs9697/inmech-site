@@ -327,3 +327,8 @@
     margin-top: 8px;
   }
 }
+
+.journal-history-link {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}

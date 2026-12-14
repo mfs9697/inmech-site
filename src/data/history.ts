@@ -58,7 +58,8 @@ export const historyDirectors = [
   {
     name: 'Г.М. Савін',
     period: '1958–1959',
-    photo: '/assets/img/history/directors/savin.jpg'
+    photo: '/assets/img/history/directors/savin.jpg',
+    url: '/history/directors/savin/'
   },
   {
     name: 'А.Д. Коваленко',

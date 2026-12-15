@@ -2,19 +2,26 @@
 // difference is reported, and damaged or incomplete data is an error, never a pass.
 import fs from 'node:fs';
 import path from 'node:path';
+import * as defaults from '../config.mjs';
 import { readJson, readJsonGz, shaFile, writeJson } from './fsutil.mjs';
+import { planProblems } from './plan.mjs';
 import { validate } from './schema.mjs';
 
 export class InvalidRun extends Error {}
 
 const SAME_PARAMS = ['labCode', 'browser', 'platform', 'widths', 'levels', 'routeFilter', 'referenceDate', 'timeZone', 'locale', 'deviceScaleFactor', 'colorScheme', 'viewportHeight'];
 const EXAMPLES = 40;
+const DIFFERENCES_FILE = 'differences.jsonl';
 const json = (value) => JSON.stringify(value) ?? 'undefined';
 const same = (a, b) => json(a) === json(b);
-const short = (value) => { const text = typeof value === 'string' ? value : json(value); return text.length > 160 ? `${text.slice(0, 157)}...` : text; };
+const show = (value) => (typeof value === 'string' ? value : json(value));
+const clip = (text, limit) => (text.length > limit ? `${text.slice(0, limit - 3)}...` : text);
 
-/** Reads a run and proves that everything it claims to contain is there and intact. */
-export function loadRun(dir) {
+/**
+ * Reads a run and proves that everything it claims to contain is there and intact,
+ * and that what it claims is everything its levels, routes and widths require.
+ */
+export function loadRun(dir, source = defaults) {
   let run;
   try {
     run = validate('run', readJson(path.join(dir, 'run.json')));
@@ -22,15 +29,6 @@ export function loadRun(dir) {
     throw new InvalidRun(`unreadable run in ${path.basename(dir)}: ${error.message}`);
   }
   if (run.status !== 'complete') throw new InvalidRun(`run "${run.label}" is incomplete (${run.errors.length} errors)`);
-  // A manifest must not be able to shrink its own list of obligations.
-  if (run.params.levels.includes(1)) {
-    const planned = new Set(run.expected.results);
-    for (const route of run.routes.pages) {
-      for (const width of run.params.widths) {
-        if (!planned.has(`${route}@${width}`)) throw new InvalidRun(`run "${run.label}": page was never measured ${route}@${width}`);
-      }
-    }
-  }
   for (const kind of ['results', 'interactions', 'screenshots']) {
     const present = new Map(run[kind].map((item) => [item.key, item]));
     for (const expected of run.expected[kind]) {
@@ -46,6 +44,9 @@ export function loadRun(dir) {
       }
     }
   }
+  // A manifest must not be able to shrink its own list of obligations.
+  const problems = planProblems(run, source);
+  if (problems.length) throw new InvalidRun(`run "${run.label}": ${problems.join('; ')}`);
   return run;
 }
 
@@ -89,37 +90,65 @@ export function align(a, b) {
   return { pairs, removed, added };
 }
 
-function collector() {
+/** Appends one JSON object per line; nothing is held in memory for long. */
+class JsonLines {
+  constructor(file) {
+    this.file = file;
+    this.fd = fs.openSync(file, 'w');
+    this.lines = [];
+  }
+  write(object) {
+    this.lines.push(JSON.stringify(object));
+    if (this.lines.length >= 2000) this.flush();
+  }
+  flush() {
+    if (this.lines.length) fs.writeSync(this.fd, `${this.lines.join('\n')}\n`);
+    this.lines = [];
+  }
+  close() {
+    if (this.fd === null) return;
+    this.flush();
+    fs.closeSync(this.fd);
+    this.fd = null;
+  }
+}
+
+/** Every difference goes to `sink`; the report keeps a readable selection. */
+function collector(sink = null) {
   const categories = {};
+  let total = 0;
   return {
     categories,
+    total: () => total,
     add(category, where, detail) {
+      total++;
       const entry = (categories[category] ??= { count: 0, keys: new Set(), examples: [] });
       entry.count++;
       entry.keys.add(where);
-      if (entry.examples.length < EXAMPLES) entry.examples.push({ where, detail });
+      if (entry.examples.length < EXAMPLES) entry.examples.push({ where, detail: clip(detail, 320) });
+      sink?.write({ category, where, detail });
     }
   };
 }
 
 export function comparePages(a, b, where, add) {
   for (const field of ['title', 'lang']) {
-    if (a[field] !== b[field]) add('content', where, `${field}: ${short(a[field])} -> ${short(b[field])}`);
+    if (a[field] !== b[field]) add('content', where, `${field}: ${show(a[field])} -> ${show(b[field])}`);
   }
   for (const field of ['head', 'scripts', 'blockedHosts']) {
     if (!same(a[field], b[field])) {
       const gone = a[field].filter((x) => !b[field].some((y) => same(x, y)));
       const fresh = b[field].filter((x) => !a[field].some((y) => same(x, y)));
-      add('content', where, `${field}: -${short(gone)} +${short(fresh)}`);
+      add('content', where, `${field}: -${show(gone)} +${show(fresh)}`);
     }
   }
-  if (!same(a.pageErrors, b.pageErrors)) add('load', where, `page errors: ${short(a.pageErrors)} -> ${short(b.pageErrors)}`);
-  if (a.cascade !== b.cascade) add('stylesheets', where, `rule sequence changed: ${short(a.sheets)} -> ${short(b.sheets)}`);
+  if (!same(a.pageErrors, b.pageErrors)) add('load', where, `page errors: ${show(a.pageErrors)} -> ${show(b.pageErrors)}`);
+  if (a.cascade !== b.cascade) add('stylesheets', where, `rule sequence changed: ${show(a.sheets)} -> ${show(b.sheets)}`);
 
   if (!same(a.props, b.props)) throw new InvalidRun('runs measured different CSS properties');
   const { pairs, removed, added } = align(a.elements, b.elements);
-  for (const i of removed) add('structure', where, `removed ${a.elements[i].s} ${short(a.elements[i].t ?? '')}`);
-  for (const j of added) add('structure', where, `added ${b.elements[j].s} ${short(b.elements[j].t ?? '')}`);
+  for (const i of removed) add('structure', where, `removed ${a.elements[i].s} ${show(a.elements[i].t ?? '')}`);
+  for (const j of added) add('structure', where, `added ${b.elements[j].s} ${show(b.elements[j].t ?? '')}`);
 
   const textA = new Map(a.text.map((t) => [t.i, t]));
   const textB = new Map(b.text.map((t) => [t.i, t]));
@@ -127,17 +156,17 @@ export function comparePages(a, b, where, add) {
     const x = a.elements[i];
     const y = b.elements[j];
     const name = y.s;
-    if (x.t !== y.t) add('content', where, `${name} text: ${short(x.t)} -> ${short(y.t)}`);
+    if (x.t !== y.t) add('content', where, `${name} text: ${show(x.t)} -> ${show(y.t)}`);
     if (x.v !== y.v) add('content', where, `${name} vector drawing changed`);
     for (const attribute of new Set([...Object.keys(x.a ?? {}), ...Object.keys(y.a ?? {})])) {
       const before = x.a?.[attribute];
       const after = y.a?.[attribute];
-      if (before !== after) add(attribute === 'href' ? 'links' : 'content', where, `${name} ${attribute}: ${short(before)} -> ${short(after)}`);
+      if (before !== after) add(attribute === 'href' ? 'links' : 'content', where, `${name} ${attribute}: ${show(before)} -> ${show(after)}`);
     }
     const styleA = a.styles[x.y];
     const styleB = b.styles[y.y];
     a.props.forEach((prop, p) => {
-      if (styleA[p] !== styleB[p]) add('style', where, `${name} ${prop}: ${short(styleA[p])} -> ${short(styleB[p])}`);
+      if (styleA[p] !== styleB[p]) add('style', where, `${name} ${prop}: ${show(styleA[p])} -> ${show(styleB[p])}`);
     });
     const pseudo = (page, element) => Object.entries(element.p ?? {}).map(([k, [content, s]]) => [k, content, page.styles[s]]);
     if (!same(pseudo(a, x), pseudo(b, y))) add('style', where, `${name} pseudo-element changed`);
@@ -151,7 +180,7 @@ export function comparePages(a, b, where, add) {
     }
   }
   if (!same(a.overflow, b.overflow)) add('overflow', where, `${json(a.overflow)} -> ${json(b.overflow)}`);
-  if (!same(a.longLines, b.longLines)) add('geometry', where, `long lines: ${short(a.longLines)} -> ${short(b.longLines)}`);
+  if (!same(a.longLines, b.longLines)) add('geometry', where, `long lines: ${show(a.longLines)} -> ${show(b.longLines)}`);
 }
 
 export function compareInteractions(a, b, where, add) {
@@ -160,21 +189,21 @@ export function compareInteractions(a, b, where, add) {
   if (fa.focusable !== fb.focusable || fa.truncated !== fb.truncated || fa.stops.length !== fb.stops.length) {
     add('focus', where, `tab stops ${fa.stops.length}/${fa.focusable} -> ${fb.stops.length}/${fb.focusable}`);
   }
-  if (!same(fa.unreached, fb.unreached)) add('focus', where, `not reached by keyboard: ${short(fa.unreached)} -> ${short(fb.unreached)}`);
+  if (!same(fa.unreached, fb.unreached)) add('focus', where, `not reached by keyboard: ${show(fa.unreached)} -> ${show(fb.unreached)}`);
   for (let i = 0; i < Math.min(fa.stops.length, fb.stops.length); i++) {
     if (!same(fa.stops[i], fb.stops[i])) {
       const x = fa.stops[i];
       const y = fb.stops[i];
       const fields = Object.keys(y).filter((k) => !same(x[k], y[k]));
-      add('focus', where, `stop ${i + 1} ${y.element}: ${fields.map((k) => `${k} ${short(x[k])} -> ${short(y[k])}`).join('; ')}`);
+      add('focus', where, `stop ${i + 1} ${y.element}: ${fields.map((k) => `${k} ${show(x[k])} -> ${show(y[k])}`).join('; ')}`);
     }
   }
-  if (!same(a.scenarios, b.scenarios)) add('focus', where, `scenarios: ${short(a.scenarios)} -> ${short(b.scenarios)}`);
+  if (!same(a.scenarios, b.scenarios)) add('focus', where, `scenarios: ${show(a.scenarios)} -> ${show(b.scenarios)}`);
   if (!same(a.hover, b.hover)) {
     const changed = b.hover.filter((h, i) => !same(h, a.hover[i])).map((h) => h.target);
-    add('interaction', where, `hover: ${short(changed.length ? changed : 'targets changed')}`);
+    add('interaction', where, `hover: ${show(changed.length ? changed : 'targets changed')}`);
   }
-  if (!same(a.motion, b.motion)) add('interaction', where, `motion: ${short(a.motion.reduce)} -> ${short(b.motion.reduce)}`);
+  if (!same(a.motion, b.motion)) add('interaction', where, `motion: ${show(a.motion.reduce)} -> ${show(b.motion.reduce)}`);
   if (!same(a.composition, b.composition)) {
     const fields = Object.keys(b.composition ?? {}).filter((k) => !same(a.composition?.[k], b.composition[k]));
     add('composition', where, `changed: ${fields.join(', ')}`);
@@ -222,6 +251,7 @@ function markdown(report) {
     `# ${report.baseline.label} -> ${report.candidate.label}`, '',
     `Verdict: **${report.verdict}**`, '',
     `Compared: ${report.compared.results} measurements, ${report.compared.interactions} interaction sets, ${report.compared.screenshots} screenshot sets.`, '',
+    `Complete machine-readable list: ${report.differences.file ?? '(not written)'} (${report.differences.total} entries). Below: at most ${EXAMPLES} examples per category.`, '',
     '| Category | Differences | Affected route@width |', '| --- | --- | --- |',
     ...Object.entries(report.categories).map(([name, c]) => `| ${name} | ${c.count} | ${c.affected} |`)
   ];
@@ -236,14 +266,32 @@ function markdown(report) {
  * @returns the report object; `verdict` is "identical" or "different".
  * @throws InvalidRun when the data cannot support a verdict.
  */
-export async function compareRuns(baselineDir, candidateDir, outDir = null) {
-  const a = loadRun(baselineDir);
-  const b = loadRun(candidateDir);
+export async function compareRuns(baselineDir, candidateDir, outDir = null, source = defaults) {
+  const a = loadRun(baselineDir, source);
+  const b = loadRun(candidateDir, source);
   const mismatched = SAME_PARAMS.filter((name) => !same(a.params[name], b.params[name]));
   if (mismatched.length) {
     throw new InvalidRun(`runs are not comparable: ${mismatched.map((n) => `${n} ${json(a.params[n])} vs ${json(b.params[n])}`).join(', ')}`);
   }
-  const { categories, add } = collector();
+  let sink = null;
+  if (outDir) {
+    fs.mkdirSync(outDir, { recursive: true });
+    sink = new JsonLines(path.join(outDir, DIFFERENCES_FILE));
+  }
+  try {
+    return await compareLoaded(a, b, baselineDir, candidateDir, outDir, sink);
+  } catch (error) {
+    // Without a verdict there is no list either.
+    sink?.close();
+    if (sink) fs.rmSync(sink.file, { force: true });
+    throw error;
+  } finally {
+    sink?.close();
+  }
+}
+
+async function compareLoaded(a, b, baselineDir, candidateDir, outDir, sink) {
+  const { categories, add, total } = collector(sink);
   const information = [];
   if (a.params.overlay !== b.params.overlay) information.push(`overlay: ${a.params.overlay} -> ${b.params.overlay}`);
 
@@ -254,7 +302,7 @@ export async function compareRuns(baselineDir, candidateDir, outDir = null) {
     for (const route of names(a.routes[kind])) if (!after.has(route)) add('routes', route, `${kind}: route removed`);
     for (const route of names(b.routes[kind])) {
       if (!before.has(route)) add('routes', route, `${kind}: route added`);
-      else if (!same(before.get(route), after.get(route))) add('content', route, `${kind} changed: ${short(before.get(route))} -> ${short(after.get(route))}`);
+      else if (!same(before.get(route), after.get(route))) add('content', route, `${kind} changed: ${show(before.get(route))} -> ${show(after.get(route))}`);
     }
   }
 
@@ -309,6 +357,7 @@ export async function compareRuns(baselineDir, candidateDir, outDir = null) {
     candidate: reference(b),
     compared,
     categories: Object.fromEntries(Object.entries(categories).sort().map(([name, c]) => [name, { count: c.count, affected: c.keys.size, examples: c.examples }])),
+    differences: { total: total(), file: outDir ? DIFFERENCES_FILE : null },
     information
   };
   validate('report', report);

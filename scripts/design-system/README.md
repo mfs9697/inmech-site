@@ -44,6 +44,8 @@ node scripts/design-system/summary.mjs --run run-a
 
 Спільний прапорець `--workspace <каталог у .local/>` задає, де лежать `builds/`, `runs/`, `reports/`, `sensitivity/`. Типово `.local/design-system`. Порівнювані запуски мають бути в одному workspace.
 
+Кількість вкладок не входить до параметрів порівняння. На вибірці з 8 маршрутів (32 вимірювання, 32 набори взаємодій і знімків) результати при 2, 3 і 6 вкладках тотожні; повний прогін при меншій кількості вкладок окремо не повторювався.
+
 ### Параметри `capture.mjs`
 
 | Параметр | Призначення | Типово |
@@ -53,13 +55,15 @@ node scripts/design-system/summary.mjs --run run-a
 | `--routes <regex>` | частина маршрутів (запуск порівнюється лише з таким самим) | усі |
 | `--reference-date <ISO>` | «сьогодні» в браузері | `2026-12-14T12:00:00+02:00` |
 | `--overlay <file.css>` | локальне накладання кандидатних токенів без зміни `src/` | немає |
-| `--concurrency <n>` | кількість вкладок | 6 |
+| `--concurrency <n>` | кількість вкладок; на ноутбуці рекомендовано **2 або 3** — менше навантаження, прогін довший (на вибірці з 8 маршрутів 85 с і 61 с проти 42 с) | 6 |
 
 ### Порівняння Baseline / Candidate
 
 1. На початковому коміті: `build.mjs --label baseline`, `capture.mjs --build baseline --label baseline-run`.
 2. Після змін у тій самій робочій копії: `build.mjs --label candidate`, `capture.mjs --build candidate --label candidate-run`.
 3. `compare.mjs --baseline baseline-run --candidate candidate-run`.
+
+Звіт `reports/<label>/report.md` показує не більше 40 прикладів на категорію. Повний перелік усіх відмінностей, по одній на рядок, записується в `reports/<label>/differences.jsonl` (порожній, якщо відмінностей немає); його не буде, якщо висновку немає.
 
 Гілки лабораторія не перемикає, клонів і worktree не створює. Для кожної збірки записуються commit, стан робочого дерева та хеші дерев усього, що читає `npm run build`, тому видно, чи відрізнялися вхідні файли сайту.
 
@@ -73,7 +77,7 @@ node scripts/design-system/summary.mjs --run run-a
 | --- | --- | --- | --- |
 | `build`, `preview-build` | збірку заморожено | — | помилка |
 | `capture` | усі очікувані вимірювання є | — | неповний результат або помилка |
-| `compare` | тотожно | є відмінності | висновку немає: дані пошкоджені, неповні чи несумісні |
+| `compare` | тотожно | є відмінності | висновку немає: дані пошкоджені, неповні, несумісні або не відповідають своїм рівням, маршрутам і ширинам |
 | `sensitivity` | усі сценарії повелися як очікувано | ні | не вдалося виконати |
 | `summary` | підсумок записано | — | прогін неповний чи пошкоджений |
 | `isolation` | ізольовано | витік або перевірка «сліпа» | не вдалося виконати |
@@ -86,6 +90,8 @@ node scripts/design-system/summary.mjs --run run-a
 - **Рівень 3** (Савін UA/EN): порядок блоків IDS-REF-01 та IDS-COMP-01–03, заголовки, DOI, картки джерел, повний клавіатурний обхід.
 
 ## Умови відтворюваності
+
+Прогін перевіряється при кожному завантаженні: очікуваний обсяг (сторінки, вибірка, еталонні сторінки, ширини) виводиться з рівнів, маршрутів і ширин самого прогону та з HTML-файлів збірки, а не з переліку очікувань у маніфесті.
 
 Прогін записує хеш коду вимірювання (`config.mjs` і модулі `lib/`, що беруть участь у зборі даних); прогони з різним кодом не порівнюються. Після зміни лабораторії контрольний прогін треба повторити на тій самій замороженій збірці.
 
@@ -109,7 +115,8 @@ node scripts/design-system/summary.mjs --run run-a
 | `runs/<label>/screenshots/*.png` | фрагменти по 4000 px | — |
 | `runs/<label>/sheets/*.css` | нормалізовані таблиці стилів | — |
 | `reports/summary-<run>.json` | покриття, низький контраст, переповнення, помилки, фокус, випадки DS-WP2A | — |
-| `reports/<label>/report.json`, `report.md`, `diff/` | відмінності за категоріями | [report](schemas/report.schema.json) |
+| `reports/<label>/report.json`, `report.md`, `diff/` | відмінності за категоріями, до 40 прикладів на категорію | [report](schemas/report.schema.json) |
+| `reports/<label>/differences.jsonl` | усі відмінності, один JSON-об'єкт `{category, where, detail}` на рядок | [difference](schemas/difference.schema.json) |
 
 Категорії звіту: `routes`, `content`, `links`, `structure`, `style`, `geometry`, `overflow`, `contrast`, `stylesheets`, `focus`, `interaction`, `screenshot`, `composition`, `load`.
 
@@ -132,7 +139,7 @@ node scripts/design-system/summary.mjs --run run-a
 | `refusing to overwrite existing results` | оберіть новий `--label` |
 | `build snapshot is damaged` | копію в `.local/` змінено: зберіть заново |
 | `runs are not comparable` | різні браузер, ширини, обсяг, дата або код вимірювання: повторіть обидва запуски з однаковими параметрами |
-| `page was never measured` | маніфест прогону не охоплює всі сторінки: повторіть прогін |
+| `plan does not match the levels, routes and widths` | очікуваний обсяг прогону менший або інший, ніж вимагають його рівні, маршрути й ширини, або перелік маршрутів не збігається з HTML-файлами збірки: прогін не можна використовувати, повторіть його |
 | `keyboard traversal did not finish` | пастка фокуса або сторінка понад запобіжну межу: дослідіть її |
 | `route is not a page of this build` | маршрут із вибірки зник або перейменований: перевірте `config.mjs` |
 | `document status …`, `404 …` | сторінка чи ресурс не завантажуються у збірці |

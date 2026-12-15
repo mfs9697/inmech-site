@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Measurement of one route at one width (pages/*.json.gz)",
+  "type": "object",
+  "required": ["route", "width", "title", "lang", "head", "scripts", "sheets", "cascade", "props", "styles", "elements", "overflow", "text", "pageErrors", "blockedHosts"],
+  "properties": {
+    "route": { "type": "string" },
+    "width": { "type": "number" },
+    "title": { "type": "string" },
+    "lang": { "type": "string" },
+    "head": { "type": "array" },
+    "scripts": { "type": "array" },
+    "sheets": { "type": "array" },
+    "cascade": { "type": "string" },
+    "props": { "type": "array" },
+    "styles": { "type": "array" },
+    "elements": {
+      "type": "array",
+      "items": { "type": "object", "required": ["d", "s", "y", "r"], "properties": { "d": { "type": "number" }, "s": { "type": "string" }, "y": { "type": "number" }, "r": { "type": "array" } } }
+    },
+    "overflow": { "type": "object", "required": ["natural", "stabilized", "offenders"] },
+    "text": { "type": "array" },
+    "pageErrors": { "type": "array" },
+    "blockedHosts": { "type": "array" }
+  }
+}

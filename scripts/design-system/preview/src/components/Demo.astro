@@ -1,0 +1,147 @@
+---
+import BaseLayout from '../../../../../src/layouts/BaseLayout.astro';
+import BaseLayoutEn from '../../../../../src/layouts/BaseLayoutEn.astro';
+import candidates from '../../../candidates.json';
+import { demo } from '../data/demo.mjs';
+import '../styles/lab.css';
+
+interface Props { language: 'uk' | 'en'; stress?: boolean }
+const { language, stress = false } = Astro.props;
+const Layout = language === 'uk' ? BaseLayout : BaseLayoutEn;
+const t = demo[language];
+const tones = Object.keys(t.tones) as (keyof typeof t.tones)[];
+---
+
+<Layout title={t.title} description={t.description}>
+  <div class="container" data-ids-lab="preview">
+    <section class="page-hero">
+      <div class="panel" data-block-tone="information">
+        <p class="eyebrow">IDS Lab</p>
+        <h1>{t.title}</h1>
+        <p class="lead">{t.notice}</p>
+      </div>
+    </section>
+
+    {!stress && (<>
+    <section class="section" id="card">
+      <div class="section-header"><div><h2 class="section-title">{t.sections.card}</h2></div></div>
+      <div class="site-card-grid">
+        {tones.map((tone) => (
+          <a class="site-card site-card--interactive site-card--navigation" data-block-tone={tone} href="#card">
+            <span class="site-card__icon" aria-hidden="true">◇</span>
+            <h3 class="site-card__title">{t.tones[tone]}</h3>
+            <p class="site-card__text">{t.short}</p>
+            <span class="site-card__action">{t.action}</span>
+          </a>
+        ))}
+        <article class="site-card site-card--featured">
+          <span class="site-card__label">featured</span>
+          <h3 class="site-card__title">{t.longTitle}</h3>
+          <p class="site-card__text">{t.long}</p>
+        </article>
+        <article class="site-card site-card--stat">
+          <span class="site-card__metric">12</span>
+          <p class="site-card__text">{t.short}</p>
+        </article>
+      </div>
+      <div class="lab-stack">
+        {tones.map((tone) => (
+          <article class="site-card site-card--note" data-block-tone={tone}>
+            <h3 class="site-card__title">{t.tones[tone]}</h3>
+            <p class="site-card__text">{t.long}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" id="panel">
+      <div class="section-header"><div><h2 class="section-title">{t.sections.panel}</h2></div></div>
+      <div class="lab-stack">
+        {tones.map((tone) => (
+          <article class="panel lab-pad" data-block-tone={tone}>
+            <h3>{t.tones[tone]}</h3>
+            <p>{t.long}</p>
+            <p><a href="#panel">{t.action}</a></p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" id="grid">
+      <div class="section-header"><div><h2 class="section-title">{t.sections.grid}</h2></div></div>
+      <div class="site-card-grid">
+        {[t.short, t.long].map((text) => (
+          <article class="site-card"><h3 class="site-card__title">{t.cardTitle}</h3><p class="site-card__text">{text}</p></article>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" id="header">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">{t.eyebrow}</p>
+          <h2 class="section-title">{t.sections.header}</h2>
+          <p class="section-text">{t.short}</p>
+        </div>
+        <a class="button secondary" href="#header">{t.action}</a>
+      </div>
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">{t.eyebrow}</p>
+          <h2 class="section-title">{t.longTitle}</h2>
+          <p class="section-text">{t.long}</p>
+        </div>
+        <button class="button primary" type="button">{t.action}</button>
+      </div>
+    </section>
+
+    <section class="section" id="measure">
+      <div class="section-header"><div><h2 class="section-title">{t.sections.measure}</h2><p class="section-text">{t.proposed}</p></div></div>
+      {Object.entries(candidates.measureCh).map(([name, value]) => (
+        <div class="lab-measure" style={`--measure-text:${value}ch`}>
+          <p><strong>{name}: {value}ch.</strong> {t.long} {t.long}</p>
+        </div>
+      ))}
+    </section>
+
+    <section class="section" id="candidates">
+      <div class="section-header"><div><h2 class="section-title">{t.sections.candidates}</h2><p class="section-text">{t.proposed}</p></div></div>
+      <div class="lab-stack">
+        {candidates.spaceScalePx.map((value) => (
+          <div><span>{value}px</span><div class="lab-bar" style={`width:${value * 4}px`}></div></div>
+        ))}
+        {candidates.smallRadiusPx.map((value) => (
+          <div class="panel lab-pad" style={`border-radius:${value}px`}>radius {value}px</div>
+        ))}
+        {Object.entries(candidates.densityPx).map(([name, value]) => (
+          <div class="panel lab-panel-padded" style={`--panel-padding:${value}px`}>{name}: {value}px. {t.short}</div>
+        ))}
+        {candidates.panelPaddingPx.map((value) => (
+          <div class="panel lab-panel-padded" data-block-tone="heritage" style={`--panel-padding:${value}px`}>panel padding {value}px. {t.long}</div>
+        ))}
+        {candidates.gridMinTrackPx.map((value) => (
+          <div>
+            <p>min track {value}px</p>
+            <div class="lab-auto-grid" style={`--grid-min-track:${value}px`}>
+              {[1, 2, 3].map((n) => <div class="site-card">{t.cardTitle} {n}</div>)}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+    </>)}
+
+    {stress && (<>
+    <section class="section" id="unbroken">
+      <div class="section-header"><div><h2 class="section-title">{t.sections.unbroken}</h2></div></div>
+      <div class="site-card-grid">
+        <article class="site-card"><h3 class="site-card__title">{t.unbroken}</h3><p class="site-card__text">{t.unbroken}</p></article>
+      </div>
+      <div class="lab-stack">
+        <div class="panel lab-pad">{t.unbroken}</div>
+        <div class="lab-measure" style={`--measure-text:${candidates.measureCh.text}ch`}><p>{t.unbroken}</p></div>
+      </div>
+    </section>
+    </>)}
+  </div>
+</Layout>

@@ -47,7 +47,8 @@ IDS доповнює чинні документи та не замінює їх
 | [AI-assisted publication](workflows/AI-assisted-publication-workflow.md) | Порядок підготовки та погодження матеріалів, зокрема Design-Aware Content Creation |
 | [Записи рішень](design-system/decisions/README.md) | Контекст, зміст і стан реалізації IDS-DD-01–07; матрицю простежуваності |
 | [Програма бібліотеки компонентів](design-system/component-library-roadmap.md) | План DS-WP3 |
-| [Foundation Architecture](design-system/foundation/README.md) | Пропозиція архітектури токенів і базових компонентів (DS-WP3-A0) |
+| [Foundation Architecture](design-system/foundation/README.md) | Архітектура токенів і базових компонентів (DS-WP3-A0); реалізація — окремими пакетами |
+| [Foundation Laboratory](../scripts/design-system/README.md) | Локальна апробація та порівняння збірок (DS-WP3-A1-P0) |
 | [Аудит DS-WP2](design-system/audit/2026-12-14/README.md) і [виправлення DS-WP2A](design-system/corrections/2026-12-14/README.md) | Історичні звіти; заднім числом не змінюються |
 
 Якщо IDS суперечить чинному документу, діє чинний документ, а суперечність фіксується в розділі 7 і вирішується окремим PR.
@@ -466,7 +467,7 @@ IDS доповнює чинні документи та не замінює їх
 | DS-WP2 | Design Audit | Окремий аудит компонентів, стилів, сторінок і невідповідностей | Завершено | PR [№252](https://github.com/mfs9697/inmech-site/pull/252), [звіт](design-system/audit/2026-12-14/README.md) |
 | DS-WP2A | Critical Corrections | Виправлення чотирьох знахідок P1 | Завершено | PR [№253](https://github.com/mfs9697/inmech-site/pull/253), [звіт](design-system/corrections/2026-12-14/README.md) |
 | DS-WP2B | Consolidation of Design Decisions | Записи IDS-DD-01–07 та IDS v0.2 | Завершено | PR [№255](https://github.com/mfs9697/inmech-site/pull/255), merge [`531cb58`](https://github.com/mfs9697/inmech-site/commit/531cb58f9f2b35a9efbac0eef75496f54709d1c5) |
-| DS-WP3 | Component Library | Бібліотека повторно використовуваних компонентів | Триває етап A0 (архітектура): уточнення R1 внесено, чекає погодження та злиття PR; A1–A3 не розпочато | [Програма](design-system/component-library-roadmap.md), [Foundation](design-system/foundation/README.md) |
+| DS-WP3 | Component Library | Бібліотека повторно використовуваних компонентів | A0 завершено (PR [№256](https://github.com/mfs9697/inmech-site/pull/256), `369f3a9`); A1-P0 (засоби апробації) — [PR №257](https://github.com/mfs9697/inmech-site/pull/257); A1-P1, A1-P2, A2, A3 не розпочато | [Програма](design-system/component-library-roadmap.md), [Foundation](design-system/foundation/README.md) |
 | DS-WP4 | Design Gallery | Візуальний каталог еталонних компонентів і композицій | Не розпочато | — |
 | DS-WP5 | Progressive Unification | Поетапна уніфікація сторінок | Не розпочато | — |
 | DS-WP6 | Quality Assurance | Перевірка якості та відповідності | Не розпочато | — |

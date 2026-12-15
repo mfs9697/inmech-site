@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Frozen build manifest (build.json)",
+  "type": "object",
+  "required": ["format", "kind", "label", "createdAt", "git", "tools", "environment", "checksum", "files", "routes"],
+  "properties": {
+    "format": { "enum": [1] },
+    "kind": { "enum": ["production", "preview"] },
+    "label": { "type": "string" },
+    "createdAt": { "type": "string" },
+    "git": {
+      "type": "object",
+      "required": ["commit", "workingTreeClean", "siteInputs", "siteInputsClean"],
+      "properties": { "commit": { "type": "string" }, "workingTreeClean": { "type": "boolean" }, "siteInputs": { "type": "object" } }
+    },
+    "tools": { "type": "object", "required": ["node", "astro"] },
+    "environment": { "type": "object" },
+    "checksum": { "type": "string" },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256", "size", "copied"],
+        "properties": { "path": { "type": "string" }, "sha256": { "type": "string" }, "size": { "type": "number" }, "copied": { "type": "boolean" } }
+      }
+    },
+    "routes": {
+      "type": "object",
+      "required": ["pages", "redirects", "other"],
+      "properties": { "pages": { "type": "array" }, "redirects": { "type": "array" }, "other": { "type": "array" } }
+    }
+  }
+}

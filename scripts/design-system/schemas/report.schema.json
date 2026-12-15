@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Comparison report (report.json)",
+  "type": "object",
+  "required": ["format", "verdict", "baseline", "candidate", "compared", "categories", "differences", "information"],
+  "properties": {
+    "format": { "enum": [1] },
+    "verdict": { "enum": ["identical", "different"] },
+    "baseline": { "type": "object", "required": ["label", "buildLabel", "commit", "checksum"] },
+    "candidate": { "type": "object", "required": ["label", "buildLabel", "commit", "checksum"] },
+    "compared": { "type": "object", "required": ["results", "interactions", "screenshots"] },
+    "categories": { "type": "object" },
+    "differences": { "type": "object", "required": ["total", "file"], "properties": { "total": { "type": "number" }, "file": { "type": ["string", "null"] } } },
+    "information": { "type": "array" }
+  }
+}

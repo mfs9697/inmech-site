@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Measurement run manifest (run.json)",
+  "type": "object",
+  "required": ["format", "label", "createdAt", "status", "build", "params", "routes", "expected", "results", "interactions", "screenshots", "errors"],
+  "properties": {
+    "format": { "enum": [1] },
+    "label": { "type": "string" },
+    "status": { "enum": ["complete", "incomplete"] },
+    "build": { "type": "object", "required": ["label", "kind", "checksum", "commit"] },
+    "params": { "type": "object", "required": ["browser", "widths", "levels", "referenceDate", "timeZone", "locale", "deviceScaleFactor", "colorScheme"] },
+    "routes": { "type": "object", "required": ["pages", "redirects", "other"] },
+    "expected": {
+      "type": "object",
+      "required": ["results", "interactions", "screenshots"],
+      "properties": { "results": { "type": "array" }, "interactions": { "type": "array" }, "screenshots": { "type": "array" } }
+    },
+    "results": {
+      "type": "array",
+      "items": { "type": "object", "required": ["key", "status"], "properties": { "key": { "type": "string" }, "status": { "enum": ["ok", "error"] }, "file": { "type": "string" }, "sha256": { "type": "string" } } }
+    },
+    "interactions": {
+      "type": "array",
+      "items": { "type": "object", "required": ["key", "status"], "properties": { "key": { "type": "string" }, "status": { "enum": ["ok", "error"] } } }
+    },
+    "screenshots": {
+      "type": "array",
+      "items": { "type": "object", "required": ["key", "status"], "properties": { "key": { "type": "string" }, "status": { "enum": ["ok", "error"] } } }
+    },
+    "errors": { "type": "array" }
+  }
+}

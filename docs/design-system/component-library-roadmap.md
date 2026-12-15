@@ -2,9 +2,9 @@
 
 [INMECH Design System v0.2](../design-system.md) · основа — [IDS-DD-05](decisions/IDS-DD-05-components.md)
 
-**Стан:** триває етап A0 (архітектура). Жодного компонента не реалізовано; A1–A3 не розпочато. Програма не є дозволом на реалізацію: кожна група й етап потребують окремого завдання та PR.
+**Стан:** A0 завершено; реалізовано засоби апробації (A1-P0). Жодного токена чи компонента не реалізовано; A1-P1, A1-P2, A2 та A3 не розпочато. Програма не є дозволом на реалізацію: кожна група й етап потребують окремого завдання та PR.
 
-Склад трьох груп і поділ групи A на етапи A0–A2 погоджено власником; за підсумками перевірки A0 передбачено перспективний пакет A3. Залежності, результати, критерії та контрольні точки нижче — **PROPOSED** і уточнюються в завданні відповідного етапу.
+Склад трьох груп, поділ групи A на етапи A0–A2 і поділ A1 на пакети P0–P2 погоджено власником; за підсумками перевірки A0 передбачено перспективний пакет A3. Залежності, результати, критерії та контрольні точки нижче — **PROPOSED** і уточнюються в завданні відповідного етапу.
 
 ## Спільні правила
 
@@ -26,8 +26,10 @@
 
 | Етап | Зміст | Стан |
 | --- | --- | --- |
-| A0 — Foundation Architecture | [Архітектурна документація](foundation/README.md) | Поточний: уточнення R1 внесено, чекає погодження та злиття |
-| A1 — Design Tokens | Реалізація системи токенів ([план](foundation/implementation-plan.md#a1--design-tokens)) | Не розпочато |
+| A0 — Foundation Architecture | [Архітектурна документація](foundation/README.md) | Завершено ([PR №256](https://github.com/mfs9697/inmech-site/pull/256), merge-коміт `369f3a9`) |
+| A1-P0 — Foundation Laboratory | [Засоби апробації та контролю регресій](../../scripts/design-system/README.md) | Реалізовано ([PR №257](https://github.com/mfs9697/inmech-site/pull/257)) |
+| A1-P1 — Token Consolidation | Токени без зміни вигляду ([план](foundation/implementation-plan.md#a1--design-tokens)) | Не розпочато |
+| A1-P2 — Functional Improvements | Зменшення руху, рамки, фокус ([план](foundation/implementation-plan.md#a1--design-tokens)) | Не розпочато |
 | A2 — Foundation Components | Реалізація базових компонентів ([план](foundation/implementation-plan.md#a2--foundation-components)) | Не розпочато |
 | A3 — Navigation Primitives | Breadcrumb, після A2 і до групи B ([рамки](foundation/implementation-plan.md#a3--navigation-primitives)) | Перспективний пакет; не розпочато |
 

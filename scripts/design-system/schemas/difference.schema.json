@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One line of differences.jsonl",
+  "type": "object",
+  "required": ["category", "where", "detail"],
+  "properties": {
+    "category": { "enum": ["routes", "content", "links", "structure", "style", "geometry", "overflow", "contrast", "stylesheets", "focus", "interaction", "screenshot", "composition", "load"] },
+    "where": { "type": "string" },
+    "detail": { "type": "string" }
+  }
+}

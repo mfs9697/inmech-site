@@ -1,19 +1,4 @@
-:root {
-  --bg: #f5f7fb;
-  --surface: #ffffff;
-  --surface-soft: #eef4fb;
-  --text: #14213d;
-  --muted: #52616f;
-  --line: #d9e2ec;
-  --accent: #1d4f91;
-  --accent-dark: #123c6f;
-  --accent-soft: #dcecff;
-  --gold: #b8872f;
-  --gold-text: #765615;
-  --shadow: 0 18px 44px rgba(20, 33, 61, 0.10);
-  --radius: 18px;
-  --max: 1180px;
-}
+@import './tokens.css';
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }

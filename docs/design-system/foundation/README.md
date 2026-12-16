@@ -2,7 +2,7 @@
 
 [INMECH Design System v0.2](../../design-system.md) · [програма бібліотеки компонентів](../component-library-roadmap.md)
 
-**Стан:** A0 завершено ([PR №256](https://github.com/mfs9697/inmech-site/pull/256), merge-коміт `369f3a9`). Засоби апробації реалізовано в пакеті A1-P0 ([PR №257](https://github.com/mfs9697/inmech-site/pull/257)). Токени й компоненти мають статус **PROPOSED**: жодного з них не реалізовано, A1 не завершено.
+**Стан:** A0 завершено ([PR №256](https://github.com/mfs9697/inmech-site/pull/256), merge-коміт `369f3a9`). Засоби апробації реалізовано в пакеті A1-P0 ([PR №257](https://github.com/mfs9697/inmech-site/pull/257)). Токени з чинними значеннями реалізовано в пакеті A1-P1 ([PR №259](https://github.com/mfs9697/inmech-site/pull/259)); компоненти та решта токенів мають статус **PROPOSED**, A1 не завершено.
 
 Вихідний стан: `main`, коміт `531cb58f9f2b35a9efbac0eef75496f54709d1c5`.
 
@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | A0 — Foundation Architecture | Архітектурна документація | Завершено ([PR №256](https://github.com/mfs9697/inmech-site/pull/256), merge-коміт `369f3a9`) |
 | A1-P0 — Foundation Laboratory | Засоби апробації та контролю регресій (крок A1.0) | Реалізовано ([PR №257](https://github.com/mfs9697/inmech-site/pull/257)); [лабораторія](../../../scripts/design-system/README.md) |
-| A1-P1 — Token Consolidation | Токени без зміни вигляду (кроки A1.1–A1.3) | Не розпочато; [план](implementation-plan.md#a1--design-tokens) PROPOSED |
+| A1-P1 — Token Consolidation | Токени без зміни вигляду (кроки A1.1–A1.3) | Реалізовано ([PR №259](https://github.com/mfs9697/inmech-site/pull/259)); [план](implementation-plan.md#a1--design-tokens) |
 | A1-P2 — Functional Improvements | Зменшення руху, рамки, фокус (кроки A1.4–A1.6) | Не розпочато; [план](implementation-plan.md#a1--design-tokens) PROPOSED |
 | A2 — Foundation Components | Реалізація базових компонентів | Не розпочато; [план](implementation-plan.md#a2--foundation-components) PROPOSED |
 | A3 — Navigation Primitives | Breadcrumb; після A2 і до групи B | Перспективний пакет; [рамки](implementation-plan.md#a3--navigation-primitives) PROPOSED |

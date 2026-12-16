@@ -58,7 +58,7 @@
 }
 
 .history-directors-section .history-director-card figcaption > strong {
-  color: var(--heading);
+  color: inherit;
   font-size: 1.02rem;
   line-height: 1.25;
 }

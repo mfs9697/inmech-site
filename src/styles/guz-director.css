@@ -107,7 +107,7 @@
 }
 
 .guz-stat span {
-  color: var(--heading);
+  color: inherit;
   font-weight: 800;
   line-height: 1.34;
 }
@@ -272,7 +272,7 @@
 
 .guz-details summary {
   padding: 15px 18px;
-  color: var(--heading);
+  color: inherit;
   cursor: pointer;
   font-weight: 850;
 }
@@ -324,7 +324,7 @@
 }
 
 .guz-school-numbers span {
-  color: var(--heading);
+  color: inherit;
   font-weight: 800;
 }
 
@@ -362,7 +362,7 @@
 }
 
 .guz-awards-grid span {
-  color: var(--heading);
+  color: inherit;
   font-size: 0.9rem;
   font-weight: 750;
   line-height: 1.43;

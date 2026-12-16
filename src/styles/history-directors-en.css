@@ -27,7 +27,7 @@
 }
 
 .history-directors-section .history-director-card.is-linked {
-  transition: background-color 160ms ease, border-color 160ms ease;
+  transition: background-color var(--duration-fast) ease, border-color var(--duration-fast) ease;
 }
 
 .history-directors-section .history-director-card.is-linked:hover {
@@ -42,7 +42,7 @@
   object-position: center 22%;
   border-radius: 12px;
   filter: grayscale(1);
-  transition: filter 160ms ease;
+  transition: filter var(--duration-fast) ease;
 }
 
 .history-directors-section .history-director-card.is-linked:hover img {
@@ -58,7 +58,7 @@
 }
 
 .history-directors-section .history-director-card figcaption > strong {
-  color: var(--heading);
+  color: inherit;
   font-size: 1.02rem;
   line-height: 1.25;
 }

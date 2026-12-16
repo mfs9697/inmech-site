@@ -11,5 +11,13 @@ export default defineConfig({
     '/ncutam/members/in-memoriam': '/ncutam/members/former/',
     '/en/ncutam/members/in-memoriam': '/en/ncutam/members/former/'
   },
-  integrations: [sitemap()]
+  integrations: [sitemap()],
+  vite: {
+    server: {
+      watch: {
+        // .local/ holds untracked local material; watching it stalls a cold `astro dev`.
+        ignored: ['**/.local/**']
+      }
+    }
+  }
 });

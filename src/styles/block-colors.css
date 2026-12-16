@@ -45,19 +45,19 @@ body [data-block-tone="heritage"] {
 body [data-block-tone="emphasis"] {
   background: var(--block-emphasis-background);
   border-color: var(--block-emphasis-border);
-  color: #ffffff;
+  color: var(--text-on-dark);
 }
 
 body [data-block-tone="emphasis"] :is(h1, h2, h3, h4) {
-  color: #ffffff;
+  color: var(--text-on-dark);
 }
 
 body [data-block-tone="emphasis"] :is(p, li) {
-  color: rgba(255, 255, 255, 0.82);
+  color: var(--muted-on-dark);
 }
 
 body [data-block-tone="emphasis"] a {
-  color: #f7fbff;
+  color: var(--link-on-dark);
 }
 
 /* Existing shared blocks mapped to the semantic rule. */

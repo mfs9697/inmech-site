@@ -36,12 +36,12 @@
 .site-card--interactive {
   color: var(--text);
   text-decoration: none;
-  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  transition: transform var(--duration-base) ease, box-shadow var(--duration-base) ease, border-color var(--duration-base) ease;
 }
 
 .site-card--interactive:hover,
 .site-card--interactive:focus-visible {
-  transform: translateY(-6px);
+  transform: translateY(calc(var(--motion-lift-card) * -1));
   border-color: var(--card-hover-border);
   box-shadow: var(--card-hover-shadow);
   text-decoration: none;

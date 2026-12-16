@@ -22,4 +22,24 @@
   --shadow: 0 18px 44px rgba(20, 33, 61, 0.10);
   --radius: 18px;
   --max: 1180px;
+
+  /* Text on dark surfaces (the "emphasis" tone, aside cards). */
+  --text-on-dark: #ffffff;
+  --muted-on-dark: rgba(255, 255, 255, 0.82);
+  --link-on-dark: #f7fbff;
+
+  /* Typography: the current values, not the trial targets of IDS-DD-03. */
+  --font-family-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --type-body-leading: 1.55;
+  --type-eyebrow-size: 0.83rem;
+  --type-h1-size: clamp(2rem, 4vw, 3.2rem);
+  --type-h1-leading: 1.08;
+  --type-h2-size: clamp(1.45rem, 3vw, 2.2rem);
+  --type-h2-leading: var(--type-body-leading);
+  --type-lead-size: clamp(1.05rem, 1.7vw, 1.22rem);
+
+  /* Motion. */
+  --duration-base: 220ms;
+  --duration-fast: 160ms;
+  --motion-lift-card: 6px;
 }

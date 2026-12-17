@@ -95,7 +95,7 @@ const usesBookCover = entry.data.image?.includes('/assets/img/history/books/') ?
   }
 
   .news-card-image:hover img {
-    transform: scale(1.025);
+    transform: scale(calc(1 + 0.025 * var(--motion-factor)));
   }
 
   .news-card-image-book {

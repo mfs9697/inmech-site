@@ -42,4 +42,16 @@
   --duration-base: 220ms;
   --duration-fast: 160ms;
   --motion-lift-card: 6px;
+  /* Multiplies optional hover shifts and scales: 1 as designed, 0 none. */
+  --motion-factor: 1;
+  --motion-scroll: smooth;
+}
+
+/* Colour, border and shadow transitions stay: they convey state. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-lift-card: 0px;
+    --motion-factor: 0;
+    --motion-scroll: auto;
+  }
 }

@@ -191,7 +191,7 @@ const requiredDocumentsRight = [
   .warning-note { border-left: 5px solid #b91c1c; background: #fef2f2; color: #7f1d1d; }
   .document-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
   .document-card { display: flex; min-height: 132px; flex-direction: column; justify-content: space-between; padding: 18px; color: var(--text); text-decoration: none; }
-  .document-card:hover { text-decoration: none; transform: translateY(-3px); }
+  .document-card:hover { text-decoration: none; transform: translateY(calc(-3px * var(--motion-factor))); }
   .document-card span { width: fit-content; padding: 5px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-dark); font-size: 0.76rem; font-weight: 850; }
   .required-documents-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding: 24px; }
   .exam-recording-panel, .supervisor-link-panel { display: flex; justify-content: space-between; gap: 28px; align-items: center; }

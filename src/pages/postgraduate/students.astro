@@ -336,7 +336,7 @@ const totalStudents = studentGroups.reduce((sum, group) => sum + group.students.
   .section-block { margin-top: 34px; }
   .summary-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
   .summary-card { display: flex; min-height: 150px; flex-direction: column; padding: 22px; color: var(--text); text-decoration: none; transition: transform 0.22s ease; }
-  .summary-card:hover { transform: translateY(-4px); text-decoration: none; }
+  .summary-card:hover { transform: translateY(calc(-4px * var(--motion-factor))); text-decoration: none; }
   .summary-card span, .student-info-block span, .materials-details summary { width: fit-content; margin-bottom: 10px; padding: 6px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-dark); font-size: 0.78rem; font-weight: 850; }
   .summary-card strong { font-size: 1.35rem; }
   .summary-card p { margin-top: auto; color: var(--muted); }

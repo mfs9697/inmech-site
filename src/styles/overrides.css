@@ -21,7 +21,7 @@
 .aside-card .aside-list li:has(a):hover,
 .aside-card .aside-list li:has(a):focus-within {
   background: rgba(255, 255, 255, 0.25);
-  transform: translateY(-1px);
+  transform: translateY(calc(-1px * var(--motion-factor)));
 }
 
 .history-hero-panel,

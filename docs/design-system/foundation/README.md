@@ -13,7 +13,7 @@
 | A0 — Foundation Architecture | Архітектурна документація | Завершено ([PR №256](https://github.com/mfs9697/inmech-site/pull/256), merge-коміт `369f3a9`) |
 | A1-P0 — Foundation Laboratory | Засоби апробації та контролю регресій (крок A1.0) | Реалізовано ([PR №257](https://github.com/mfs9697/inmech-site/pull/257)); [лабораторія](../../../scripts/design-system/README.md) |
 | A1-P1 — Token Consolidation | Токени без зміни вигляду (кроки A1.1–A1.3) | Реалізовано ([PR №259](https://github.com/mfs9697/inmech-site/pull/259)); [план](implementation-plan.md#a1--design-tokens) |
-| A1-P2 — Functional Improvements | Зменшення руху, рамки, фокус (кроки A1.4–A1.6) | A1.4 реалізовано ([PR №263](https://github.com/mfs9697/inmech-site/pull/263)), A1.5 — ([PR №264](https://github.com/mfs9697/inmech-site/pull/264)); A1.6 не розпочато; [план](implementation-plan.md#a1--design-tokens) |
+| A1-P2 — Functional Improvements | Зменшення руху, рамки, фокус (кроки A1.4–A1.6) | A1.4 реалізовано ([PR №263](https://github.com/mfs9697/inmech-site/pull/263)), A1.5 — ([PR №264](https://github.com/mfs9697/inmech-site/pull/264)), A1.6 — [PR №265](https://github.com/mfs9697/inmech-site/pull/265), на незалежному перегляді; A1 ще не прийнято; [план](implementation-plan.md#a1--design-tokens) |
 | A2 — Foundation Components | Реалізація базових компонентів | Не розпочато; [план](implementation-plan.md#a2--foundation-components) PROPOSED |
 | A3 — Navigation Primitives | Breadcrumb; після A2 і до групи B | Перспективний пакет; [рамки](implementation-plan.md#a3--navigation-primitives) PROPOSED |
 

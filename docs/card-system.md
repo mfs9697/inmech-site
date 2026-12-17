@@ -70,9 +70,9 @@ The grid uses three columns on large screens, two on medium screens and one on s
 
 ## Interaction
 
-Currently `site-card--interactive` moves the card up by 6px over 0.22s on hover and keyboard focus and has no `prefers-reduced-motion` rule.
+Currently `site-card--interactive` moves the card up by 6px over 0.22s on hover and keyboard focus. Under `prefers-reduced-motion: reduce` the card does not move (`--motion-lift-card: 0px`); colour, border and shadow changes stay.
 
-Agreed in [IDS-DD-06](design-system/decisions/IDS-DD-06-interaction.md), not yet implemented: a restrained hover state, a clear keyboard focus, an optional lift of at most 2–3px (a value to be trialled), and no optional movement when reduced motion is requested. A clickable card must not contain interactive elements with conflicting behaviour.
+Agreed in [IDS-DD-06](design-system/decisions/IDS-DD-06-interaction.md), not yet implemented: a restrained hover state, a clear keyboard focus, and an optional lift of at most 2–3px (a value to be trialled). A clickable card must not contain interactive elements with conflicting behaviour.
 
 ## Shared base and content components
 

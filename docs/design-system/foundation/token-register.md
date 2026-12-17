@@ -23,6 +23,7 @@
 | Переміщено без змін | 14 чинних змінних (`--bg` … `--max`) | `src/styles/tokens.css` |
 | Названо чинні значення | `--text-on-dark`, `--muted-on-dark`, `--link-on-dark`, `--font-family-base`, `--type-body-leading`, `--type-eyebrow-size`, `--type-h1-size`, `--type-h1-leading`, `--type-h2-size`, `--type-h2-leading`, `--type-lead-size`, `--duration-base`, `--duration-fast`, `--motion-lift-card` | `src/styles/tokens.css` |
 | Токен компонента | `--section-header-space` (лише відступ під заголовком секції; `gap` лишається літералом) | `.section-header` у `global.css` |
+| Зменшення руху (A1.4) | `--motion-factor`, `--motion-scroll`; за `reduce` — `0`, `auto` і `--motion-lift-card: 0px` | `src/styles/tokens.css` |
 
 Відкладено:
 
@@ -106,8 +107,9 @@
 | — | переходи 150–220мс | F | IDS-DD-06 | Орієнтир апробації | Лише апробація | — |
 | `translateY(-6px)` | `--motion-lift-card: 6px` | S | `cards.css` | Чинне → токен | Тотожна заміна | — |
 | — | `--motion-lift-card`: 2–3px | S | IDS-DD-06 | Орієнтир апробації | Лише апробація | Помітна зміна відчуття |
-| — | `--motion-lift-card: 0px` за `reduce` | S | IDS-DD-06 | Пропозиція (функціональна) | A1, окремий коміт | Локальні scoped-правила треба перевести на токен |
-| `scroll-behavior: smooth` | `--motion-scroll: smooth` → `auto` за `reduce` | S | `global.css` | Пропозиція (функціональна) | A1, окремий коміт | — |
+| — | `--motion-lift-card: 0px` за `reduce` | S | IDS-DD-06 | Реалізовано (A1.4) | A1, окремий коміт | — |
+| `scroll-behavior: smooth` | `--motion-scroll: smooth` → `auto` за `reduce` | S | `global.css` | Реалізовано (A1.4) | A1, окремий коміт | — |
+| локальні зсуви 1–6 px і масштаби 1,025 та 1,03 | `--motion-factor: 1` → `0` за `reduce` | S | локальні правила, IDS-A-006 | Реалізовано (A1.4) | Множник локального значення; самі величини лишаються локальними | Нові зсуви й масштаби теж мають його враховувати |
 | — | щільність: 16 / 24 / 32px (компактна / збалансована / простора); `data-density="compact\|spacious"` | S | IDS-DD-04 | Пропозиція | Лише апробація; чинні відступи не змінюються | Не додавати в production, доки немає споживача |
 
 ## Токени компонентів

@@ -1,7 +1,7 @@
 @import './tokens.css';
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: var(--motion-scroll); }
 body {
   margin: 0;
   font-family: var(--font-family-base);
@@ -131,7 +131,7 @@ a:hover { color: var(--accent-dark); text-decoration: underline; }
   padding: 8px;
   opacity: 0;
   visibility: hidden;
-  transform: translateY(-6px);
+  transform: translateY(calc(-6px * var(--motion-factor)));
   transition: 0.18s ease;
 }
 .primary-nav .submenu a {
@@ -218,7 +218,7 @@ a:hover { color: var(--accent-dark); text-decoration: underline; }
   background: white;
   color: var(--accent);
 }
-.button:hover { text-decoration: none; transform: translateY(-1px); }
+.button:hover { text-decoration: none; transform: translateY(calc(-1px * var(--motion-factor))); }
 
 .aside-card {
   padding: 24px;

@@ -1,6 +1,6 @@
 # Плани A1 та A2, рамки A3
 
-[Foundation Architecture](README.md) · A1-P0 та A1-P1 виконано за окремими завданнями; A1-P2, A2 та A3 — **PROPOSED** і не авторизовані. Кожен починається лише за окремим завданням.
+[Foundation Architecture](README.md) · A1-P0, A1-P1 та крок A1.4 виконано за окремими завданнями; A1.5, A1.6, A2 та A3 — **PROPOSED** і не авторизовані. Кожен починається лише за окремим завданням.
 
 ## A1 — Design Tokens
 
@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | A1-P0 — Foundation Laboratory | A1.0 | Реалізовано ([PR №257](https://github.com/mfs9697/inmech-site/pull/257)) |
 | A1-P1 — Token Consolidation | A1.1–A1.3 | Реалізовано ([PR №259](https://github.com/mfs9697/inmech-site/pull/259)) |
-| A1-P2 — Functional Improvements | A1.4–A1.6 | Не розпочато |
+| A1-P2 — Functional Improvements | A1.4–A1.6, окремими пакетами | A1.4 реалізовано ([PR №263](https://github.com/mfs9697/inmech-site/pull/263)); A1.5 і A1.6 не розпочато |
 
 Шкала `--space-*` у межах A1 лишається тільки для локальної апробації.
 

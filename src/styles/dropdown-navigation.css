@@ -12,7 +12,7 @@
 }
 
 .primary-nav .submenu-indicator {
-  transition: transform 0.18s ease;
+  transition: transform calc(0.18s * var(--motion-factor)) ease;
 }
 
 .primary-nav button.nav-label[aria-expanded="true"] .submenu-indicator {

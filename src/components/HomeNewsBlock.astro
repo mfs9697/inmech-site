@@ -266,7 +266,7 @@ function formatDate(date: Date, variant: 'short' | 'long' = 'short') {
 
   .home-news-featured-image:hover img,
   .home-news-compact-image:hover img {
-    transform: scale(1.03);
+    transform: scale(calc(1 + 0.03 * var(--motion-factor)));
   }
 
   .home-news-featured-content {

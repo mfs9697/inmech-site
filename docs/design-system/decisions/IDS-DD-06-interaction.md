@@ -68,7 +68,7 @@ IDS-A-006, IDS-A-022, IDS-A-023, IDS-A-047; рекомендація R9. IDS-A-0
 | Положення | Стан |
 | --- | --- |
 | SVG-індикатор зовнішнього ресурсу | REFERENCE, [`SavinDirectorProfile.astro`](../../../src/components/history/SavinDirectorProfile.astro) |
-| Зменшення руху | IMPLEMENTED локально, [`EditorialNews.astro`](../../../src/components/EditorialNews.astro); спільного правила немає |
+| Зменшення руху | IMPLEMENTED: токени в [`tokens.css`](../../../src/styles/tokens.css) та умова в [`EditorialNews.astro`](../../../src/components/EditorialNews.astro) ([PR №263](https://github.com/mfs9697/inmech-site/pull/263)) |
 | Зміщення картки 2–3 px | Не реалізовано: `.site-card--interactive` зміщується на 6 px ([`cards.css`](../../../src/styles/cards.css)) |
 | Спільний набір іконок | Не реалізовано |
 | Спільний стиль фокуса | Не реалізовано |

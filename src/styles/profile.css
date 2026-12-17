@@ -148,7 +148,7 @@
 
 .profile-button:hover {
   text-decoration: none;
-  transform: translateY(-1px);
+  transform: translateY(calc(-1px * var(--motion-factor)));
 }
 
 .profile-layout {

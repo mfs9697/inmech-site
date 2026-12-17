@@ -60,6 +60,16 @@ body [data-block-tone="emphasis"] a {
   color: var(--link-on-dark);
 }
 
+/*
+ * Keyboard focus: only what stands on the dark surface itself is listed. A
+ * light element nested in the block, such as .button.secondary, keeps the
+ * default ring; a white one would merge with it.
+ */
+body [data-block-tone="emphasis"] :is(p, li) > a:focus-visible,
+body [data-block-tone="emphasis"] .button.primary:focus-visible {
+  outline-color: var(--focus-ring-color-on-dark);
+}
+
 /* Existing shared blocks mapped to the semantic rule. */
 body .home-news-featured {
   background: var(--block-information-background);

@@ -27,6 +27,8 @@
   --text-on-dark: #ffffff;
   --muted-on-dark: rgba(255, 255, 255, 0.82);
   --link-on-dark: #f7fbff;
+  /* Keyboard focus ring for elements that stand on a dark surface. */
+  --focus-ring-color-on-dark: var(--text-on-dark);
 
   /* Typography: the current values, not the trial targets of IDS-DD-03. */
   --font-family-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;

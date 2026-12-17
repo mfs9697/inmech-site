@@ -11,22 +11,21 @@ export const SITE_INPUTS = [
   'tsconfig.json', 'scripts/generate-ncutam-gallery.mjs'
 ];
 
-const git = (...args) => execFileSync('git', args, { cwd: repoRoot, encoding: 'utf8' }).trim();
-
-export function gitProvenance() {
-  const status = git('status', '--porcelain', '--untracked-files=all').split('\n').filter(Boolean);
+export function gitProvenance(root = repoRoot) {
+  const run = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' });
+  const git = (...args) => run(...args).trim();
+  // Status lines must not be trimmed: a leading space is the "not staged" column.
+  const status = (...paths) => run('status', '--porcelain=v1', '--untracked-files=all', '--', ...paths).split('\n').filter(Boolean);
+  const changes = status();
   const siteInputs = Object.fromEntries(SITE_INPUTS.map((input) => [input, git('rev-parse', `HEAD:${input}`)]));
-  const dirtySiteInputs = status.filter((line) => SITE_INPUTS.some((input) => {
-    const file = line.slice(3);
-    return file === input || file.startsWith(`${input}/`);
-  }));
   return {
     commit: git('rev-parse', 'HEAD'),
     branch: git('rev-parse', '--abbrev-ref', 'HEAD'),
-    workingTreeClean: status.length === 0,
-    workingTreeChanges: status,
+    workingTreeClean: changes.length === 0,
+    workingTreeChanges: changes,
     siteInputs,
-    siteInputsClean: dirtySiteInputs.length === 0
+    // Git applies the pathspec itself: no path is parsed here, so quoting and renames cannot mislead.
+    siteInputsClean: status(...SITE_INPUTS).length === 0
   };
 }
 

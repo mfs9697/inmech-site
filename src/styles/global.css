@@ -29,8 +29,6 @@ a:hover { color: var(--accent-dark); text-decoration: underline; }
   z-index: 1000;
 }
 .skip-link:focus { left: 8px; }
-/* Focused, it lies over the dark header. */
-.skip-link:focus-visible { outline-color: var(--focus-ring-color-on-dark); }
 
 .site-header {
   background: rgba(255, 255, 255, 0.92);

@@ -122,7 +122,7 @@
 | — | `--grid-min-track`: 260 / 280 / 320px | C | — | Пропозиція | A2: після погодження; лише для адаптивного варіанта сітки | Одне значення обирається за апробацією |
 | `--election-gap` | без змін | C | `elections.css` | Локальний виняток | Без змін | — |
 | `--mobile-nav-available-height` | без змін | C | `navigation.ts` | Зберігається | Без змін | `check:mobile-navigation` |
-| `--heading`, `--border`, `--surface-2` | не вводити | — | [inventory §7](inventory.md#7-невизначені-змінні) | Пропозиція | `--heading` і `--surface-2` усунуто в A1-P1 (`inherit`; `var(--surface)`). `--border` — A1-P2: `var(--line)` або контрастний колір для елементів керування | `--border` — видима зміна |
+| `--heading`, `--border`, `--surface-2` | не вводити | — | [inventory §7](inventory.md#7-невизначені-змінні) | Пропозиція | `--heading` і `--surface-2` усунуто в A1-P1 (`inherit`; `var(--surface)`). `--border` усунуто в A1.5: `var(--line)`, а для елементів керування `var(--muted)` | `--border` — видима зміна, прийнята окремим кроком |
 
 ## Пропоновані значення для апробації
 

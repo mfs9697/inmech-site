@@ -364,7 +364,7 @@ const resultText = labels.resultTemplate
     grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.6fr);
     gap: 16px 24px;
     padding: 18px;
-    border: 1px solid var(--border);
+    border: 1px solid var(--line);
     border-radius: 16px;
     background: var(--surface);
   }
@@ -387,7 +387,7 @@ const resultText = labels.resultTemplate
     width: 100%;
     min-height: 44px;
     padding: 10px 12px;
-    border: 1px solid var(--border);
+    border: 1px solid var(--muted);
     border-radius: 10px;
     background: var(--surface);
     color: var(--text);
@@ -410,7 +410,7 @@ const resultText = labels.resultTemplate
   .members-letter,
   .members-reset {
     min-height: 34px;
-    border: 1px solid var(--border);
+    border: 1px solid var(--muted);
     border-radius: 9px;
     background: var(--surface);
     color: var(--text);
@@ -434,7 +434,7 @@ const resultText = labels.resultTemplate
     justify-content: space-between;
     gap: 12px;
     padding-top: 12px;
-    border-top: 1px solid var(--border);
+    border-top: 1px solid var(--line);
   }
 
   .members-result-count {
@@ -452,7 +452,7 @@ const resultText = labels.resultTemplate
     display: grid;
     gap: 4px;
     padding: 22px;
-    border: 1px dashed var(--border);
+    border: 1px dashed var(--line);
     border-radius: 16px;
     background: var(--surface);
   }
@@ -460,9 +460,9 @@ const resultText = labels.resultTemplate
   .members-empty strong { color: var(--text); }
   .members-empty span { color: var(--muted); }
 
-  .members-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); }
+  .members-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
   .members-table { width: 100%; border-collapse: collapse; font-size: 0.94rem; }
-  .members-table th, .members-table td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  .members-table th, .members-table td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
   .members-table th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); background: var(--surface); }
   .members-table tbody tr:last-child td { border-bottom: 0; }
   .members-table td:first-child { font-weight: 700; min-width: 260px; }
@@ -480,7 +480,7 @@ const resultText = labels.resultTemplate
     .members-table, .members-table tbody, .members-table tr, .members-table td { display: block; width: 100%; }
     .members-table thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
     .members-table tbody { display: grid; gap: 10px; }
-    .members-table tr { padding: 12px 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+    .members-table tr { padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
     .members-table td { padding: 4px 0; border: 0; min-width: 0 !important; font-weight: 400; }
     .members-table td:first-child { font-weight: 750; }
     .members-table td:not(:first-child)::before { content: attr(data-label) ': '; color: var(--muted); font-weight: 650; }

@@ -309,6 +309,8 @@ IDS доповнює чинні документи та не замінює їх
 
 За `prefers-reduced-motion: reduce` зсуви та масштабування при наведенні й фокусі, виїжджання випадного меню та плавну прокрутку вимкнено (IDS-A-006, [PR №263](https://github.com/mfs9697/inmech-site/pull/263)). Ще не реалізовано загалом: без цього налаштування `site-card--interactive` зміщується на 6 px, понад орієнтир 2–3 px.
 
+Фокус на темних поверхнях: кільце перевірених елементів (посилання підвалу, основна кнопка й текстові посилання тону emphasis) біле, `--focus-ring-color-on-dark` (A1.6, [PR №265](https://github.com/mfs9697/inmech-site/pull/265)). Спільний стиль фокуса для світлих поверхонь не реалізовано.
+
 ### 4.15. Архітектура компонентів
 
 **AGREED PRINCIPLE** ([IDS-DD-05](design-system/decisions/IDS-DD-05-components.md)). Єдність елементів — свобода композицій.
@@ -467,7 +469,7 @@ IDS доповнює чинні документи та не замінює їх
 | DS-WP2 | Design Audit | Окремий аудит компонентів, стилів, сторінок і невідповідностей | Завершено | PR [№252](https://github.com/mfs9697/inmech-site/pull/252), [звіт](design-system/audit/2026-12-14/README.md) |
 | DS-WP2A | Critical Corrections | Виправлення чотирьох знахідок P1 | Завершено | PR [№253](https://github.com/mfs9697/inmech-site/pull/253), [звіт](design-system/corrections/2026-12-14/README.md) |
 | DS-WP2B | Consolidation of Design Decisions | Записи IDS-DD-01–07 та IDS v0.2 | Завершено | PR [№255](https://github.com/mfs9697/inmech-site/pull/255), merge [`531cb58`](https://github.com/mfs9697/inmech-site/commit/531cb58f9f2b35a9efbac0eef75496f54709d1c5) |
-| DS-WP3 | Component Library | Бібліотека повторно використовуваних компонентів | A0 завершено (PR [№256](https://github.com/mfs9697/inmech-site/pull/256), `369f3a9`); A1-P0 (засоби апробації) — [PR №257](https://github.com/mfs9697/inmech-site/pull/257); A1-P1 — [PR №259](https://github.com/mfs9697/inmech-site/pull/259); A1-P2: A1.4 — [PR №263](https://github.com/mfs9697/inmech-site/pull/263), A1.5 — [PR №264](https://github.com/mfs9697/inmech-site/pull/264); A1.6, A2, A3 не розпочато | [Програма](design-system/component-library-roadmap.md), [Foundation](design-system/foundation/README.md) |
+| DS-WP3 | Component Library | Бібліотека повторно використовуваних компонентів | A0 завершено (PR [№256](https://github.com/mfs9697/inmech-site/pull/256), `369f3a9`); A1-P0 (засоби апробації) — [PR №257](https://github.com/mfs9697/inmech-site/pull/257); A1-P1 — [PR №259](https://github.com/mfs9697/inmech-site/pull/259); A1-P2: A1.4 — [PR №263](https://github.com/mfs9697/inmech-site/pull/263), A1.5 — [PR №264](https://github.com/mfs9697/inmech-site/pull/264), A1.6 — [PR №265](https://github.com/mfs9697/inmech-site/pull/265) (на перегляді); A2, A3 не розпочато | [Програма](design-system/component-library-roadmap.md), [Foundation](design-system/foundation/README.md) |
 | DS-WP4 | Design Gallery | Візуальний каталог еталонних компонентів і композицій | Не розпочато | — |
 | DS-WP5 | Progressive Unification | Поетапна уніфікація сторінок | Не розпочато | — |
 | DS-WP6 | Quality Assurance | Перевірка якості та відповідності | Не розпочато | — |

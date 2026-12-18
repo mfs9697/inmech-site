@@ -402,6 +402,7 @@ a:hover { color: var(--accent-dark); text-decoration: underline; }
 .site-footer p,
 .site-footer li { color: rgba(255,255,255,0.75); }
 .site-footer a { color: #cce3ff; }
+.site-footer a:focus-visible { outline-color: var(--focus-ring-color-on-dark); }
 .footer-links {
   list-style: none;
   padding: 0;

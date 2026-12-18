@@ -24,6 +24,7 @@
 | Названо чинні значення | `--text-on-dark`, `--muted-on-dark`, `--link-on-dark`, `--font-family-base`, `--type-body-leading`, `--type-eyebrow-size`, `--type-h1-size`, `--type-h1-leading`, `--type-h2-size`, `--type-h2-leading`, `--type-lead-size`, `--duration-base`, `--duration-fast`, `--motion-lift-card` | `src/styles/tokens.css` |
 | Токен компонента | `--section-header-space` (лише відступ під заголовком секції; `gap` лишається літералом) | `.section-header` у `global.css` |
 | Зменшення руху (A1.4) | `--motion-factor`, `--motion-scroll`; за `reduce` — `0`, `auto` і `--motion-lift-card: 0px` | `src/styles/tokens.css` |
+| Фокус на темних поверхнях (A1.6) | `--focus-ring-color-on-dark: var(--text-on-dark)` — псевдонім, значення `#ffffff` має одне джерело | `src/styles/tokens.css` |
 
 Відкладено:
 
@@ -101,7 +102,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | `3px solid var(--accent)` | `--focus-ring-color: var(--accent)`, `--focus-ring-width: 3px` | S | DS-WP2A | Чинне → токен | Лише тотожні правила | 8,14:1 на білому; не знижувати |
 | `2px`, `3px` offset | `--focus-ring-offset` | S | локальні | Пропозиція | Не уніфікувати без порівняння | — |
-| — (на темному тлі) | `--focus-ring-color-on-dark: #ffffff` | S | IDS-DD-06 | Пропозиція | Функціональна зміна (A1.6): перевірити прилегле тло та всі стани | `--accent` на `#0f1f34` — 2,04:1; білий на ньому — 16,59:1, на `--accent` — 8,14:1 |
+| — (на темному тлі) | `--focus-ring-color-on-dark: var(--text-on-dark)` (`#ffffff`) | S | IDS-DD-06 | Реалізовано (A1.6) | Функціональна зміна: лише `outline-color` на перевірених елементах; бренд у шапці, skip link і біла кнопка на `emphasis` лишають кільце браузера | Білий на `#0f1f34` — 16,59:1, на `--accent` — 8,14:1. Акцентних кілець на темних поверхнях не було (`--accent` на `#0f1f34` дав би 2,04:1): там малювалося двоколірне кільце браузера |
 | `0.22s ease` | `--duration-base: 220ms` | F | `.site-card--interactive` | Чинне → токен | Тотожна заміна | — |
 | `160ms` | `--duration-fast` | F | картки директорів | Чинне → токен | Тотожна заміна | 180, 200, 250ms лишаються локальними |
 | — | переходи 150–220мс | F | IDS-DD-06 | Орієнтир апробації | Лише апробація | — |

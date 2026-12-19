@@ -2,7 +2,7 @@
 
 [INMECH Design System v0.2](../../design-system.md) · [програма бібліотеки компонентів](../component-library-roadmap.md)
 
-**Стан:** A0 завершено ([PR №256](https://github.com/mfs9697/inmech-site/pull/256), merge-коміт `369f3a9`). Засоби апробації реалізовано в пакеті A1-P0 ([PR №257](https://github.com/mfs9697/inmech-site/pull/257)). Токени з чинними значеннями реалізовано в пакеті A1-P1 ([PR №259](https://github.com/mfs9697/inmech-site/pull/259)); компоненти та решта токенів мають статус **PROPOSED**, A1 не завершено.
+**Стан:** A0 завершено ([PR №256](https://github.com/mfs9697/inmech-site/pull/256), merge-коміт `369f3a9`). Засоби апробації реалізовано в пакеті A1-P0 ([PR №257](https://github.com/mfs9697/inmech-site/pull/257)). Токени з чинними значеннями реалізовано в пакеті A1-P1 ([PR №259](https://github.com/mfs9697/inmech-site/pull/259)); A1 завершено, прийнято й опубліковано (merge-коміт `36c4739`). У A2 реалізовано Text Container (A2.1, [PR №266](https://github.com/mfs9697/inmech-site/pull/266), CANDIDATE до злиття); решта компонентів та токенів мають статус **PROPOSED**.
 
 Вихідний стан: `main`, коміт `531cb58f9f2b35a9efbac0eef75496f54709d1c5`.
 
@@ -13,8 +13,8 @@
 | A0 — Foundation Architecture | Архітектурна документація | Завершено ([PR №256](https://github.com/mfs9697/inmech-site/pull/256), merge-коміт `369f3a9`) |
 | A1-P0 — Foundation Laboratory | Засоби апробації та контролю регресій (крок A1.0) | Реалізовано ([PR №257](https://github.com/mfs9697/inmech-site/pull/257)); [лабораторія](../../../scripts/design-system/README.md) |
 | A1-P1 — Token Consolidation | Токени без зміни вигляду (кроки A1.1–A1.3) | Реалізовано ([PR №259](https://github.com/mfs9697/inmech-site/pull/259)); [план](implementation-plan.md#a1--design-tokens) |
-| A1-P2 — Functional Improvements | Зменшення руху, рамки, фокус (кроки A1.4–A1.6) | A1.4 реалізовано ([PR №263](https://github.com/mfs9697/inmech-site/pull/263)), A1.5 — ([PR №264](https://github.com/mfs9697/inmech-site/pull/264)), A1.6 — [PR №265](https://github.com/mfs9697/inmech-site/pull/265), на незалежному перегляді; A1 ще не прийнято; [план](implementation-plan.md#a1--design-tokens) |
-| A2 — Foundation Components | Реалізація базових компонентів | Не розпочато; [план](implementation-plan.md#a2--foundation-components) PROPOSED |
+| A1-P2 — Functional Improvements | Зменшення руху, рамки, фокус (кроки A1.4–A1.6) | A1.4 реалізовано ([PR №263](https://github.com/mfs9697/inmech-site/pull/263)), A1.5 — ([PR №264](https://github.com/mfs9697/inmech-site/pull/264)), A1.6 — [PR №265](https://github.com/mfs9697/inmech-site/pull/265), A1 прийнято й опубліковано (merge-коміт `36c4739`); [план](implementation-plan.md#a1--design-tokens) |
+| A2 — Foundation Components | Реалізація базових компонентів | A2.1 Text Container реалізовано в [PR №266](https://github.com/mfs9697/inmech-site/pull/266) (CANDIDATE до злиття); A2.2–A2.5 не розпочато; [план](implementation-plan.md#a2--foundation-components) PROPOSED |
 | A3 — Navigation Primitives | Breadcrumb; після A2 і до групи B | Перспективний пакет; [рамки](implementation-plan.md#a3--navigation-primitives) PROPOSED |
 
 Поділ на A0–A2 та поділ A1 на P0, P1 і P2 погоджено власником; A3 передбачено за підсумками перевірки A0 і до A2 не входить. Кожен етап потребує окремого завдання та завершується незалежною перевіркою й окремим погодженням.

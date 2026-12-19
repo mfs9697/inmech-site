@@ -7,7 +7,16 @@
 .lab-pad > :first-child { margin-top: 0; }
 .lab-pad > :last-child { margin-bottom: 0; }
 .lab-panel-padded { padding: var(--panel-padding); }
-.lab-measure { max-width: var(--measure-text); overflow-wrap: anywhere; }
+/* Text Container samples: the class itself lives in src/styles/global.css. */
+.lab-parent-320 { max-inline-size: 320px; border: 1px dashed var(--line); padding: 8px; }
+.lab-parent-40ch { max-inline-size: 40ch; border: 1px dashed var(--line); padding: 8px; }
+.lab-center { margin-inline: auto; }
+.lab-frame { border: 1px dashed var(--line); }
+.lab-wrap { overflow-wrap: anywhere; }
+.lab-scroll { overflow-x: auto; max-inline-size: 100%; }
+.lab-scroll table { min-inline-size: 760px; border-collapse: collapse; }
+.lab-scroll th, .lab-scroll td { border: 1px solid var(--line); padding: 6px 10px; text-align: start; white-space: nowrap; }
+.lab-scroll math { font-size: 1.1rem; }
 .lab-auto-grid {
   display: grid;
   gap: 18px;

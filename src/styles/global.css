@@ -194,6 +194,8 @@ a:hover { color: var(--accent-dark); text-decoration: underline; }
   max-width: 760px;
   margin: 0;
 }
+/* Text Container (IDS-FND-05): caps a text column and never widens a narrower block. */
+.text-measure { max-inline-size: var(--measure-text); }
 .hero-actions {
   display: flex;
   flex-wrap: wrap;

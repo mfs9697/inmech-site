@@ -6,7 +6,6 @@
   "densityPx": { "compact": 16, "balanced": 24, "spacious": 32 },
   "gridMinTrackPx": [260, 280, 320],
   "panelPaddingPx": [24, 32],
-  "measureCh": { "narrow": 65, "text": 72, "wide": 83 },
   "typography": {
     "bodyLineHeight": [1.6, 1.7],
     "h1SizePx": [32, 64],

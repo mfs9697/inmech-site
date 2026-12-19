@@ -5,10 +5,14 @@ import candidates from '../../../candidates.json';
 import { demo } from '../data/demo.mjs';
 import '../styles/lab.css';
 
-interface Props { language: 'uk' | 'en'; stress?: boolean }
-const { language, stress = false } = Astro.props;
+interface Props { language: 'uk' | 'en'; stress?: boolean; measure?: boolean }
+const { language, stress = false, measure = false } = Astro.props;
 const Layout = language === 'uk' ? BaseLayout : BaseLayoutEn;
 const t = demo[language];
+const m = t.measure;
+// Astro does not evaluate expressions inside <math>, so the markup is built here and inserted as HTML.
+const terms = Array.from({ length: 22 }, (_, i) => i + 1);
+const mathml = `<math display="block"><mrow>${terms.map((n) => `<msub><mi>a</mi><mn>${n}</mn></msub><msup><mi>x</mi><mn>${n}</mn></msup><mo>+</mo>`).join('')}<mn>0</mn></mrow></math>`;
 const tones = Object.keys(t.tones) as (keyof typeof t.tones)[];
 ---
 
@@ -17,12 +21,12 @@ const tones = Object.keys(t.tones) as (keyof typeof t.tones)[];
     <section class="page-hero">
       <div class="panel" data-block-tone="information">
         <p class="eyebrow">IDS Lab</p>
-        <h1>{t.title}</h1>
-        <p class="lead">{t.notice}</p>
+        <h1>{measure ? m.title : t.title}</h1>
+        <p class="lead">{measure ? m.notice : t.notice}</p>
       </div>
     </section>
 
-    {!stress && (<>
+    {!stress && !measure && (<>
     <section class="section" id="card">
       <div class="section-header"><div><h2 class="section-title">{t.sections.card}</h2></div></div>
       <div class="site-card-grid">
@@ -97,11 +101,9 @@ const tones = Object.keys(t.tones) as (keyof typeof t.tones)[];
 
     <section class="section" id="measure">
       <div class="section-header"><div><h2 class="section-title">{t.sections.measure}</h2><p class="section-text">{t.proposed}</p></div></div>
-      {Object.entries(candidates.measureCh).map(([name, value]) => (
-        <div class="lab-measure" style={`--measure-text:${value}ch`}>
-          <p><strong>{name}: {value}ch.</strong> {t.long} {t.long}</p>
-        </div>
-      ))}
+      <div class="text-measure">
+        <p><strong>65ch.</strong> {t.long} {t.long}</p>
+      </div>
     </section>
 
     <section class="section" id="candidates">
@@ -131,6 +133,42 @@ const tones = Object.keys(t.tones) as (keyof typeof t.tones)[];
     </section>
     </>)}
 
+    {measure && (<>
+    <section class="section" id="measure-samples">
+      <div class="lab-stack">
+        <h2 class="section-title">{m.wide}</h2>
+        <div class="lab-frame"><div class="text-measure"><p>{t.long} {t.long}</p></div></div>
+        <h2 class="section-title">{m.narrow}</h2>
+        <div class="lab-parent-320"><div class="text-measure"><p>{t.long}</p></div></div>
+        <h2 class="section-title">{m.narrower}</h2>
+        <div class="lab-parent-40ch"><div class="text-measure"><p>{t.long}</p></div></div>
+        <h2 class="section-title">{m.aligned}</h2>
+        <div class="lab-frame"><div class="text-measure lab-center"><p>{t.long}</p></div></div>
+        <h2 class="section-title">{m.panel}</h2>
+        <div class="panel lab-pad"><div class="text-measure"><p>{t.long} {t.long}</p></div></div>
+      </div>
+    </section>
+    <section class="section" id="measure-tokens">
+      <div class="lab-stack">
+        <h2 class="section-title">{m.urlHead}</h2>
+        <div class="lab-frame"><div class="text-measure"><p>{m.url}</p><p>{m.doi}</p><p>{t.unbroken}</p></div></div>
+        <h2 class="section-title">{m.urlWrapHead}</h2>
+        <div class="lab-frame"><div class="text-measure lab-wrap"><p>{m.url}</p><p>{m.doi}</p><p>{t.unbroken}</p></div></div>
+        <h2 class="section-title">{m.tableHead}</h2>
+        <div class="lab-scroll" tabindex="0" role="region" aria-label={m.tableHead}>
+          <table>
+            <thead><tr>{m.cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+            <tbody>{[1, 2, 3].map(() => <tr>{m.cols.map(() => <td>{m.cell}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <h2 class="section-title">{m.formulaHead}</h2>
+        <div class="lab-scroll" tabindex="0" role="region" aria-label={m.formulaHead}>
+          <Fragment set:html={mathml} />
+        </div>
+      </div>
+    </section>
+    </>)}
+
     {stress && (<>
     <section class="section" id="unbroken">
       <div class="section-header"><div><h2 class="section-title">{t.sections.unbroken}</h2></div></div>
@@ -139,7 +177,8 @@ const tones = Object.keys(t.tones) as (keyof typeof t.tones)[];
       </div>
       <div class="lab-stack">
         <div class="panel lab-pad">{t.unbroken}</div>
-        <div class="lab-measure" style={`--measure-text:${candidates.measureCh.text}ch`}><p>{t.unbroken}</p></div>
+        <div class="text-measure"><p>{t.unbroken}</p></div>
+        <div class="text-measure lab-wrap"><p>{t.unbroken}</p></div>
       </div>
     </section>
     </>)}

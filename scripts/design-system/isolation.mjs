@@ -8,7 +8,7 @@ import { parseArgs } from 'node:util';
 import { assertLabel, workspaceDir } from './lib/fsutil.mjs';
 import { loadBuild } from './lib/site.mjs';
 
-const MARKERS = [/ids-lab/i, /IDS Lab/, /lab-measure|lab-panel-padded|lab-auto-grid/, /scripts\/design-system/];
+const MARKERS = [/ids-lab/i, /IDS Lab/, /lab-parent-|lab-center|lab-frame|lab-wrap|lab-scroll|lab-panel-padded|lab-auto-grid/, /scripts\/design-system/];
 const TEXT = /\.(html|css|js|mjs|json|xml|txt|svg)$/i;
 
 function findings(build) {

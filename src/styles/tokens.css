@@ -40,6 +40,9 @@
   --type-h2-leading: var(--type-body-leading);
   --type-lead-size: clamp(1.05rem, 1.7vw, 1.22rem);
 
+  /* Text measure: the widest text column, in characters of the element's own font. */
+  --measure-text: 65ch;
+
   /* Motion. */
   --duration-base: 220ms;
   --duration-fast: 160ms;

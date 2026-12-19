@@ -17,6 +17,7 @@ export const demo = {
     action: 'Дія',
     eyebrow: 'Надзаголовок',
     proposed: 'PROPOSED — варіанта ще немає на сайті',
+    implemented: 'Клас .text-measure (65ch) є в src/styles; на жодній сторінці сайту ще не застосований',
     measure: {
       title: 'IDS Lab: Text Container (.text-measure)',
       notice: 'Клас .text-measure обмежує ширину колонки до 65ch. Правила переносу й прокручування нижче — лише локальні зразки лабораторії, не частина компонента.',
@@ -52,6 +53,7 @@ export const demo = {
     action: 'Action',
     eyebrow: 'Eyebrow',
     proposed: 'PROPOSED — the variant does not exist on the site',
+    implemented: 'The .text-measure class (65ch) exists in src/styles; no site page uses it yet',
     measure: {
       title: 'IDS Lab: Text Container (.text-measure)',
       notice: 'The .text-measure class limits a column to 65ch. The wrapping and scrolling rules below are local laboratory samples, not part of the component.',

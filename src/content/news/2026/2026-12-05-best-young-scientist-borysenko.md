@@ -16,7 +16,7 @@ imageAlt: "Найкращий молодий вчений Академії 2026 
 imageAltEn: "Best Young Scientist of the Academy 2026 — Maksym Borysenko, Mechanics category. A symbolic award and mechanics motifs"
 ---
 
-**Доповнено 7 грудня 2026 року**
+**Доповнено 22 грудня 2026 року**
 
 *Ілюстрація: Інститут механіки (ШІ).*
 
@@ -32,9 +32,15 @@ imageAltEn: "Best Young Scientist of the Academy 2026 — Maksym Borysenko, Mech
 
 Колектив Інституту щиро вітає Максима Юрійовича з перемогою та бажає нових наукових досягнень, творчої наснаги й успішної реалізації дослідницьких задумів!
 
-За повідомленням Ради молодих вчених НАН України від 2 грудня 2026 року, інформацію про проведення урочистої церемонії нагородження буде опубліковано додатково.
-
 [Офіційне повідомлення Ради молодих вчених НАН України](https://ysc-nasu.org.ua/ogolosheno-peremozhcziv-konkursu-najkrashhyj-molodyj-vchenyj-akademiyi-2026-roku/) · [Банер конкурсу на сайті Ради](https://ysc-nasu.org.ua/wp-content/uploads/2026/10/best-young-nasu.jpeg).
+
+## Наука. Амбіції. Особистість
+
+15 грудня 2026 року відбулася урочиста церемонія нагородження переможців конкурсу «Найкращий молодий вчений Академії».
+
+21 грудня на YouTube-каналі НАН України оприлюднено бліцінтерв’ю з переможцями конкурсу. Молоді науковці розповідають про свою дослідницьку діяльність, наукові амбіції та мрії.
+
+[Переглянути відео «Наука. Амбіції. Особистість.» на YouTube](https://www.youtube.com/watch?v=vGuy0eA6OOM) · НАН України, 21 грудня 2026 року · 20 хв 06 с.
 
 ## Офіційні документи
 
@@ -43,7 +49,7 @@ imageAltEn: "Best Young Scientist of the Academy 2026 — Maksym Borysenko, Mech
 
 <!-- en:start -->
 
-**Updated December 7, 2026**
+**Updated December 22, 2026**
 
 *Illustration: Institute of Mechanics (AI-generated).*
 
@@ -59,9 +65,15 @@ Maksym Borysenko also received a separate distinction, the Prize of the Presiden
 
 The Institute congratulates Dr. Borysenko and wishes him inspiration and success in his future research.
 
-In its December 2 announcement, the Council said it would publish details of the award ceremony at a later date.
-
 [Official announcement by the Young Scientists Council of the NAS of Ukraine](https://ysc-nasu.org.ua/ogolosheno-peremozhcziv-konkursu-najkrashhyj-molodyj-vchenyj-akademiyi-2026-roku/) · [Competition banner on the Council’s website](https://ysc-nasu.org.ua/wp-content/uploads/2026/10/best-young-nasu.jpeg).
+
+## Science. Ambitions. Personality
+
+The award ceremony for the winners of the Best Young Scientist of the Academy competition took place on December 15, 2026.
+
+On December 21, the NAS of Ukraine published a video featuring quick interviews with the competition winners on its YouTube channel. The young scientists share their thoughts on research, scientific ambitions and aspirations.
+
+[Watch “Science. Ambitions. Personality.” on YouTube](https://www.youtube.com/watch?v=vGuy0eA6OOM) · NAS of Ukraine, December 21, 2026 · 20 min 06 sec · In Ukrainian.
 
 ## Official documents
 

@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ResearchAnnualReport from '../../components/research/ResearchAnnualReport.astro';
+import { title } from '../../data/researchReport2026.json';
+---
+<BaseLayout
+  title={title.uk}
+  description="Дев’ять напрямів досліджень Інституту, публікації та співпраця у 2026 році. Статистика Scopus станом на 7 грудня 2026 року."
+  activePage="news"
+>
+  <ResearchAnnualReport lang="uk" />
+</BaseLayout>

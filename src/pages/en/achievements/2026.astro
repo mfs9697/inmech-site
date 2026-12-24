@@ -1,0 +1,12 @@
+---
+import BaseLayoutEn from '../../../layouts/BaseLayoutEn.astro';
+import ResearchAnnualReport from '../../../components/research/ResearchAnnualReport.astro';
+import { title } from '../../../data/researchReport2026.json';
+---
+<BaseLayoutEn
+  title={title.en}
+  description="Nine areas of research at the Institute, publications and collaboration in 2026. Scopus data as of 7 December 2026."
+  activePage="news"
+>
+  <ResearchAnnualReport lang="en" />
+</BaseLayoutEn>

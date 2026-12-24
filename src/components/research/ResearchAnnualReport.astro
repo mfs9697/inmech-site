@@ -1,0 +1,175 @@
+---
+import report from '../../data/researchReport2026.json';
+
+interface Props { lang: 'uk' | 'en' }
+const { lang } = Astro.props;
+const en = lang === 'en';
+const { publication: p, collaboration: c, snapshot_date: date } = report;
+const snapshot = new Date(date).toLocaleDateString(en ? 'en-GB' : 'uk-UA', {
+  dateStyle: 'long', timeZone: 'UTC',
+});
+const percent = (n: number, total: number) =>
+  (100 * n / total).toLocaleString(lang, { maximumFractionDigits: 1 }) + '%';
+const top = p.quartiles.slice(0, 2).reduce((sum, q) => sum + q.value, 0);
+const sections = {
+  achievements: en ? 'Research achievements' : 'Наукові досягнення',
+  publications: en ? 'Publications' : 'Публікації',
+  collaboration: en ? 'Collaboration' : 'Співпраця',
+  method: en ? 'About the report' : 'Про звіт',
+};
+const charts = [
+  {
+    title: en ? 'Record types' : 'Типи записів',
+    total: p.total,
+    rows: [
+      { name: en ? 'Journal articles' : 'Журнальні статті', value: p.articles },
+      { name: en ? 'Book chapters' : 'Розділи книг', value: p.chapters },
+      { name: en ? 'Editorial' : 'Редакційний запис', value: p.editorial },
+    ],
+  },
+  {
+    title: en ? 'Publication stage' : 'Стадія публікації',
+    total: p.total,
+    rows: [{ name: 'Final', value: p.final }, { name: 'Article in press', value: p.article_in_press }],
+  },
+  {
+    title: en ? `Journal quartiles · SJR ${p.sjr_year}` : `Квартилі журналів · SJR ${p.sjr_year}`,
+    total: p.articles,
+    rows: p.quartiles,
+    note: en
+      ? `${top} of ${p.articles} articles (${percent(top, p.articles)}) appeared in Q1–Q2 journals.`
+      : `${top} із ${p.articles} статей (${percent(top, p.articles)}) — у журналах Q1–Q2.`,
+  },
+];
+const maxCountry = Math.max(...c.countries.map(country => country.value));
+---
+<div class="container section report">
+  <div class="site-card intro" data-block-tone="emphasis">
+    <p>{en ? 'Research report' : 'Науковий звіт'}</p>
+    <h1>{report.title[lang]}</h1>
+    <p class="text-measure">{en
+      ? 'An overview of nine areas of research in mechanics based on scientific publications from 2026.'
+      : 'Огляд дев’яти напрямів досліджень з механіки за матеріалами наукових публікацій 2026 року.'}</p>
+  </div>
+  <nav aria-label={en ? 'Report sections' : 'Розділи звіту'}>
+    {Object.entries(sections).map(([id, label]) => <a href={'#' + id}>{label}</a>)}
+  </nav>
+
+  <section aria-labelledby="achievements">
+    <h2 id="achievements" class="section-title">{sections.achievements}</h2>
+    <div class="site-card-grid">
+      {report.achievements.map(item => (
+        <article id={item.id} class="site-card" data-block-tone={item.tone}>
+          <span class="site-card__label">{item.topic[lang]}</span>
+          <h3 class="site-card__title">{item.title[lang]}</h3>
+          <p class="site-card__text">{item.summary[lang]}</p>
+          <details>
+            <summary>{en ? 'Sources' : 'Джерела'} ({item.references.length} DOI)</summary>
+            <ol>
+              {item.references.map(ref => (
+                <li lang="en">
+                  {ref.title}. <cite>{ref.journal}</cite> · {ref.stage}
+                  <a href={'https://doi.org/' + ref.doi}>{ref.doi}</a>
+                </li>
+              ))}
+            </ol>
+          </details>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section aria-labelledby="publications">
+    <h2 id="publications" class="section-title">{sections.publications}</h2>
+    <p class="text-measure">
+      {en ? 'Scopus data as of ' : 'Дані Scopus станом на '}<time datetime={date}>{snapshot}</time>.
+      {en ? ' These are preliminary figures for the year.' : ' Це попередні дані за рік.'}
+    </p>
+    <div class="site-card-grid metrics">
+      {report.metrics.map(metric => (
+        <div class="site-card site-card--stat" data-block-tone="neutral">
+          <strong class="site-card__metric">{metric.value}</strong>
+          <span class="site-card__text">{metric.label[lang]}</span>
+        </div>
+      ))}
+    </div>
+    <div class="site-card-grid">
+      {charts.map(chart => (
+        <div class="site-card" data-block-tone="neutral">
+          <h3 class="site-card__title">{chart.title}</h3>
+          {chart.rows.map(row => (
+            <div class="row">
+              <span>{row.name}</span><strong>{row.value}</strong>
+              <div class="track" aria-hidden="true"><div style={{ width: row.value / chart.total * 100 + '%' }}></div></div>
+            </div>
+          ))}
+          {chart.note && <p>{chart.note}</p>}
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section aria-labelledby="collaboration">
+    <h2 id="collaboration" class="section-title">{sections.collaboration}</h2>
+    <div class="site-card-grid partners">
+      <div class="site-card" data-block-tone="neutral">
+        <h3 class="site-card__title">{en ? 'Co-authorship' : 'Співавторство'}</h3>
+        <p><strong>{c.international_records} {en ? 'of' : 'із'} {p.total} ({percent(c.international_records, p.total)})</strong>
+          {en ? ' records have international co-authors.' : ' записів мають міжнародне співавторство.'}</p>
+        <p><strong>{c.interdepartmental_records}</strong>
+          {en ? ' records involve multiple Institute departments.' : ' записів охоплюють кілька відділів Інституту.'}</p>
+        <p>{en ? 'The two categories can overlap.' : 'Обидві категорії можуть перетинатися.'}</p>
+      </div>
+      <div class="site-card" data-block-tone="neutral">
+        <h3 class="site-card__title">{en ? 'Records by partner country' : 'Записи за країнами-партнерами'}</h3>
+        {c.countries.map(country => (
+          <div class="row country">
+            <span>{country[lang]}</span>
+            <div class="track" aria-hidden="true"><div style={{ width: country.value / maxCountry * 100 + '%' }}></div></div>
+            <strong>{country.value}</strong>
+          </div>
+        ))}
+        <p>{en ? 'Countries are based on affiliations. A publication may count towards several countries.'
+          : 'Країну визначено за афіліацією. Одна публікація може відповідати кільком країнам.'}</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="method">
+    <h2 id="method" class="section-title">{sections.method}</h2>
+    <p class="text-measure">{en
+      ? 'The year of publication may differ from the year the research result was obtained. Each overview links to the original papers by DOI.'
+      : 'Рік публікації не обов’язково збігається з роком одержання результату. У кожному огляді наведено DOI оригінальних праць.'}</p>
+    <p class="text-measure">{en
+      ? `The statistics count only unique Scopus records listing the Institute as an affiliation on ${snapshot}. Publication stages reflect that date. Journal quartiles use SJR ${p.sjr_year}.`
+      : `У статистиці враховано лише унікальні записи Scopus з афіліацією Інституту станом на ${snapshot}. Стадії публікацій відповідають даті зрізу. Квартилі журналів наведено за SJR ${p.sjr_year}.`}</p>
+  </section>
+</div>
+
+<style>
+  .report { overflow-wrap: anywhere; }
+  .intro { padding: clamp(24px, 5vw, 54px); }
+  .intro p { margin: 0; font-size: 1.1rem; }
+  h1 { margin: .35em 0; font-size: var(--type-h1-size); line-height: var(--type-h1-leading); max-width: 25ch; }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 1rem; font-weight: 700; }
+  section { margin-top: 2.5rem; }
+  h2, article { scroll-margin-top: 7rem; }
+  .site-card-grid { margin-top: var(--card-grid-gap); }
+  article { display: flex; flex-direction: column; box-shadow: none; }
+  .site-card__title { font-size: clamp(1.15rem, 1.6vw, 1.4rem); line-height: 1.25; }
+  article .site-card__text { color: var(--text); margin-bottom: 1rem; line-height: 1.65; }
+  details { margin-top: auto; border-top: 1px solid var(--line); padding-top: .75rem; }
+  summary { color: var(--accent-dark); cursor: pointer; font-weight: 700; }
+  :is(summary, a):focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  ol { padding-left: 1.25rem; font-size: .93rem; }
+  li { margin-top: .85rem; }
+  li a { display: block; text-decoration: underline; }
+  .metrics { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
+  .partners { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+  .row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .3rem 1rem; margin-top: .75rem; }
+  .track { grid-column: 1 / -1; background: var(--accent-soft); }
+  .track, .track div { height: .55rem; border-radius: var(--radius); }
+  .track div { background: var(--accent); }
+  .country { grid-template-columns: 43% 1fr auto; }
+  .country .track { grid-column: auto; }
+</style>

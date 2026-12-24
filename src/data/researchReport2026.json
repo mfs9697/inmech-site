@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "report_year": 2026,
+  "snapshot_date": "2026-12-07",
+  "title": {
+    "uk": "Наукова діяльність Інституту — 2026",
+    "en": "Scientific activity of the Institute — 2026"
+  },
+  "metrics": [
+    {
+      "value": 51,
+      "label": {
+        "uk": "запис за афіліацією Інституту",
+        "en": "Institute-affiliated records"
+      }
+    },
+    {
+      "value": 48,
+      "label": {
+        "uk": "журнальних статей",
+        "en": "journal articles"
+      }
+    },
+    {
+      "value": 13,
+      "label": {
+        "uk": "статей Q1–Q2",
+        "en": "Q1–Q2 articles"
+      }
+    },
+    {
+      "value": 8,
+      "label": {
+        "uk": "іноземних країн-партнерів",
+        "en": "international partner countries"
+      }
+    }
+  ],
+  "publication": {
+    "total": 51,
+    "articles": 48,
+    "chapters": 2,
+    "editorial": 1,
+    "final": 34,
+    "article_in_press": 17,
+    "sjr_year": 2025,
+    "quartiles": [
+      {
+        "name": "Q1",
+        "value": 7
+      },
+      {
+        "name": "Q2",
+        "value": 6
+      },
+      {
+        "name": "Q3",
+        "value": 32
+      },
+      {
+        "name": "Q4",
+        "value": 3
+      }
+    ]
+  },
+  "collaboration": {
+    "international_records": 11,
+    "interdepartmental_records": 8,
+    "countries": [
+      {
+        "uk": "Італія",
+        "en": "Italy",
+        "value": 4
+      },
+      {
+        "uk": "Австрія",
+        "en": "Austria",
+        "value": 3
+      },
+      {
+        "uk": "Велика Британія",
+        "en": "United Kingdom",
+        "value": 2
+      },
+      {
+        "uk": "Німеччина",
+        "en": "Germany",
+        "value": 1
+      },
+      {
+        "uk": "Іспанія",
+        "en": "Spain",
+        "value": 1
+      },
+      {
+        "uk": "Норвегія",
+        "en": "Norway",
+        "value": 1
+      },
+      {
+        "uk": "США",
+        "en": "United States",
+        "value": 1
+      },
+      {
+        "uk": "Саудівська Аравія",
+        "en": "Saudi Arabia",
+        "value": 1
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "id": "achievement-01",
+      "title": {
+        "uk": "Від локалізації пошкодження до оцінювання залишкової довговічності",
+        "en": "From damage localisation to residual-life assessment"
+      },
+      "topic": {
+        "uk": "Механіка руйнування",
+        "en": "Fracture mechanics"
+      },
+      "summary": {
+        "uk": "Для початкового відхилення міжфазної тріщини у менш тріщиностійкий матеріал методом Вінера–Гопфа одержано співвідношення для довжини та орієнтації зони процесу з урахуванням Т-напружень за критерієм максимуму накопиченої в зоні потенціальної енергії. У режимі, близькому до лінійно-пружного руйнування, кут відхилення близький до пружної оцінки, тоді як критичне навантаження чутливіше до скінченної зони та закону зчеплення. У метакомпозиті двовісність змінює локалізацію відшарування, яке за окремих режимів майже не змінює ефективних модулів. Після руйнування зносостійкого шару пластичний прошарок спричиняв розгалуження та сповільнення втомної тріщини.",
+        "en": "For initial deflection of an interfacial crack into the material with lower fracture resistance, the Wiener–Hopf method yielded relations for the length and orientation of the process zone, accounting for T-stresses through a maximum stored potential energy criterion. In a regime close to linear-elastic fracture, the deflection angle is close to the elastic estimate, whereas critical loading is more sensitive to finite zone size and the cohesive law. In metacomposites, biaxial loading changes delamination localisation, with little change in effective moduli in certain regimes. After failure of a wear-resistant layer, a ductile interlayer promoted branching and slowed fatigue-crack growth."
+      },
+      "tone": "neutral",
+      "references": [
+        {
+          "doi": "10.1007/s10704-026-00916-z",
+          "title": "An analytical evaluation of T-stress influence in the process zone modelling for the interface crack kinking",
+          "journal": "International Journal of Fracture",
+          "stage": "Final"
+        },
+        {
+          "doi": "10.1007/s10704-026-00930-1",
+          "title": "Potential-based cohesive modeling of mixed-mode crack kinking",
+          "journal": "International Journal of Fracture",
+          "stage": "Final"
+        },
+        {
+          "doi": "10.1007/s11223-026-00990-7",
+          "title": "Modeling of the cohesive zone and evolution of interfacial debonding in a square unit cell with a circular inclusion as a basic element of architected metacomposites",
+          "journal": "Strength of Materials",
+          "stage": "Article in press"
+        },
+        {
+          "doi": "10.1007/s10778-026-01441-1",
+          "title": "Effect of deposited ductile interlayers on fatigue life of multilayer hardfaced specimens",
+          "journal": "International Applied Mechanics",
+          "stage": "Article in press"
+        }
+      ]
+    },
+    {
+      "id": "achievement-02",
+      "title": {
+        "uk": "Критичний стан деформівного тіла з дефектом або зв’язаним навантаженням",
+        "en": "Critical states of deformable bodies with defects or coupled loading"
+      },
+      "topic": {
+        "uk": "Стійкість і дефекти",
+        "en": "Stability and defects"
+      },
+      "summary": {
+        "uk": "Задачу стиску кусково-однорідної пружної півплощини вздовж приповерхневої міжфазної тріщини зведено до спектральної задачі для системи інтегральних рівнянь Фредгольма першого роду з додатковою умовою. За проміжної довжини відшарування взаємодія форм випинання знижує критичний стиск порівняно з оцінками для окремих форм. Для двох паралельних тріщин одержано вирази коефіцієнтів інтенсивності напружень та виявлено їх резонансну зміну поблизу порога локальної нестійкості.",
+        "en": "Compression of a piecewise-homogeneous elastic half-plane along a near-surface interfacial crack was reduced to a spectral problem for a system of first-kind Fredholm integral equations with an additional condition. At intermediate delamination lengths, interaction between buckling modes reduces the critical compression relative to estimates for isolated modes. For two parallel cracks, expressions for stress intensity factors were obtained and resonant changes near the local-instability threshold were identified."
+      },
+      "tone": "neutral",
+      "references": [
+        {
+          "doi": "10.1007/s10778-026-01439-9",
+          "title": "Compression of piecewise-homogeneous elastic half-plane with rigidly bonded components for arbitrary strain-energy functions along interfacial crack",
+          "journal": "International Applied Mechanics",
+          "stage": "Article in press"
+        },
+        {
+          "doi": "10.1007/s10704-026-00912-3",
+          "title": "Wrinkling–buckling interaction in a hyperelastic bilayer with interfacial delamination under compression: critical load analysis and comparison with approximate models",
+          "journal": "International Journal of Fracture",
+          "stage": "Final"
+        },
+        {
+          "doi": "10.1007/s11223-026-00916-3",
+          "title": "Fracture Mechanics Plane Problem of a Prestressed Body with Two Parallel Mode I Cracks",
+          "journal": "Strength of Materials",
+          "stage": "Final"
+        }
+      ]
+    },
+    {
+      "id": "achievement-03",
+      "title": {
+        "uk": "Локальні властивості та інтегральний відгук неоднорідних матеріалів",
+        "en": "Local properties and macroscopic response of heterogeneous materials"
+      },
+      "topic": {
+        "uk": "Неоднорідні матеріали",
+        "en": "Heterogeneous materials"
+      },
+      "summary": {
+        "uk": "Для армованих матеріалів одержано макроскопічні закони деформування з урахуванням фізичної нелінійності компонентів. Встановлено, що перетворення матеріалу можуть зменшити залишкові напруження розтягу і навіть змінити їх на напруження стиску.",
+        "en": "Macroscopic constitutive laws for reinforced materials were derived, accounting for physical nonlinearity of the constituents. Material transformations were found to reduce tensile residual stresses and, in some cases, convert them to compressive stresses."
+      },
+      "tone": "neutral",
+      "references": [
+        {
+          "doi": "10.17721/1812-5409.2026/1.22",
+          "title": "MODEL OF DEFORMATION OF IN-PLANE REINFORCED FIBEROUS MATERIALS WITH PHYSICALLY NONLINEAR MATRIX; [МОДЕЛЬ ДЕФОРМУВАННЯ АРМОВАНИХ У ПЛОЩИНІ ВОЛОКНИСТИХ МАТЕРІАЛІВ ІЗ ФІЗИЧНО НЕЛІНІЙНОЮ МАТРИЦЕЮ]",
+          "journal": "Bulletin of the Taras Shevchenko National University of Kyiv. Physics and Mathematics",
+          "stage": "Final"
+        },
+        {
+          "doi": "10.1007/s10778-026-01410-8",
+          "title": "Methodology for assessing residual stress-strain state of metal rod under action of pulsed thermal irradiation of end",
+          "journal": "International Applied Mechanics",
+          "stage": "Final"
+        }
+      ]
+    },
+    {
+      "id": "achievement-04",
+      "title": {
+        "uk": "Теорія та перевірка моделей оболонок складної будови",
+        "en": "Theory and verification of complex shell models"
+      },
+      "topic": {
+        "uk": "Теорія оболонок",
+        "en": "Shell theory"
+      },
+      "summary": {
+        "uk": "У мікрополярній теорії оболонок обертання одержано ієрархію рівнянь та природних крайових умов. Для комбінованої тришарової оболонки визначено перші п’ять власних частот. Для товстостінної циліндричної оболонки встановлено узгодження чисельних і експериментальних результатів щодо вільних коливань.",
+        "en": "A hierarchy of equations and natural boundary conditions was obtained in the micropolar theory of shells of revolution. The first five natural frequencies of a combined three-layer shell were determined. For a thick-walled cylindrical shell, numerical and experimental results for free vibrations were found to be consistent."
+      },
+      "tone": "neutral",
+      "references": [
+        {
+          "doi": "10.1007/s10778-026-01417-1",
+          "title": "Higher-Order theory for micropolar (Cosserat) shells of revolution",
+          "journal": "International Applied Mechanics",
+          "stage": "Final"
+        },
+        {
+          "doi": "10.1007/s10778-026-01430-4",
+          "title": "Dynamics of three-layer spherical-cylindrical combined shells with inhomogeneous filler under action of plane shock wave",
+          "journal": "International Applied Mechanics",
+          "stage": "Article in press"
+        },
+        {
+          "doi": "10.1002/zamm.70519",
+          "title": "Numerical and Experimental Analysis of Free Vibrations of Thick-Walled Cylindrical Shell",
+          "journal": "ZAMM Zeitschrift fur Angewandte Mathematik und Mechanik",
+          "stage": "Final"
+        }
+      ]
+    },
+    {
+      "id": "achievement-05",
+      "title": {
+        "uk": "Межа та еволюція контакту деформівних тіл",
+        "en": "Contact boundaries and evolution in deformable bodies"
+      },
+      "topic": {
+        "uk": "Контактна механіка",
+        "en": "Contact mechanics"
+      },
+      "summary": {
+        "uk": "Для нагрітого еліптичного штампа визначено поля напружень і переміщень та одержано умову невідриву. Для адгезійного контакту з поверхнею, що має прямокутні канавки, встановлено гістерезис і стрибкоподібні переходи між станами контакту.",
+        "en": "Stress and displacement fields were determined for a heated elliptical punch, together with a condition for maintaining contact. Adhesive contact with a surface containing rectangular grooves was found to exhibit hysteresis and discontinuous transitions between contact states."
+      },
+      "tone": "neutral",
+      "references": [
+        {
+          "doi": "10.1007/s10778-026-01444-y",
+          "title": "Mathematical modeling of the contact interaction of a heated rigid flat elliptical punch with a piezoelectric half-space",
+          "journal": "International Applied Mechanics",
+          "stage": "Article in press"
+        },
+        {
+          "doi": "10.1007/s00419-026-03064-x",
+          "title": "Adhesion at the interface between an elastic half-space and a rigid rectangular-grooved surface",
+          "journal": "Archive of Applied Mechanics",
+          "stage": "Final"
+        }
+      ]
+    },
+    {
+      "id": "achievement-06",
+      "title": {
+        "uk": "Хвильові процеси та спектральні методи розрахунку динамічного відгуку",
+        "en": "Wave processes and spectral methods for dynamic response"
+      },
+      "topic": {
+        "uk": "Хвилі та динаміка",
+        "en": "Waves and dynamics"
+      },
+      "summary": {
+        "uk": "Для в’язкої краплі в ідеальній рідині визначено частоти занулення результуючої сили. Для рухомого навантаження на багатошарове пружне середовище розроблено регуляційно-спектральний метод, у якому регуляризувальні множники в інтегральному перетворенні Фур’є забезпечують збіжність спектральних інтегралів і виконання умови випромінювання.",
+        "en": "Frequencies at which the resultant force on a viscous droplet in an ideal fluid vanishes were determined. For a moving load on a multilayer elastic medium, a regularised spectral method was developed, using regularising factors in the Fourier transform to ensure convergence of spectral integrals and satisfy the radiation condition."
+      },
+      "tone": "neutral",
+      "references": [
+        {
+          "doi": "10.1007/s10778-026-01420-6",
+          "title": "Action of acoustic radiation forces on spherical viscous drop in ideal fluid",
+          "journal": "International Applied Mechanics",
+          "stage": "Final"
+        },
+        {
+          "doi": "10.1007/s10778-026-01425-1",
+          "title": "Regulation-spectral method with structural regularization for analysis of multilayer media",
+          "journal": "International Applied Mechanics",
+          "stage": "Article in press"
+        }
+      ]
+    },
+    {
+      "id": "achievement-07",
+      "title": {
+        "uk": "Спектральні межі спадкового перенесення та ідентифікація його параметрів",
+        "en": "Spectral bounds of transport with memory and parameter identification"
+      },
+      "topic": {
+        "uk": "Спадкові процеси",
+        "en": "Processes with memory"
+      },
+      "summary": {
+        "uk": "Для спадкової теплопровідності встановлено неможливість довільно швидкого згасання. За експоненціального ядра темп згасання визначається спектром, а в окремих випадках досягається оптимальний темп. За умов регулярності функції виведено явну формулу для порядку старшої дробової похідної ν₀ ∈ (0, 1) в операторі зі змінними коефіцієнтами.",
+        "en": "For heat conduction with memory, arbitrarily fast decay was shown to be impossible. With an exponential kernel, the decay rate is determined by the spectrum, and an optimal rate is attained in certain cases. Under regularity conditions, an explicit formula was derived for the highest fractional derivative order ν₀ ∈ (0, 1) in an operator with variable coefficients."
+      },
+      "tone": "neutral",
+      "references": [
+        {
+          "doi": "10.1016/j.jfa.2026.111528",
+          "title": "The Gurtin-Pipkin heat equation: What's left",
+          "journal": "Journal of Functional Analysis",
+          "stage": "Final"
+        },
+        {
+          "doi": "10.1007/s11868-026-00792-0",
+          "title": "On the explicit formula linking a function to the order of its fractional derivative",
+          "journal": "Journal of Pseudo-Differential Operators and Applications",
+          "stage": "Final"
+        }
+      ]
+    },
+    {
+      "id": "achievement-08",
+      "title": {
+        "uk": "Стійкість рівноваги, керованість і оптимізація руху",
+        "en": "Equilibrium stability, controllability and motion optimisation"
+      },
+      "topic": {
+        "uk": "Динамічні системи",
+        "en": "Dynamical systems"
+      },
+      "summary": {
+        "uk": "Для мікросупутника визначено умови повної керованості та спостережуваності лінеаризованої системи й умови стійкості нелінійної моделі. Для нечітких рівнянь збуреного руху одержано оцінки відхилення множин розв’язків і умови асимптотичної рівноваги.",
+        "en": "For a microsatellite, conditions for complete controllability and observability of the linearised system and stability conditions for the nonlinear model were established. For fuzzy perturbed-motion equations, estimates of deviations of solution sets and conditions for asymptotic equilibrium were obtained."
+      },
+      "tone": "neutral",
+      "references": [
+        {
+          "doi": "10.1007/s10778-026-01438-w",
+          "title": "Conditions for controllability, observability, and stability of microsatellite motion",
+          "journal": "International Applied Mechanics",
+          "stage": "Article in press"
+        },
+        {
+          "doi": "10.1007/s10778-026-01433-1",
+          "title": "Regularization and asymptotic equilibrium in fuzzy equations of perturbed motion",
+          "journal": "International Applied Mechanics",
+          "stage": "Article in press"
+        }
+      ]
+    },
+    {
+      "id": "achievement-09",
+      "title": {
+        "uk": "Узгодження масштабів і рішень у моделях взаємозалежних ресурсних систем",
+        "en": "Scale and decision coordination in interdependent resource systems"
+      },
+      "topic": {
+        "uk": "Міждисциплінарне моделювання",
+        "en": "Interdisciplinary modelling"
+      },
+      "summary": {
+        "uk": "Показано можливість децентралізованого узгодження секторних моделей без розкриття вихідних даних учасників. Систематизовано способи переходу між масштабами та наведено приклад поєднання моделей торгівлі викидами.",
+        "en": "The feasibility of decentralised coordination of sectoral models without disclosing participants’ input data was demonstrated. Methods of transitioning between scales were systematised, and an example of linking emissions-trading models was presented."
+      },
+      "tone": "neutral",
+      "references": [
+        {
+          "doi": "10.1007/978-3-032-03616-2_1",
+          "title": "Integrated Solutions to Food–Energy–Water–Environmental NEXUS Security Modeling and Management: Robust Downscaling and Models’ Linkage Procedures",
+          "journal": "Studies in Systems, Decision and Control",
+          "stage": "Final"
+        },
+        {
+          "doi": "10.1007/s10559-026-00878-z",
+          "title": "Robust Downscaling and Models’ Linkage Procedures for Integrated Modeling and Management of Systemic Risks, Resilience, and Food–Energy–Water–Environmental Nexus Security",
+          "journal": "Cybernetics and Systems Analysis",
+          "stage": "Final"
+        }
+      ]
+    }
+  ]
+}
